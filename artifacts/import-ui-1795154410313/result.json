@@ -1,0 +1,99 @@
+{
+  "base": "http://127.0.0.1:50428",
+  "artifacts": "D:\\CodexWork\\Zhiju-Qoder-v06\\artifacts\\import-ui-1795154410313",
+  "synthetic_data": "D:/CodexWork/tmp/zhiju-v06-test/import-ui-1795154410313",
+  "checks": [
+    {
+      "name": "manual-preview-cancel-commit",
+      "status": "passed"
+    },
+    {
+      "name": "duplicate-explicit-merge",
+      "status": "passed"
+    },
+    {
+      "name": "ris-chinese-bad-batch-conflicts",
+      "status": "passed"
+    },
+    {
+      "name": "ris-encoding",
+      "status": "passed"
+    },
+    {
+      "name": "ten-row-pagination-cross-page-selection",
+      "status": "passed"
+    },
+    {
+      "name": "pdf-link-edit-history",
+      "status": "passed"
+    },
+    {
+      "name": "independent-form-drafts",
+      "status": "failed",
+      "error": "Wait failed: document.querySelector('[data-library-message]').textContent.includes('其他表单')"
+    },
+    {
+      "name": "pending-input-changes-and-cancel-switch",
+      "status": "failed",
+      "error": "Wait failed: paused manual"
+    },
+    {
+      "name": "cancel-pending-preview",
+      "status": "failed",
+      "error": "Wait failed: paused manual cancellation"
+    },
+    {
+      "name": "openalex-live-explicit-nextpage-and-save",
+      "status": "failed",
+      "error": "Wait failed: search evidence body"
+    },
+    {
+      "name": "search-failure-retry-stale-429-simulated",
+      "status": "failed",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok((await read(\"document.querySelector('[data-library-message]').textContent\")).includes('503')||(await read(\"document.querySelector('[data-library-message]').textContent\")).includes('故障模拟'))\n"
+    },
+    {
+      "name": "safe-metadata-mobile-keyboard-simulated",
+      "status": "failed",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok((await read(\"document.querySelector('[data-library-content]').textContent\")).includes('<img src=x'))\n"
+    },
+    {
+      "name": "original-33-regression",
+      "status": "passed",
+      "exitCode": 0,
+      "log": "D:\\CodexWork\\Zhiju-Qoder-v06\\artifacts\\import-ui-1795154410313\\research-regression.log"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "timestamp": 1795154412702.071,
+      "url": "http://127.0.0.1:50428/api/session",
+      "networkRequestId": "34292.7"
+    },
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "timestamp": 1795154412706.479,
+      "url": "http://127.0.0.1:50428/favicon.ico",
+      "networkRequestId": "34292.8"
+    },
+    {
+      "phase": "ris-encoding",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "timestamp": 1795154417692.169,
+      "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=utf-8",
+      "networkRequestId": "34292.140"
+    }
+  ]
+}

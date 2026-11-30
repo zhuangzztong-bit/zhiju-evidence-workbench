@@ -1,0 +1,249 @@
+{
+ "scenario": "orders",
+ "entries": 86,
+ "diff_count": 20,
+ "diffs": [
+  {
+   "index": 7,
+   "step": "submit order",
+   "path": "/api/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 8,
+   "step": "submit duplicate",
+   "path": "/api/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 13,
+   "step": "operator queue",
+   "path": "/api/operator/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 15,
+   "step": "op2 reads oid1",
+   "path": "/api/operator/orders/<ID5:id>",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 20,
+   "step": "op1 take",
+   "path": "/api/operator/orders/<ID5:id>/action",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 43,
+   "step": "request materials",
+   "path": "/api/operator/orders/<ID5:id>/action",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 47,
+   "step": "cust1 adds pdf",
+   "path": "/api/orders/<ID5:id>/files?kind=pdf&name=notes-long.pdf",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 48,
+   "step": "respond materials",
+   "path": "/api/orders/<ID5:id>/action",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 52,
+   "step": "deliver v1",
+   "path": "/api/operator/orders/<ID5:id>/deliver",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 53,
+   "step": "order delivered",
+   "path": "/api/orders/<ID5:id>",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 65,
+   "step": "request revision",
+   "path": "/api/orders/<ID5:id>/action",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 67,
+   "step": "deliver v2",
+   "path": "/api/operator/orders/<ID5:id>/deliver",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 76,
+   "step": "accept",
+   "path": "/api/orders/<ID5:id>/action",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 78,
+   "step": "order final",
+   "path": "/api/orders/<ID5:id>",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 79,
+   "step": "submit order2",
+   "path": "/api/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 80,
+   "step": "cust2 submit",
+   "path": "/api/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 81,
+   "step": "cust2 cancel",
+   "path": "/api/orders/<ID30:id>/action",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 83,
+   "step": "orders final cust1",
+   "path": "/api/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 84,
+   "step": "orders final cust2",
+   "path": "/api/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  },
+  {
+   "index": 85,
+   "step": "operator queue final",
+   "path": "/api/operator/orders",
+   "fields": [
+    "json"
+   ],
+   "json": {
+    "replica": null,
+    "reference": null
+   }
+  }
+ ],
+ "delivery_consistency_problems": [],
+ "pass": false
+}

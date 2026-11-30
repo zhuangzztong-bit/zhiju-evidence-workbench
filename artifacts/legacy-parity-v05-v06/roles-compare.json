@@ -1,0 +1,9 @@
+{
+ "scenario": "roles",
+ "entries": 17,
+ "diff_count": 0,
+ "diffs": [],
+ "delivery_consistency_problems": [],
+ "pass": true,
+ "expectation_problems": []
+}

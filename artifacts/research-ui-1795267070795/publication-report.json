@@ -1,0 +1,1390 @@
+{
+  "claims": [
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:17:53.249974+00:00",
+      "creation_digest": "0ffc0389bcc864c838bcbefe8d2650ab28f67fa254d515e877728d38c23ce0f4",
+      "history": [
+        {
+          "actor": "合成浏览器测试",
+          "created_at": "2026-11-21T13:17:53.249974+00:00",
+          "creation_digest": "0ffc0389bcc864c838bcbefe8d2650ab28f67fa254d515e877728d38c23ce0f4",
+          "id": "450d7ff25e47f8765b41c02e1f59cb86",
+          "text": "订阅缴付款项可在账册中追溯。",
+          "updated_at": "2026-11-21T13:17:53.249979+00:00",
+          "version": 1
+        },
+        {
+          "actor": "合成浏览器测试",
+          "created_at": "2026-11-21T13:17:53.249974+00:00",
+          "creation_digest": "0ffc0389bcc864c838bcbefe8d2650ab28f67fa254d515e877728d38c23ce0f4",
+          "id": "450d7ff25e47f8765b41c02e1f59cb86",
+          "text": "保留这份论点草稿",
+          "updated_at": "2026-11-21T13:18:01.767501+00:00",
+          "version": 2
+        },
+        {
+          "actor": "合成浏览器测试",
+          "created_at": "2026-11-21T13:17:53.249974+00:00",
+          "creation_digest": "0ffc0389bcc864c838bcbefe8d2650ab28f67fa254d515e877728d38c23ce0f4",
+          "id": "450d7ff25e47f8765b41c02e1f59cb86",
+          "text": "第二个标签页已保存的新判断",
+          "updated_at": "2026-11-21T13:18:06.702967+00:00",
+          "version": 3
+        }
+      ],
+      "id": "450d7ff25e47f8765b41c02e1f59cb86",
+      "text": "在研究史回顾中记述此项已撤回的主张。",
+      "updated_at": "2026-11-21T13:18:08.070957+00:00",
+      "version": 4
+    },
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:18:08.350495+00:00",
+      "creation_digest": "1ce84c6a60a186136239c5bbabb4964f33e54c21fd2bfef011056db4cd8a32a7",
+      "history": [],
+      "id": "c3d7451c8e6c2eba21264276b7fa48df",
+      "text": "这篇文献的结论不再作为实证依据。",
+      "updated_at": "2026-11-21T13:18:08.350498+00:00",
+      "version": 1
+    }
+  ],
+  "works": [
+    {
+      "actor": "合成浏览器测试",
+      "authors": [],
+      "created_at": "2026-11-21T13:17:53.903615+00:00",
+      "doi": "",
+      "doi_original": "",
+      "edition": "",
+      "files": [
+        {
+          "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+          "source_id": "scc619bed8482bd8b"
+        }
+      ],
+      "history": [
+        {
+          "actor": "合成浏览器测试",
+          "authors": [],
+          "created_at": "2026-11-21T13:17:53.903615+00:00",
+          "doi": "",
+          "doi_original": "",
+          "edition": "",
+          "files": [],
+          "id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-21T13:17:53.902939+00:00",
+              "metadata": {
+                "authors": [],
+                "doi": "",
+                "doi_original": "",
+                "edition": "",
+                "title": "source-a",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual"
+            }
+          ],
+          "title": "source-a",
+          "updated_at": "2026-11-21T13:17:53.903618+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        }
+      ],
+      "id": "0f306dc0e45d4b0f96ac4406b5cead43",
+      "manual_fields": [
+        "title",
+        "authors",
+        "year",
+        "doi",
+        "doi_original",
+        "edition",
+        "urls"
+      ],
+      "provenance": [
+        {
+          "adopted_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "at": "2026-11-21T13:17:53.902939+00:00",
+          "metadata": {
+            "authors": [],
+            "doi": "",
+            "doi_original": "",
+            "edition": "",
+            "title": "source-a",
+            "urls": [],
+            "year": ""
+          },
+          "source": "manual"
+        }
+      ],
+      "title": "source-a",
+      "updated_at": "2026-11-21T13:17:53.937955+00:00",
+      "urls": [],
+      "version": 2,
+      "year": "",
+      "recheck_reasons": []
+    },
+    {
+      "actor": "合成浏览器测试",
+      "authors": [],
+      "created_at": "2026-11-21T13:18:07.568964+00:00",
+      "doi": "10.1038/s41586-023-05742-0",
+      "doi_original": "10.1038/s41586-023-05742-0",
+      "edition": "",
+      "files": [],
+      "history": [],
+      "id": "27b197f481d242de86ea1aa22deef5db",
+      "import_keys": [
+        "manual:5ea0b673df033d3934f9a434449299df10ef1756529419c14a761319b3d3a1e6"
+      ],
+      "manual_fields": [
+        "title",
+        "authors",
+        "year",
+        "doi",
+        "doi_original",
+        "edition",
+        "urls"
+      ],
+      "provenance": [
+        {
+          "adopted_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "at": "2026-11-21T13:18:07.568941+00:00",
+          "doi_original": "10.1038/s41586-023-05742-0",
+          "fingerprint": "5ea0b673df033d3934f9a434449299df10ef1756529419c14a761319b3d3a1e6",
+          "metadata": {
+            "authors": [],
+            "doi": "10.1038/s41586-023-05742-0",
+            "doi_original": "10.1038/s41586-023-05742-0",
+            "edition": "",
+            "title": "公开撤稿案例（仅题录，无全文）",
+            "urls": [],
+            "year": ""
+          },
+          "source": "manual",
+          "source_id": "",
+          "source_name": ""
+        }
+      ],
+      "title": "公开撤稿案例（仅题录，无全文）",
+      "updated_at": "2026-11-21T13:18:07.568966+00:00",
+      "urls": [],
+      "version": 1,
+      "year": "",
+      "recheck_reasons": []
+    }
+  ],
+  "evidence": [
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:17:53.976925+00:00",
+      "excerpt": "A subscription of 500 pounds was recorded.",
+      "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+      "history": [
+        {
+          "actor": "合成浏览器测试",
+          "created_at": "2026-11-21T13:17:53.976925+00:00",
+          "excerpt": "A subscription of 500 pounds was recorded.",
+          "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+          "id": "a1516c01725340fa914121fcf9da098a",
+          "model_summary": "",
+          "note": "",
+          "page_mapping": {
+            "confirmed": false,
+            "kind": "manual",
+            "labels": {}
+          },
+          "paraphrase": "",
+          "segments": [
+            {
+              "context_after": "\nThe entry names no donor, and the clerk added a marginal note in a later hand.\n\nThe ledger was audi",
+              "context_before": "Chapter One: The Early Records\n\nThe society kept its accounts in a large folio volume. ",
+              "end": 129,
+              "offset_unit": "unicode_codepoint",
+              "pdf_page": 2,
+              "precision": "exact",
+              "printed_page": null,
+              "range_rule": "[start,end)",
+              "start": 87,
+              "text": "A subscription of 500 pounds was recorded."
+            }
+          ],
+          "source_id": "scc619bed8482bd8b",
+          "source_title": "source-a",
+          "text_origin": "verbatim",
+          "translation": "",
+          "updated_at": "2026-11-21T13:17:53.976933+00:00",
+          "version": 1,
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43"
+        }
+      ],
+      "id": "a1516c01725340fa914121fcf9da098a",
+      "model_summary": "",
+      "note": "保留逐字原文，新增用途说明。",
+      "page_mapping": {
+        "confirmed": false,
+        "kind": "manual",
+        "labels": {}
+      },
+      "paraphrase": "",
+      "segments": [
+        {
+          "context_after": "\nThe entry names no donor, and the clerk added a marginal note in a later hand.\n\nThe ledger was audi",
+          "context_before": "Chapter One: The Early Records\n\nThe society kept its accounts in a large folio volume. ",
+          "end": 129,
+          "offset_unit": "unicode_codepoint",
+          "pdf_page": 2,
+          "precision": "exact",
+          "printed_page": null,
+          "range_rule": "[start,end)",
+          "start": 87,
+          "text": "A subscription of 500 pounds was recorded."
+        }
+      ],
+      "source_id": "scc619bed8482bd8b",
+      "source_title": "source-a",
+      "text_origin": "verbatim",
+      "translation": "",
+      "updated_at": "2026-11-21T13:17:55.012106+00:00",
+      "version": 2,
+      "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+      "recheck_reasons": []
+    },
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:17:56.287434+00:00",
+      "excerpt": "The society resolved to publish its transactions\nfor the benefit of members.",
+      "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+      "history": [],
+      "id": "c24d092275274a1183b5e8360aac0a77",
+      "model_summary": "",
+      "note": "",
+      "page_mapping": {
+        "confirmed": false,
+        "kind": "manual",
+        "labels": {}
+      },
+      "paraphrase": "",
+      "segments": [
+        {
+          "context_after": "",
+          "context_before": " reform. New members joined from the provinces, and the\nannual list grew to several hundred names.\n\n",
+          "end": 352,
+          "offset_unit": "unicode_codepoint",
+          "pdf_page": 3,
+          "precision": "exact",
+          "printed_page": null,
+          "range_rule": "[start,end)",
+          "start": 304,
+          "text": "The society resolved to publish its transactions"
+        },
+        {
+          "context_after": " The first volume appeared in the following year and was distributed to\nevery subscriber in good sta",
+          "context_before": "",
+          "end": 27,
+          "offset_unit": "unicode_codepoint",
+          "pdf_page": 4,
+          "precision": "exact",
+          "printed_page": null,
+          "range_rule": "[start,end)",
+          "start": 0,
+          "text": "for the benefit of members."
+        }
+      ],
+      "source_id": "scc619bed8482bd8b",
+      "source_title": "source-a",
+      "text_origin": "verbatim",
+      "translation": "",
+      "updated_at": "2026-11-21T13:17:56.287442+00:00",
+      "version": 1,
+      "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+      "recheck_reasons": []
+    }
+  ],
+  "relations": [
+    {
+      "actor": "合成浏览器测试",
+      "claim_id": "450d7ff25e47f8765b41c02e1f59cb86",
+      "claim_version": 1,
+      "created_at": "2026-11-21T13:17:54.284149+00:00",
+      "evidence_id": "a1516c01725340fa914121fcf9da098a",
+      "evidence_version": 2,
+      "history": [
+        {
+          "actor": "合成浏览器测试",
+          "claim_id": "450d7ff25e47f8765b41c02e1f59cb86",
+          "claim_version": 1,
+          "created_at": "2026-11-21T13:17:54.284149+00:00",
+          "evidence_id": "a1516c01725340fa914121fcf9da098a",
+          "evidence_version": 1,
+          "id": "134ded45e77c4750b0d7271fa09113e0",
+          "needs_recheck": true,
+          "reason": "这里只支持记载了款项，不能推定全部会员已经付款。",
+          "removed": false,
+          "role": "support",
+          "updated_at": "2026-11-21T13:17:54.284153+00:00",
+          "version": 1
+        }
+      ],
+      "id": "134ded45e77c4750b0d7271fa09113e0",
+      "needs_recheck": true,
+      "reason": "已对照证据新版本，仍仅支持账册记载。",
+      "removed": false,
+      "role": "support",
+      "updated_at": "2026-11-21T13:17:55.336123+00:00",
+      "version": 2
+    }
+  ],
+  "locations": [
+    {
+      "actor": "合成浏览器测试",
+      "anchor_offset": 51,
+      "citation_id": "n1",
+      "cited_page": "12",
+      "created_at": "2026-11-21T13:17:57.720242+00:00",
+      "excerpt": "A subscription of 500 pounds was recorded.",
+      "history": [],
+      "id": "5ea01c56a6995d6007205cf175069fee",
+      "kind": "footnote",
+      "label": "n1",
+      "manuscript_name": "thesis-main.docx",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 12.",
+      "number": "1",
+      "origin": "automatic",
+      "paragraph": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+      "quote_candidates": [
+        "A subscription of 500 pounds was recorded."
+      ],
+      "scope_confirmed": true,
+      "sentence": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+      "total": 2,
+      "updated_at": "2026-11-21T13:17:57.720247+00:00",
+      "version": 1,
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "title": "source-a",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 2,
+        "checked": 1,
+        "total": 2,
+        "scope_confirmed": true
+      }
+    },
+    {
+      "actor": "合成浏览器测试",
+      "anchor_offset": 41,
+      "citation_id": "n2",
+      "cited_page": "12-13",
+      "created_at": "2026-11-21T13:18:09.437808+00:00",
+      "excerpt": "The ledger was audited annually.",
+      "history": [],
+      "id": "ba2581b85e1921e23559f33c9a5a5e94",
+      "kind": "footnote",
+      "label": "n2",
+      "manuscript_name": "thesis-main.docx",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 12-13.",
+      "number": "2",
+      "origin": "automatic",
+      "paragraph": "审计记录表明，“The ledger was audited annually.”",
+      "quote_candidates": [
+        "The ledger was audited annually."
+      ],
+      "scope_confirmed": false,
+      "sentence": "审计记录表明，“The ledger was audited annually.”",
+      "total": null,
+      "updated_at": "2026-11-21T13:18:09.437814+00:00",
+      "version": 1,
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "title": "source-a",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 1,
+        "checked": 1,
+        "total": null,
+        "scope_confirmed": false
+      }
+    },
+    {
+      "id": "8e4e7a56676b4cc0546597b82fe1fa62",
+      "number": "3",
+      "kind": "footnote",
+      "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 13-14.",
+      "paragraph": "学会决议写道，“The society resolved to publish its transactions for the benefit of members.”",
+      "sentence": "学会决议写道，“The society resolved to publish its transactions for the benefit of members.”",
+      "anchor_offset": 85,
+      "quote_candidates": [
+        "The society resolved to publish its transactions for the benefit of members."
+      ],
+      "excerpt": "The society resolved to publish its transactions for the benefit of members.",
+      "cited_page": "13-14",
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "citation_id": "n3",
+      "label": "n3",
+      "origin": "automatic",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "manuscript_name": "thesis-main.docx",
+      "scope_confirmed": false,
+      "total": null,
+      "version": 0,
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "title": "source-a",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 0,
+        "checked": 0,
+        "total": null,
+        "scope_confirmed": false
+      }
+    },
+    {
+      "id": "b8638ae9e5dccaafb4dbf3c81738f309",
+      "number": "4",
+      "kind": "footnote",
+      "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 15.",
+      "paragraph": "有研究指出，“This passage does not exist in the source.”",
+      "sentence": "有研究指出，“This passage does not exist in the source.”",
+      "anchor_offset": 50,
+      "quote_candidates": [
+        "This passage does not exist in the source."
+      ],
+      "excerpt": "This passage does not exist in the source.",
+      "cited_page": "15",
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "citation_id": "n4",
+      "label": "n4",
+      "origin": "automatic",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "manuscript_name": "thesis-main.docx",
+      "scope_confirmed": false,
+      "total": null,
+      "version": 0,
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "title": "source-a",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 0,
+        "checked": 0,
+        "total": null,
+        "scope_confirmed": false
+      }
+    },
+    {
+      "id": "332cd2f92632efe4a9581891fa134b87",
+      "number": "5",
+      "kind": "footnote",
+      "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 20.",
+      "paragraph": "改革之后，“Membership rose sharply after the reform.”",
+      "sentence": "改革之后，“Membership rose sharply after the reform.”",
+      "anchor_offset": 48,
+      "quote_candidates": [
+        "Membership rose sharply after the reform."
+      ],
+      "excerpt": "Membership rose sharply after the reform.",
+      "cited_page": "20",
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "citation_id": "n5",
+      "label": "n5",
+      "origin": "automatic",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "manuscript_name": "thesis-main.docx",
+      "scope_confirmed": false,
+      "total": null,
+      "version": 0,
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "title": "source-a",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 0,
+        "checked": 0,
+        "total": null,
+        "scope_confirmed": false
+      }
+    },
+    {
+      "id": "d81803f578c5b92593eaa3dc35821089",
+      "number": "1",
+      "kind": "endnote",
+      "note_text": "王小明：《订阅制度研究》，北京：样例出版社，2010年，第22页。",
+      "paragraph": "中文研究认为，“订阅制度的核心在于定期缴付。”",
+      "sentence": "中文研究认为，“订阅制度的核心在于定期缴付。”",
+      "anchor_offset": 23,
+      "quote_candidates": [
+        "订阅制度的核心在于定期缴付。"
+      ],
+      "excerpt": "订阅制度的核心在于定期缴付。",
+      "cited_page": "22",
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "citation_id": "e1",
+      "label": "e1",
+      "origin": "automatic",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "manuscript_name": "thesis-main.docx",
+      "scope_confirmed": false,
+      "total": null,
+      "version": 0,
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "title": "source-a",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 0,
+        "checked": 0,
+        "total": null,
+        "scope_confirmed": false
+      }
+    },
+    {
+      "actor": "合成浏览器测试",
+      "anchor_offset": null,
+      "citation_id": null,
+      "created_at": "2026-11-21T13:17:59.419817+00:00",
+      "history": [],
+      "id": "439afa252bb3c1eb3ea7b338775d62ac",
+      "kind": "manual",
+      "label": "[手工1]",
+      "manuscript_name": "thesis-main.docx",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "note_text": "作者手工登记的示范出处",
+      "number": null,
+      "origin": "manual",
+      "paragraph": null,
+      "request_id": "c4615ae5-ef90-4365-8078-c825ce688580",
+      "scope_confirmed": false,
+      "sentence": "这是一处手打标记对应的论文句。",
+      "total": null,
+      "updated_at": "2026-11-21T13:17:59.419822+00:00",
+      "version": 1,
+      "warnings": [],
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [],
+      "coverage": {
+        "registered": 0,
+        "checked": 0,
+        "total": null,
+        "scope_confirmed": false
+      }
+    }
+  ],
+  "uses": [
+    {
+      "actor": "合成浏览器测试",
+      "checked": true,
+      "claim_links": [
+        {
+          "claim_id": "450d7ff25e47f8765b41c02e1f59cb86",
+          "claim_snapshot": {
+            "id": "450d7ff25e47f8765b41c02e1f59cb86",
+            "text": "订阅缴付款项可在账册中追溯。",
+            "version": 1
+          },
+          "claim_version": 1,
+          "evidence_ids": [
+            "a1516c01725340fa914121fcf9da098a"
+          ],
+          "evidence_snapshots": [
+            {
+              "excerpt": "A subscription of 500 pounds was recorded.",
+              "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+              "id": "a1516c01725340fa914121fcf9da098a",
+              "model_summary": "",
+              "note": "保留逐字原文，新增用途说明。",
+              "page_mapping": {
+                "confirmed": false,
+                "kind": "manual",
+                "labels": {}
+              },
+              "paraphrase": "",
+              "segments": [
+                {
+                  "context_after": "\nThe entry names no donor, and the clerk added a marginal note in a later hand.\n\nThe ledger was audi",
+                  "context_before": "Chapter One: The Early Records\n\nThe society kept its accounts in a large folio volume. ",
+                  "end": 129,
+                  "offset_unit": "unicode_codepoint",
+                  "pdf_page": 2,
+                  "precision": "exact",
+                  "printed_page": null,
+                  "range_rule": "[start,end)",
+                  "start": 87,
+                  "text": "A subscription of 500 pounds was recorded."
+                }
+              ],
+              "source_id": "scc619bed8482bd8b",
+              "source_title": "source-a",
+              "text_origin": "verbatim",
+              "translation": "",
+              "version": 2,
+              "work_id": "0f306dc0e45d4b0f96ac4406b5cead43"
+            }
+          ],
+          "evidence_versions": {
+            "a1516c01725340fa914121fcf9da098a": 2
+          },
+          "reason": "该论点仅由账册实际记录支持。",
+          "role": "support"
+        }
+      ],
+      "created_at": "2026-11-21T13:17:58.236568+00:00",
+      "history": [
+        {
+          "actor": "合成浏览器测试",
+          "checked": true,
+          "claim_links": [
+            {
+              "claim_id": "450d7ff25e47f8765b41c02e1f59cb86",
+              "claim_snapshot": {
+                "id": "450d7ff25e47f8765b41c02e1f59cb86",
+                "text": "订阅缴付款项可在账册中追溯。",
+                "version": 1
+              },
+              "claim_version": 1,
+              "evidence_ids": [
+                "a1516c01725340fa914121fcf9da098a"
+              ],
+              "evidence_snapshots": [
+                {
+                  "excerpt": "A subscription of 500 pounds was recorded.",
+                  "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+                  "id": "a1516c01725340fa914121fcf9da098a",
+                  "model_summary": "",
+                  "note": "保留逐字原文，新增用途说明。",
+                  "page_mapping": {
+                    "confirmed": false,
+                    "kind": "manual",
+                    "labels": {}
+                  },
+                  "paraphrase": "",
+                  "segments": [
+                    {
+                      "context_after": "\nThe entry names no donor, and the clerk added a marginal note in a later hand.\n\nThe ledger was audi",
+                      "context_before": "Chapter One: The Early Records\n\nThe society kept its accounts in a large folio volume. ",
+                      "end": 129,
+                      "offset_unit": "unicode_codepoint",
+                      "pdf_page": 2,
+                      "precision": "exact",
+                      "printed_page": null,
+                      "range_rule": "[start,end)",
+                      "start": 87,
+                      "text": "A subscription of 500 pounds was recorded."
+                    }
+                  ],
+                  "source_id": "scc619bed8482bd8b",
+                  "source_title": "source-a",
+                  "text_origin": "verbatim",
+                  "translation": "",
+                  "version": 2,
+                  "work_id": "0f306dc0e45d4b0f96ac4406b5cead43"
+                }
+              ],
+              "evidence_versions": {
+                "a1516c01725340fa914121fcf9da098a": 2
+              },
+              "reason": "该论点仅由账册实际记录支持。",
+              "role": "support"
+            }
+          ],
+          "created_at": "2026-11-21T13:17:58.236568+00:00",
+          "id": "281630400aca44cb9b6639332861c614",
+          "location_id": "5ea01c56a6995d6007205cf175069fee",
+          "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+          "reason": "逐项核查本引文使用账册证据的范围。",
+          "removed": false,
+          "updated_at": "2026-11-21T13:17:58.236574+00:00",
+          "version": 1,
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "work_snapshot": {
+            "authors": [],
+            "doi": "",
+            "files": [
+              {
+                "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+                "source_id": "scc619bed8482bd8b"
+              }
+            ],
+            "id": "0f306dc0e45d4b0f96ac4406b5cead43",
+            "title": "source-a",
+            "version": 2,
+            "year": ""
+          },
+          "work_version": 2
+        },
+        {
+          "actor": "合成浏览器测试",
+          "checked": true,
+          "claim_links": [
+            {
+              "claim_id": "450d7ff25e47f8765b41c02e1f59cb86",
+              "claim_snapshot": {
+                "id": "450d7ff25e47f8765b41c02e1f59cb86",
+                "text": "订阅缴付款项可在账册中追溯。",
+                "version": 1
+              },
+              "claim_version": 1,
+              "evidence_ids": [
+                "a1516c01725340fa914121fcf9da098a"
+              ],
+              "evidence_snapshots": [
+                {
+                  "excerpt": "A subscription of 500 pounds was recorded.",
+                  "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+                  "id": "a1516c01725340fa914121fcf9da098a",
+                  "model_summary": "",
+                  "note": "保留逐字原文，新增用途说明。",
+                  "page_mapping": {
+                    "confirmed": false,
+                    "kind": "manual",
+                    "labels": {}
+                  },
+                  "paraphrase": "",
+                  "segments": [
+                    {
+                      "context_after": "\nThe entry names no donor, and the clerk added a marginal note in a later hand.\n\nThe ledger was audi",
+                      "context_before": "Chapter One: The Early Records\n\nThe society kept its accounts in a large folio volume. ",
+                      "end": 129,
+                      "offset_unit": "unicode_codepoint",
+                      "pdf_page": 2,
+                      "precision": "exact",
+                      "printed_page": null,
+                      "range_rule": "[start,end)",
+                      "start": 87,
+                      "text": "A subscription of 500 pounds was recorded."
+                    }
+                  ],
+                  "source_id": "scc619bed8482bd8b",
+                  "source_title": "source-a",
+                  "text_origin": "verbatim",
+                  "translation": "",
+                  "version": 2,
+                  "work_id": "0f306dc0e45d4b0f96ac4406b5cead43"
+                }
+              ],
+              "evidence_versions": {
+                "a1516c01725340fa914121fcf9da098a": 2
+              },
+              "reason": "该论点仅由账册实际记录支持。",
+              "role": "support"
+            }
+          ],
+          "created_at": "2026-11-21T13:17:58.236568+00:00",
+          "id": "281630400aca44cb9b6639332861c614",
+          "location_id": "5ea01c56a6995d6007205cf175069fee",
+          "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+          "reason": "逐项核查本引文使用账册证据的范围。",
+          "removed": true,
+          "updated_at": "2026-11-21T13:17:58.520026+00:00",
+          "version": 2,
+          "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+          "work_snapshot": {
+            "authors": [],
+            "doi": "",
+            "files": [
+              {
+                "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+                "source_id": "scc619bed8482bd8b"
+              }
+            ],
+            "id": "0f306dc0e45d4b0f96ac4406b5cead43",
+            "title": "source-a",
+            "version": 2,
+            "year": ""
+          },
+          "work_version": 2
+        }
+      ],
+      "id": "281630400aca44cb9b6639332861c614",
+      "location_id": "5ea01c56a6995d6007205cf175069fee",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "reason": "逐项核查本引文使用账册证据的范围。",
+      "removed": false,
+      "updated_at": "2026-11-21T13:17:59.038414+00:00",
+      "version": 3,
+      "work_id": "0f306dc0e45d4b0f96ac4406b5cead43",
+      "work_snapshot": {
+        "authors": [],
+        "doi": "",
+        "files": [
+          {
+            "file_sha256": "cc619bed8482bd8be5406f1bc4d7af577502099b20f643901034c33f59246e5b",
+            "source_id": "scc619bed8482bd8b"
+          }
+        ],
+        "id": "0f306dc0e45d4b0f96ac4406b5cead43",
+        "title": "source-a",
+        "version": 2,
+        "year": ""
+      },
+      "work_version": 2,
+      "recheck_reasons": [
+        "关联论点版本变化"
+      ],
+      "needs_recheck": true
+    },
+    {
+      "actor": "合成浏览器测试",
+      "checked": true,
+      "claim_links": [
+        {
+          "claim_id": "450d7ff25e47f8765b41c02e1f59cb86",
+          "claim_snapshot": {
+            "id": "450d7ff25e47f8765b41c02e1f59cb86",
+            "text": "在研究史回顾中记述此项已撤回的主张。",
+            "version": 4
+          },
+          "claim_version": 4,
+          "evidence_ids": [],
+          "evidence_snapshots": [],
+          "evidence_versions": {},
+          "reason": "历史背景用途。",
+          "role": "background"
+        }
+      ],
+      "created_at": "2026-11-21T13:18:08.937976+00:00",
+      "history": [],
+      "id": "2d357101134d4195bc17ddcce9dede49",
+      "location_id": "5ea01c56a6995d6007205cf175069fee",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "reason": "仅记述研究史，不采用其结论。",
+      "removed": false,
+      "updated_at": "2026-11-21T13:18:08.937982+00:00",
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "work_snapshot": {
+        "authors": [],
+        "doi": "10.1038/s41586-023-05742-0",
+        "files": [],
+        "id": "27b197f481d242de86ea1aa22deef5db",
+        "title": "公开撤稿案例（仅题录，无全文）",
+        "version": 1,
+        "year": ""
+      },
+      "work_version": 1,
+      "recheck_reasons": [],
+      "needs_recheck": false
+    },
+    {
+      "actor": "合成浏览器测试",
+      "checked": true,
+      "claim_links": [
+        {
+          "claim_id": "c3d7451c8e6c2eba21264276b7fa48df",
+          "claim_snapshot": {
+            "id": "c3d7451c8e6c2eba21264276b7fa48df",
+            "text": "这篇文献的结论不再作为实证依据。",
+            "version": 1
+          },
+          "claim_version": 1,
+          "evidence_ids": [],
+          "evidence_snapshots": [],
+          "evidence_versions": {},
+          "reason": "原有支持关系需要重查。",
+          "role": "support"
+        }
+      ],
+      "created_at": "2026-11-21T13:18:09.438290+00:00",
+      "history": [],
+      "id": "c78f2d06d5334e04bf582ea630f674b9",
+      "location_id": "ba2581b85e1921e23559f33c9a5a5e94",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "reason": "原先作为论证依据，需要替换。",
+      "removed": false,
+      "updated_at": "2026-11-21T13:18:09.438297+00:00",
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "work_snapshot": {
+        "authors": [],
+        "doi": "10.1038/s41586-023-05742-0",
+        "files": [],
+        "id": "27b197f481d242de86ea1aa22deef5db",
+        "title": "公开撤稿案例（仅题录，无全文）",
+        "version": 1,
+        "year": ""
+      },
+      "work_version": 1,
+      "recheck_reasons": [],
+      "needs_recheck": false
+    }
+  ],
+  "counts": {
+    "automatic": 6,
+    "manual": 1
+  },
+  "manuscript": {
+    "name": "thesis-main.docx",
+    "sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+    "verified": true
+  },
+  "warnings": [
+    "注号保留 Word XML ID；显示编号可能因编号重启而不同，请在 Word 中核对。",
+    "正文锚点是提取文本中的字符偏移；支撑句按锚点前文本推断，不代表已确认的引用范围。"
+  ],
+  "publication_updates": [
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:18:18.196002+00:00",
+      "date": "2023-09-01T00:00:00Z",
+      "first_seen": "2026-11-21T13:18:18.195953+00:00",
+      "history": [],
+      "id": "ea91150146166718af158fab7b63dfa2",
+      "jid": "20a28b72bf1d463e",
+      "last_seen": "2026-11-21T13:18:29.156246+00:00",
+      "notice_doi": "10.1038/s41586-023-05742-0",
+      "notice_doi_original": "10.1038/s41586-023-05742-0",
+      "official_url": "https://doi.org/10.1038/s41586-023-05742-0",
+      "raw_type": "expression_of_concern",
+      "sources": [
+        "Crossref",
+        "retraction-watch",
+        "本地快照（Crossref 公开响应）"
+      ],
+      "target_doi": "10.1038/s41586-023-05742-0",
+      "target_doi_original": "10.1038/s41586-023-05742-0",
+      "title": "RETRACTED ARTICLE: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+      "updated_at": "2026-11-21T13:18:18.196005+00:00",
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "current": true
+    },
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:18:18.196538+00:00",
+      "date": "2023-03-24T00:00:00Z",
+      "first_seen": "2026-11-21T13:18:18.195953+00:00",
+      "history": [],
+      "id": "91cf3262253066f53bc06932ced6ed0a",
+      "jid": "20a28b72bf1d463e",
+      "last_seen": "2026-11-21T13:18:29.156246+00:00",
+      "notice_doi": "10.1038/s41586-023-05742-0",
+      "notice_doi_original": "10.1038/s41586-023-05742-0",
+      "official_url": "https://doi.org/10.1038/s41586-023-05742-0",
+      "raw_type": "correction",
+      "sources": [
+        "Crossref",
+        "retraction-watch",
+        "本地快照（Crossref 公开响应）"
+      ],
+      "target_doi": "10.1038/s41586-023-05742-0",
+      "target_doi_original": "10.1038/s41586-023-05742-0",
+      "title": "RETRACTED ARTICLE: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+      "updated_at": "2026-11-21T13:18:18.196544+00:00",
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "current": true
+    },
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:18:18.196587+00:00",
+      "date": "2023-11-07T00:00:00Z",
+      "first_seen": "2026-11-21T13:18:18.195953+00:00",
+      "history": [],
+      "id": "547b2a1e7e623815e0d5e952b2724044",
+      "jid": "20a28b72bf1d463e",
+      "last_seen": "2026-11-21T13:18:29.156246+00:00",
+      "notice_doi": "10.1038/s41586-023-06774-2",
+      "notice_doi_original": "10.1038/s41586-023-06774-2",
+      "official_url": "https://doi.org/10.1038/s41586-023-06774-2",
+      "raw_type": "retraction",
+      "sources": [
+        "Crossref",
+        "publisher",
+        "retraction-watch",
+        "本地快照（Crossref 公开响应）"
+      ],
+      "target_doi": "10.1038/s41586-023-05742-0",
+      "target_doi_original": "10.1038/s41586-023-05742-0",
+      "title": "Retraction Note: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+      "updated_at": "2026-11-21T13:18:18.196589+00:00",
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "current": true
+    }
+  ],
+  "publication_actions": [
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:18:18.617988+00:00",
+      "history": [],
+      "id": "33906b2595a5808215993f1f7bb74c11",
+      "jid": "20a28b72bf1d463e",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "reason": "已补注撤稿情况，仅保留研究史叙述。",
+      "status": "annotated",
+      "update_id": "547b2a1e7e623815e0d5e952b2724044",
+      "update_version": 1,
+      "updated_at": "2026-11-21T13:18:18.617992+00:00",
+      "use_id": "2d357101134d4195bc17ddcce9dede49",
+      "use_version": 1,
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "needs_recheck": false,
+      "recheck_reasons": []
+    },
+    {
+      "actor": "合成浏览器测试",
+      "created_at": "2026-11-21T13:18:18.969385+00:00",
+      "history": [],
+      "id": "5f7baa3807f9ce4129e9ebfc5ec1beca",
+      "jid": "20a28b72bf1d463e",
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "reason": "删除该处实证依赖，换用可核查的独立依据。",
+      "status": "replaced",
+      "update_id": "547b2a1e7e623815e0d5e952b2724044",
+      "update_version": 1,
+      "updated_at": "2026-11-21T13:18:18.969389+00:00",
+      "use_id": "c78f2d06d5334e04bf582ea630f674b9",
+      "use_version": 1,
+      "version": 1,
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "needs_recheck": false,
+      "recheck_reasons": []
+    },
+    {
+      "id": "5d0076d973c7af62eef3d65b09af7be8",
+      "jid": "20a28b72bf1d463e",
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "update_id": "ea91150146166718af158fab7b63dfa2",
+      "use_id": "2d357101134d4195bc17ddcce9dede49",
+      "version": 0,
+      "update_version": 1,
+      "use_version": 1,
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "status": "pending",
+      "reason": "",
+      "actor": null,
+      "created_at": null,
+      "updated_at": null,
+      "history": [],
+      "needs_recheck": false,
+      "recheck_reasons": []
+    },
+    {
+      "id": "3f9f08a1d3f1fb6a1a9486cb0323418f",
+      "jid": "20a28b72bf1d463e",
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "update_id": "ea91150146166718af158fab7b63dfa2",
+      "use_id": "c78f2d06d5334e04bf582ea630f674b9",
+      "version": 0,
+      "update_version": 1,
+      "use_version": 1,
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "status": "pending",
+      "reason": "",
+      "actor": null,
+      "created_at": null,
+      "updated_at": null,
+      "history": [],
+      "needs_recheck": false,
+      "recheck_reasons": []
+    },
+    {
+      "id": "39a36f9859f88b0d4227cc82f5882506",
+      "jid": "20a28b72bf1d463e",
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "update_id": "91cf3262253066f53bc06932ced6ed0a",
+      "use_id": "2d357101134d4195bc17ddcce9dede49",
+      "version": 0,
+      "update_version": 1,
+      "use_version": 1,
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "status": "pending",
+      "reason": "",
+      "actor": null,
+      "created_at": null,
+      "updated_at": null,
+      "history": [],
+      "needs_recheck": false,
+      "recheck_reasons": []
+    },
+    {
+      "id": "26e22814655b1a933e55d288c004c2d3",
+      "jid": "20a28b72bf1d463e",
+      "work_id": "27b197f481d242de86ea1aa22deef5db",
+      "update_id": "91cf3262253066f53bc06932ced6ed0a",
+      "use_id": "c78f2d06d5334e04bf582ea630f674b9",
+      "version": 0,
+      "update_version": 1,
+      "use_version": 1,
+      "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+      "status": "pending",
+      "reason": "",
+      "actor": null,
+      "created_at": null,
+      "updated_at": null,
+      "history": [],
+      "needs_recheck": false,
+      "recheck_reasons": []
+    }
+  ],
+  "publication_queries": [
+    {
+      "actor": "合成浏览器测试",
+      "complete": false,
+      "created_at": "2026-11-21T13:18:18.196623+00:00",
+      "doi": "10.1038/s41586-023-05742-0",
+      "error": {
+        "kind": "timeout",
+        "message": "出版题录查询已超过总时长。",
+        "retry_at": null
+      },
+      "history": [],
+      "id": "4082f7b263a5d54c1255280c1d7db0bd",
+      "jid": "20a28b72bf1d463e",
+      "last_attempt_at": "2026-11-21T13:18:19.151672+00:00",
+      "last_success_at": null,
+      "live_error": {
+        "kind": "timeout",
+        "message": "出版题录查询已超过总时长。",
+        "retry_at": null
+      },
+      "queried_at": "2026-11-19T15:56:57+00:00",
+      "retry_at": null,
+      "snapshot": {
+        "captured_at": "2026-11-19T15:56:57+00:00",
+        "doi": "10.1038/s41586-023-05742-0",
+        "file": "10.1038_s41586-023-05742-0.json",
+        "provider": "Crossref",
+        "request": {
+          "condition": "联网成功采集一次公开题录响应；本次仅保存公开书目字段，未保存论文全文、授权头或私有材料。",
+          "method": "GET",
+          "params": {
+            "filter": "updates:10.1038/s41586-023-05742-0",
+            "offset": 0,
+            "rows": 50
+          },
+          "url": "https://api.crossref.org/works",
+          "user_agent": "Zhiju/0.6"
+        }
+      },
+      "source": "snapshot",
+      "status": "snapshot",
+      "total": 2,
+      "updated_at": "2026-11-21T13:18:29.156246+00:00",
+      "version": 2,
+      "work_id": "27b197f481d242de86ea1aa22deef5db"
+    }
+  ],
+  "snapshot_id": "f90fc163ef35490a77c2ce683096444f",
+  "version": 4,
+  "generated_at": "2026-11-21T13:18:32.041730+00:00",
+  "project": {
+    "id": "20a28b72bf1d463e",
+    "title": "离线证据闭环（演示材料）"
+  },
+  "scope_request": {
+    "claim_ids": null,
+    "evidence_ids": null
+  },
+  "formal_reviews": [
+    {
+      "id": "n1",
+      "sentence": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+      "source_id": null,
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "请匹配此脚注的来源 PDF。",
+        "来源候选尚未人工确认。",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    },
+    {
+      "id": "n2",
+      "sentence": "审计记录表明，“The ledger was audited annually.”",
+      "source_id": null,
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "请匹配此脚注的来源 PDF。",
+        "来源候选尚未人工确认。",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    },
+    {
+      "id": "n3",
+      "sentence": "学会决议写道，“The society resolved to publish its transactions for the benefit of members.”",
+      "source_id": "scc619bed8482bd8b",
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "材料完整性未确认为全文，检索结论只适用于当前文件的可提取文本。",
+        "书页码映射待确认；PDF 标签是嵌入标签，尚未证明与印页一致。",
+        "纸本页码待确认",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    },
+    {
+      "id": "n4",
+      "sentence": "有研究指出，“This passage does not exist in the source.”",
+      "source_id": null,
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "请匹配此脚注的来源 PDF。",
+        "来源候选尚未人工确认。",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    },
+    {
+      "id": "n5",
+      "sentence": "改革之后，“Membership rose sharply after the reform.”",
+      "source_id": null,
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "请匹配此脚注的来源 PDF。",
+        "来源候选尚未人工确认。",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    },
+    {
+      "id": "e1",
+      "sentence": "中文研究认为，“订阅制度的核心在于定期缴付。”",
+      "source_id": null,
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "请匹配此脚注的来源 PDF。",
+        "来源候选尚未人工确认。",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    }
+  ],
+  "coverage_basis": "引用处＋文献；同源多摘录不增加分母；范围未确认不声称全文覆盖"
+}

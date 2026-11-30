@@ -1,0 +1,215 @@
+{
+  "source": "Actual browser-triggered network lookup; not simulated",
+  "view": {
+    "work_id": "ddc9055136de42dca2e1976d8699c631",
+    "doi": "10.1038/s41586-023-05742-0",
+    "query": {
+      "actor": "合成浏览器测试",
+      "complete": false,
+      "created_at": "2026-11-21T13:09:26.383828+00:00",
+      "doi": "10.1038/s41586-023-05742-0",
+      "error": {
+        "kind": "timeout",
+        "message": "出版题录查询超时，已有记录未删除。",
+        "retry_at": null
+      },
+      "history": [],
+      "id": "e927959fab7fa23536338a38d18c3d33",
+      "jid": "ad48069aab1b4f8f",
+      "last_attempt_at": "2026-11-21T13:09:19.829666+00:00",
+      "last_success_at": null,
+      "queried_at": "2026-11-21T13:09:26.382538+00:00",
+      "retry_at": null,
+      "status": "timeout",
+      "total": 0,
+      "updated_at": "2026-11-21T13:09:26.383830+00:00",
+      "version": 1,
+      "work_id": "ddc9055136de42dca2e1976d8699c631",
+      "cache_stale": false,
+      "cached": true
+    },
+    "updates": [],
+    "actions": [],
+    "uses": [
+      {
+        "actor": "合成浏览器测试",
+        "checked": true,
+        "claim_links": [
+          {
+            "claim_id": "0b8c7bb84bdbf24013fffa208575c9e4",
+            "claim_snapshot": {
+              "id": "0b8c7bb84bdbf24013fffa208575c9e4",
+              "text": "在研究史回顾中记述此项已撤回的主张。",
+              "version": 4
+            },
+            "claim_version": 4,
+            "evidence_ids": [],
+            "evidence_snapshots": [],
+            "evidence_versions": {},
+            "reason": "历史背景用途。",
+            "role": "background"
+          }
+        ],
+        "created_at": "2026-11-21T13:09:18.997739+00:00",
+        "history": [],
+        "id": "c98ec508c03d4aab9b80ad449b218d02",
+        "location_id": "654fadf94f5adc6d0e8953f8f5c3e77f",
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "reason": "仅记述研究史，不采用其结论。",
+        "removed": false,
+        "updated_at": "2026-11-21T13:09:18.997746+00:00",
+        "version": 1,
+        "work_id": "ddc9055136de42dca2e1976d8699c631",
+        "work_snapshot": {
+          "authors": [],
+          "doi": "10.1038/s41586-023-05742-0",
+          "files": [],
+          "id": "ddc9055136de42dca2e1976d8699c631",
+          "title": "公开撤稿案例（仅题录，无全文）",
+          "version": 1,
+          "year": ""
+        },
+        "work_version": 1,
+        "recheck_reasons": [],
+        "needs_recheck": false,
+        "location": {
+          "actor": "合成浏览器测试",
+          "anchor_offset": 51,
+          "citation_id": "n1",
+          "cited_page": "12",
+          "created_at": "2026-11-21T13:09:07.948851+00:00",
+          "excerpt": "A subscription of 500 pounds was recorded.",
+          "history": [],
+          "id": "654fadf94f5adc6d0e8953f8f5c3e77f",
+          "kind": "footnote",
+          "label": "n1",
+          "manuscript_name": "thesis-main.docx",
+          "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+          "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 12.",
+          "number": "1",
+          "origin": "automatic",
+          "paragraph": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+          "quote_candidates": [
+            "A subscription of 500 pounds was recorded."
+          ],
+          "scope_confirmed": true,
+          "sentence": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+          "total": 2,
+          "updated_at": "2026-11-21T13:09:07.948856+00:00",
+          "version": 1,
+          "warnings": [
+            "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+            "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+          ],
+          "current": true,
+          "needs_recheck": false,
+          "recheck_reasons": [],
+          "suggestions": [
+            {
+              "work_id": "73b8a5bf7d0b435dbe622fcffcf4852d",
+              "title": "source-a",
+              "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+            }
+          ],
+          "coverage": {
+            "registered": 2,
+            "checked": 1,
+            "total": 2,
+            "scope_confirmed": true
+          }
+        }
+      },
+      {
+        "actor": "合成浏览器测试",
+        "checked": true,
+        "claim_links": [
+          {
+            "claim_id": "75243492259f97caa62fa6f736b320d3",
+            "claim_snapshot": {
+              "id": "75243492259f97caa62fa6f736b320d3",
+              "text": "这篇文献的结论不再作为实证依据。",
+              "version": 1
+            },
+            "claim_version": 1,
+            "evidence_ids": [],
+            "evidence_snapshots": [],
+            "evidence_versions": {},
+            "reason": "原有支持关系需要重查。",
+            "role": "support"
+          }
+        ],
+        "created_at": "2026-11-21T13:09:19.499762+00:00",
+        "history": [],
+        "id": "bea475e7bb004b638f8f8d65085013ba",
+        "location_id": "f19d7502bb10c5b24a53081ae26f915b",
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "reason": "原先作为论证依据，需要替换。",
+        "removed": false,
+        "updated_at": "2026-11-21T13:09:19.499768+00:00",
+        "version": 1,
+        "work_id": "ddc9055136de42dca2e1976d8699c631",
+        "work_snapshot": {
+          "authors": [],
+          "doi": "10.1038/s41586-023-05742-0",
+          "files": [],
+          "id": "ddc9055136de42dca2e1976d8699c631",
+          "title": "公开撤稿案例（仅题录，无全文）",
+          "version": 1,
+          "year": ""
+        },
+        "work_version": 1,
+        "recheck_reasons": [],
+        "needs_recheck": false,
+        "location": {
+          "actor": "合成浏览器测试",
+          "anchor_offset": 41,
+          "citation_id": "n2",
+          "cited_page": "12-13",
+          "created_at": "2026-11-21T13:09:19.499319+00:00",
+          "excerpt": "The ledger was audited annually.",
+          "history": [],
+          "id": "f19d7502bb10c5b24a53081ae26f915b",
+          "kind": "footnote",
+          "label": "n2",
+          "manuscript_name": "thesis-main.docx",
+          "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+          "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 12-13.",
+          "number": "2",
+          "origin": "automatic",
+          "paragraph": "审计记录表明，“The ledger was audited annually.”",
+          "quote_candidates": [
+            "The ledger was audited annually."
+          ],
+          "scope_confirmed": false,
+          "sentence": "审计记录表明，“The ledger was audited annually.”",
+          "total": null,
+          "updated_at": "2026-11-21T13:09:19.499325+00:00",
+          "version": 1,
+          "warnings": [
+            "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+            "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+          ],
+          "current": true,
+          "needs_recheck": false,
+          "recheck_reasons": [],
+          "suggestions": [
+            {
+              "work_id": "73b8a5bf7d0b435dbe622fcffcf4852d",
+              "title": "source-a",
+              "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+            }
+          ],
+          "coverage": {
+            "registered": 1,
+            "checked": 1,
+            "total": null,
+            "scope_confirmed": false
+          }
+        }
+      }
+    ],
+    "candidate_count": 0,
+    "unlinked_count": 5,
+    "outline_only_count": 0
+  }
+}

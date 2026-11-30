@@ -1,0 +1,57 @@
+{
+  "base": "http://127.0.0.1:52608",
+  "checks": [
+    {
+      "name": "manual-preview-cancel-commit",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "duplicate-explicit-merge",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "ris-chinese-bad-batch-conflicts",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "ris-encoding",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "ten-row-pagination-cross-page-selection",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "batch-target-semantics",
+      "status": "failed",
+      "error": "Product defect: explicitly selected separate/non-merge for both rows, but same-batch DOI silently merged the second record\n\n1 !== 0\n"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "timestamp": 1795154668240.042,
+      "url": "http://127.0.0.1:52608/api/session",
+      "networkRequestId": "24864.7"
+    },
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "timestamp": 1795154668245.506,
+      "url": "http://127.0.0.1:52608/favicon.ico",
+      "networkRequestId": "24864.8"
+    }
+  ]
+}

@@ -1,0 +1,1218 @@
+{
+  "preview_id": "PVDEIY8kJSaB4hRQTR0Lx1XojcPN2wdT6E7UlEeIMos",
+  "expires_at": "2026-11-21T12:49:18.782558+00:00",
+  "source": "openalex",
+  "context": {
+    "query": "bibliometrics",
+    "year": null,
+    "open_access": false,
+    "page": 1,
+    "per_page": 20,
+    "queried_at": "2026-11-21T12:19:18.779053+00:00"
+  },
+  "rows": [
+    {
+      "index": 1,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "1",
+      "metadata": {
+        "title": "A bibliometric review of finance bibliometric papers",
+        "doi": "10.1016/j.frl.2021.102520",
+        "doi_original": "https://doi.org/10.1016/j.frl.2021.102520",
+        "authors": [
+          "Ashraf Ali Khan",
+          "John W. Goodell",
+          "M. Kabir Hassan",
+          "Andrea Paltrinieri"
+        ],
+        "year": "2021",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1016/j.frl.2021.102520",
+          "https://openalex.org/W3210188153"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:12c41445ad700c7f32695275b85514e72ef118467565b357fdcc528adf34297a",
+      "identity_keys": [
+        "openalex:12c41445ad700c7f32695275b85514e72ef118467565b357fdcc528adf34297a",
+        "openalex:id:181f3752ddda92d93c698f0fbb96ed0145a8e6ccb76c880d373d9b9d214daff7"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W3210188153",
+        "source_name": "OpenAlex",
+        "fingerprint": "12c41445ad700c7f32695275b85514e72ef118467565b357fdcc528adf34297a",
+        "doi_original": "https://doi.org/10.1016/j.frl.2021.102520",
+        "metadata": {
+          "title": "A bibliometric review of finance bibliometric papers",
+          "doi": "10.1016/j.frl.2021.102520",
+          "doi_original": "https://doi.org/10.1016/j.frl.2021.102520",
+          "authors": [
+            "Ashraf Ali Khan",
+            "John W. Goodell",
+            "M. Kabir Hassan",
+            "Andrea Paltrinieri"
+          ],
+          "year": "2021",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1016/j.frl.2021.102520",
+            "https://openalex.org/W3210188153"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 2,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "2",
+      "metadata": {
+        "title": "Bibliometrics to webometrics",
+        "doi": "10.1177/0165551507087238",
+        "doi_original": "https://doi.org/10.1177/0165551507087238",
+        "authors": [
+          "Mike A Thelwall"
+        ],
+        "year": "2008",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1177/0165551507087238",
+          "https://openalex.org/W2110562193"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:77895c67a58819fc9b974cd843e224c50826bc78e11e75e29f13c303aa50e731",
+      "identity_keys": [
+        "openalex:77895c67a58819fc9b974cd843e224c50826bc78e11e75e29f13c303aa50e731",
+        "openalex:id:aef0133d1b1ed4e53c64d0dd50fd5a22f4442928d02a124d09db9e1777468a78"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2110562193",
+        "source_name": "OpenAlex",
+        "fingerprint": "77895c67a58819fc9b974cd843e224c50826bc78e11e75e29f13c303aa50e731",
+        "doi_original": "https://doi.org/10.1177/0165551507087238",
+        "metadata": {
+          "title": "Bibliometrics to webometrics",
+          "doi": "10.1177/0165551507087238",
+          "doi_original": "https://doi.org/10.1177/0165551507087238",
+          "authors": [
+            "Mike A Thelwall"
+          ],
+          "year": "2008",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1177/0165551507087238",
+            "https://openalex.org/W2110562193"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 3,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "3",
+      "metadata": {
+        "title": "Dictionary of Bibliometrics",
+        "doi": "10.4324/9780203714133",
+        "doi_original": "https://doi.org/10.4324/9780203714133",
+        "authors": [
+          "Virgil P. Diodato",
+          "Peter Gellatly"
+        ],
+        "year": "2013",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.4324/9780203714133",
+          "https://openalex.org/W192816456"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:b73ab1b3083979828c84dd060009a19bf9e2f1360fe053712a0b86159e937db4",
+      "identity_keys": [
+        "openalex:b73ab1b3083979828c84dd060009a19bf9e2f1360fe053712a0b86159e937db4",
+        "openalex:id:4e7a4f4c07a3ec6d78c6fba8da3b7ced6508d4a04b0d7891520fa3dd571fedd9"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W192816456",
+        "source_name": "OpenAlex",
+        "fingerprint": "b73ab1b3083979828c84dd060009a19bf9e2f1360fe053712a0b86159e937db4",
+        "doi_original": "https://doi.org/10.4324/9780203714133",
+        "metadata": {
+          "title": "Dictionary of Bibliometrics",
+          "doi": "10.4324/9780203714133",
+          "doi_original": "https://doi.org/10.4324/9780203714133",
+          "authors": [
+            "Virgil P. Diodato",
+            "Peter Gellatly"
+          ],
+          "year": "2013",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.4324/9780203714133",
+            "https://openalex.org/W192816456"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 4,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "4",
+      "metadata": {
+        "title": "Bibliometrics basics",
+        "doi": "10.3163/1536-5050.103.4.013",
+        "doi_original": "https://doi.org/10.3163/1536-5050.103.4.013",
+        "authors": [
+          "I. Diane Cooper"
+        ],
+        "year": "2015",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.3163/1536-5050.103.4.013",
+          "https://openalex.org/W4231988333"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:9f5f1be0e9f04302854f3cf1cc9c5b2d9bab225655d7866b38b9259660cecc64",
+      "identity_keys": [
+        "openalex:9f5f1be0e9f04302854f3cf1cc9c5b2d9bab225655d7866b38b9259660cecc64",
+        "openalex:id:22a1dd6b40d29510c3191b6ec199879bcc2deb30af06f0dd07dfff54d91c7537"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4231988333",
+        "source_name": "OpenAlex",
+        "fingerprint": "9f5f1be0e9f04302854f3cf1cc9c5b2d9bab225655d7866b38b9259660cecc64",
+        "doi_original": "https://doi.org/10.3163/1536-5050.103.4.013",
+        "metadata": {
+          "title": "Bibliometrics basics",
+          "doi": "10.3163/1536-5050.103.4.013",
+          "doi_original": "https://doi.org/10.3163/1536-5050.103.4.013",
+          "authors": [
+            "I. Diane Cooper"
+          ],
+          "year": "2015",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.3163/1536-5050.103.4.013",
+            "https://openalex.org/W4231988333"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 5,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "5",
+      "metadata": {
+        "title": "Bibliometric Study of Literature on Bibliometrics",
+        "doi": "10.14429/dbit.26.1.3672",
+        "doi_original": "https://doi.org/10.14429/dbit.26.1.3672",
+        "authors": [
+          "Swapan Kumar Patra",
+          "Partha Bhattacharya",
+          "Neera Verma"
+        ],
+        "year": "2006",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.14429/dbit.26.1.3672",
+          "http://eprints.rclis.org/23781/",
+          "https://openalex.org/W4245657047"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:03ec99cccbbb52cc10d20f9668dff82c8f27950c69e4f93ea4d360554fff7fc4",
+      "identity_keys": [
+        "openalex:03ec99cccbbb52cc10d20f9668dff82c8f27950c69e4f93ea4d360554fff7fc4",
+        "openalex:id:460a062188c6fc4cac80fcda2bf361944d1b3c11b90c96e492ca189e90187964"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4245657047",
+        "source_name": "OpenAlex",
+        "fingerprint": "03ec99cccbbb52cc10d20f9668dff82c8f27950c69e4f93ea4d360554fff7fc4",
+        "doi_original": "https://doi.org/10.14429/dbit.26.1.3672",
+        "metadata": {
+          "title": "Bibliometric Study of Literature on Bibliometrics",
+          "doi": "10.14429/dbit.26.1.3672",
+          "doi_original": "https://doi.org/10.14429/dbit.26.1.3672",
+          "authors": [
+            "Swapan Kumar Patra",
+            "Partha Bhattacharya",
+            "Neera Verma"
+          ],
+          "year": "2006",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.14429/dbit.26.1.3672",
+            "http://eprints.rclis.org/23781/",
+            "https://openalex.org/W4245657047"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 6,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "6",
+      "metadata": {
+        "title": "Bibliometric studies in tourism",
+        "doi": "10.1016/j.annals.2016.10.006",
+        "doi_original": "https://doi.org/10.1016/j.annals.2016.10.006",
+        "authors": [
+          "Mehmet Ali Köseoğlu",
+          "Roya Rahimi",
+          "Fevzi Okumuş",
+          "Jingyan Liu"
+        ],
+        "year": "2016",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1016/j.annals.2016.10.006",
+          "http://hdl.handle.net/2436/620212",
+          "https://openalex.org/W2547578549"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:66dea38481d34d9879dc33ac61aaf51541a82172c104e8d07c23caa103476649",
+      "identity_keys": [
+        "openalex:66dea38481d34d9879dc33ac61aaf51541a82172c104e8d07c23caa103476649",
+        "openalex:id:9f454d9c2ca83a7c081493d5905f2b7a87e54095b311e6b4dcf7b4a2b2874ba1"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2547578549",
+        "source_name": "OpenAlex",
+        "fingerprint": "66dea38481d34d9879dc33ac61aaf51541a82172c104e8d07c23caa103476649",
+        "doi_original": "https://doi.org/10.1016/j.annals.2016.10.006",
+        "metadata": {
+          "title": "Bibliometric studies in tourism",
+          "doi": "10.1016/j.annals.2016.10.006",
+          "doi_original": "https://doi.org/10.1016/j.annals.2016.10.006",
+          "authors": [
+            "Mehmet Ali Köseoğlu",
+            "Roya Rahimi",
+            "Fevzi Okumuş",
+            "Jingyan Liu"
+          ],
+          "year": "2016",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1016/j.annals.2016.10.006",
+            "http://hdl.handle.net/2436/620212",
+            "https://openalex.org/W2547578549"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 7,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "7",
+      "metadata": {
+        "title": "Scholarly communication and bibliometrics",
+        "doi": "10.1002/aris.1440360102",
+        "doi_original": "https://doi.org/10.1002/aris.1440360102",
+        "authors": [
+          "Christine L. Borgman",
+          "Jonathan Furner"
+        ],
+        "year": "2002",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1002/aris.1440360102",
+          "https://openalex.org/W2069613886"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:10a00e3dbf3cb7f62237a5d6225089a76d4021f5560093ab3f5521fe6ce46d3a",
+      "identity_keys": [
+        "openalex:10a00e3dbf3cb7f62237a5d6225089a76d4021f5560093ab3f5521fe6ce46d3a",
+        "openalex:id:0c1c329b26813cc6c20379415ad015ee0d07392cddd81db5a8f21bbafe15ca02"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2069613886",
+        "source_name": "OpenAlex",
+        "fingerprint": "10a00e3dbf3cb7f62237a5d6225089a76d4021f5560093ab3f5521fe6ce46d3a",
+        "doi_original": "https://doi.org/10.1002/aris.1440360102",
+        "metadata": {
+          "title": "Scholarly communication and bibliometrics",
+          "doi": "10.1002/aris.1440360102",
+          "doi_original": "https://doi.org/10.1002/aris.1440360102",
+          "authors": [
+            "Christine L. Borgman",
+            "Jonathan Furner"
+          ],
+          "year": "2002",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1002/aris.1440360102",
+            "https://openalex.org/W2069613886"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 8,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "8",
+      "metadata": {
+        "title": "Toward a definition of “bibliometrics”",
+        "doi": "10.1007/bf02016680",
+        "doi_original": "https://doi.org/10.1007/bf02016680",
+        "authors": [
+          "Robert N. Broadus"
+        ],
+        "year": "1987",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1007/bf02016680",
+          "https://openalex.org/W2069134922"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:89a2df422d85d90a95742a475ae05e0f6a2ce8781e00da0a4cd7cc748f4922fd",
+      "identity_keys": [
+        "openalex:89a2df422d85d90a95742a475ae05e0f6a2ce8781e00da0a4cd7cc748f4922fd",
+        "openalex:id:62a3faf2a8cce74b1dbb75424cd9eb765807dac755edaa485e09e4ffcaa9b430"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2069134922",
+        "source_name": "OpenAlex",
+        "fingerprint": "89a2df422d85d90a95742a475ae05e0f6a2ce8781e00da0a4cd7cc748f4922fd",
+        "doi_original": "https://doi.org/10.1007/bf02016680",
+        "metadata": {
+          "title": "Toward a definition of “bibliometrics”",
+          "doi": "10.1007/bf02016680",
+          "doi_original": "https://doi.org/10.1007/bf02016680",
+          "authors": [
+            "Robert N. Broadus"
+          ],
+          "year": "1987",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1007/bf02016680",
+            "https://openalex.org/W2069134922"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 9,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "9",
+      "metadata": {
+        "title": "Bibliometric Analysis: The Main Steps",
+        "doi": "10.3390/encyclopedia4020065",
+        "doi_original": "https://doi.org/10.3390/encyclopedia4020065",
+        "authors": [
+          "Ioannis Passas"
+        ],
+        "year": "2024",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.3390/encyclopedia4020065",
+          "https://openalex.org/W4399882939"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:a47ddecfb7a159f94210c6ff24f4d9fe0395ef765a85f6bcd4d1bc66b1e38adb",
+      "identity_keys": [
+        "openalex:a47ddecfb7a159f94210c6ff24f4d9fe0395ef765a85f6bcd4d1bc66b1e38adb",
+        "openalex:id:3dc48530ea58e2585aecbe4ae86772d64141dac767d422514d2be926c92456b1"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4399882939",
+        "source_name": "OpenAlex",
+        "fingerprint": "a47ddecfb7a159f94210c6ff24f4d9fe0395ef765a85f6bcd4d1bc66b1e38adb",
+        "doi_original": "https://doi.org/10.3390/encyclopedia4020065",
+        "metadata": {
+          "title": "Bibliometric Analysis: The Main Steps",
+          "doi": "10.3390/encyclopedia4020065",
+          "doi_original": "https://doi.org/10.3390/encyclopedia4020065",
+          "authors": [
+            "Ioannis Passas"
+          ],
+          "year": "2024",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.3390/encyclopedia4020065",
+            "https://openalex.org/W4399882939"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 10,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "10",
+      "metadata": {
+        "title": "Smart bibliometrics: an integrated method of science mapping and bibliometric analysis",
+        "doi": "10.1007/s11192-022-04406-6",
+        "doi_original": "https://doi.org/10.1007/s11192-022-04406-6",
+        "authors": [
+          "Vilker Zucolotto Pessin",
+          "Luciana Harue Yamane",
+          "Renato Ribeiro Siman"
+        ],
+        "year": "2022",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1007/s11192-022-04406-6",
+          "https://openalex.org/W4281264016"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:2aa8facd236c9e856acaa39c49ed55d990f4b4e6ae5c303f49bf1b144d016104",
+      "identity_keys": [
+        "openalex:2aa8facd236c9e856acaa39c49ed55d990f4b4e6ae5c303f49bf1b144d016104",
+        "openalex:id:ce4461e611da221c411977f62a0fccdbc7ad56f97410ca866c11fd149d5b1830"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4281264016",
+        "source_name": "OpenAlex",
+        "fingerprint": "2aa8facd236c9e856acaa39c49ed55d990f4b4e6ae5c303f49bf1b144d016104",
+        "doi_original": "https://doi.org/10.1007/s11192-022-04406-6",
+        "metadata": {
+          "title": "Smart bibliometrics: an integrated method of science mapping and bibliometric analysis",
+          "doi": "10.1007/s11192-022-04406-6",
+          "doi_original": "https://doi.org/10.1007/s11192-022-04406-6",
+          "authors": [
+            "Vilker Zucolotto Pessin",
+            "Luciana Harue Yamane",
+            "Renato Ribeiro Siman"
+          ],
+          "year": "2022",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1007/s11192-022-04406-6",
+            "https://openalex.org/W4281264016"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 11,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "11",
+      "metadata": {
+        "title": "Bibliometric analysis of bibliometric studies in the field of tourism and hospitality",
+        "doi": "10.1108/jhti-10-2021-0291",
+        "doi_original": "https://doi.org/10.1108/jhti-10-2021-0291",
+        "authors": [
+          "Pembe Ülker",
+          "Mustafa Ülker",
+          "Kurtuluş Karamustafa"
+        ],
+        "year": "2022",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1108/jhti-10-2021-0291",
+          "https://openalex.org/W4225376714"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:aa0fb0b406e33e2c1b440c03b285f7eaba193b3f84ca3f2f22989eded0e8e846",
+      "identity_keys": [
+        "openalex:aa0fb0b406e33e2c1b440c03b285f7eaba193b3f84ca3f2f22989eded0e8e846",
+        "openalex:id:152b7413bc7a5007d08d53e72f6a5a499bce18f80b87310bec8d91c69a63b41d"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4225376714",
+        "source_name": "OpenAlex",
+        "fingerprint": "aa0fb0b406e33e2c1b440c03b285f7eaba193b3f84ca3f2f22989eded0e8e846",
+        "doi_original": "https://doi.org/10.1108/jhti-10-2021-0291",
+        "metadata": {
+          "title": "Bibliometric analysis of bibliometric studies in the field of tourism and hospitality",
+          "doi": "10.1108/jhti-10-2021-0291",
+          "doi_original": "https://doi.org/10.1108/jhti-10-2021-0291",
+          "authors": [
+            "Pembe Ülker",
+            "Mustafa Ülker",
+            "Kurtuluş Karamustafa"
+          ],
+          "year": "2022",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1108/jhti-10-2021-0291",
+            "https://openalex.org/W4225376714"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 12,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "12",
+      "metadata": {
+        "title": "Application of bibliometrics in medicine: a historical bibliometrics analysis",
+        "doi": "10.1111/hir.12295",
+        "doi_original": "https://doi.org/10.1111/hir.12295",
+        "authors": [
+          "Peter Kokol",
+          "Helena Blažun Vošner",
+          "Jernej Završnik"
+        ],
+        "year": "2020",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1111/hir.12295",
+          "https://openalex.org/W3003683721"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:1be94c098722b61eb0b2324ffde97ac5b66c3e29a24bd7be5ebc67c302d61e81",
+      "identity_keys": [
+        "openalex:1be94c098722b61eb0b2324ffde97ac5b66c3e29a24bd7be5ebc67c302d61e81",
+        "openalex:id:3e51276d40a025779cfbbc7e55a8faf0e133b844c771e0839a153a4917bd2555"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W3003683721",
+        "source_name": "OpenAlex",
+        "fingerprint": "1be94c098722b61eb0b2324ffde97ac5b66c3e29a24bd7be5ebc67c302d61e81",
+        "doi_original": "https://doi.org/10.1111/hir.12295",
+        "metadata": {
+          "title": "Application of bibliometrics in medicine: a historical bibliometrics analysis",
+          "doi": "10.1111/hir.12295",
+          "doi_original": "https://doi.org/10.1111/hir.12295",
+          "authors": [
+            "Peter Kokol",
+            "Helena Blažun Vošner",
+            "Jernej Završnik"
+          ],
+          "year": "2020",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1111/hir.12295",
+            "https://openalex.org/W3003683721"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 13,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "13",
+      "metadata": {
+        "title": "Scientific workflows for bibliometrics",
+        "doi": "10.1007/s11192-016-1885-6",
+        "doi_original": "https://doi.org/10.1007/s11192-016-1885-6",
+        "authors": [
+          "Arzu Tuğçe Güler",
+          "Cathelijn J. F. Waaijer",
+          "Magnus Palmblad"
+        ],
+        "year": "2016",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1007/s11192-016-1885-6",
+          "https://openalex.org/W2285085441"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:950b7efbb2257a504479543a69c7f0c4af540edf0bc9a93512c8019c0d7e54dc",
+      "identity_keys": [
+        "openalex:950b7efbb2257a504479543a69c7f0c4af540edf0bc9a93512c8019c0d7e54dc",
+        "openalex:id:3a80a4fff4eeb95fef175d05ef8c85af78afe78203c3acacb2419b3151003ce7"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2285085441",
+        "source_name": "OpenAlex",
+        "fingerprint": "950b7efbb2257a504479543a69c7f0c4af540edf0bc9a93512c8019c0d7e54dc",
+        "doi_original": "https://doi.org/10.1007/s11192-016-1885-6",
+        "metadata": {
+          "title": "Scientific workflows for bibliometrics",
+          "doi": "10.1007/s11192-016-1885-6",
+          "doi_original": "https://doi.org/10.1007/s11192-016-1885-6",
+          "authors": [
+            "Arzu Tuğçe Güler",
+            "Cathelijn J. F. Waaijer",
+            "Magnus Palmblad"
+          ],
+          "year": "2016",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1007/s11192-016-1885-6",
+            "https://openalex.org/W2285085441"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 14,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "14",
+      "metadata": {
+        "title": "Bibliometrics: Methods for studying academic publishing",
+        "doi": "10.1007/s40037-021-00695-4",
+        "doi_original": "https://doi.org/10.1007/s40037-021-00695-4",
+        "authors": [
+          "Anton Ninkov",
+          "Jason R. Frank",
+          "Lauren A. Maggio"
+        ],
+        "year": "2021",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1007/s40037-021-00695-4",
+          "https://openalex.org/W4200395585"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:942b366b218363d1c7aa1719b7f57a136f6f5368d9baf80a82e9fbe86a88211d",
+      "identity_keys": [
+        "openalex:942b366b218363d1c7aa1719b7f57a136f6f5368d9baf80a82e9fbe86a88211d",
+        "openalex:id:dc80010331bb467ba4785d827d0bb9efcc248cbb73034fb00364cb13892acc92"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4200395585",
+        "source_name": "OpenAlex",
+        "fingerprint": "942b366b218363d1c7aa1719b7f57a136f6f5368d9baf80a82e9fbe86a88211d",
+        "doi_original": "https://doi.org/10.1007/s40037-021-00695-4",
+        "metadata": {
+          "title": "Bibliometrics: Methods for studying academic publishing",
+          "doi": "10.1007/s40037-021-00695-4",
+          "doi_original": "https://doi.org/10.1007/s40037-021-00695-4",
+          "authors": [
+            "Anton Ninkov",
+            "Jason R. Frank",
+            "Lauren A. Maggio"
+          ],
+          "year": "2021",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1007/s40037-021-00695-4",
+            "https://openalex.org/W4200395585"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 15,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "15",
+      "metadata": {
+        "title": "The Literature of Bibliometrics, Scientometrics, and Informetrics",
+        "doi": "10.1023/a:1017919924342",
+        "doi_original": "https://doi.org/10.1023/a:1017919924342",
+        "authors": [
+          "William W. Hood",
+          "Concepción Shimizu Wilson"
+        ],
+        "year": "2001",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1023/a:1017919924342",
+          "https://openalex.org/W1888811121"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:a84670edd8bdb180eaa1828fa4a11c1cd02db75b08761fffc6dd2149055fb522",
+      "identity_keys": [
+        "openalex:a84670edd8bdb180eaa1828fa4a11c1cd02db75b08761fffc6dd2149055fb522",
+        "openalex:id:59c6b707c469c2b8714be5ee8654ca4a66d8a63af507616e5cef412c86008954"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W1888811121",
+        "source_name": "OpenAlex",
+        "fingerprint": "a84670edd8bdb180eaa1828fa4a11c1cd02db75b08761fffc6dd2149055fb522",
+        "doi_original": "https://doi.org/10.1023/a:1017919924342",
+        "metadata": {
+          "title": "The Literature of Bibliometrics, Scientometrics, and Informetrics",
+          "doi": "10.1023/a:1017919924342",
+          "doi_original": "https://doi.org/10.1023/a:1017919924342",
+          "authors": [
+            "William W. Hood",
+            "Concepción Shimizu Wilson"
+          ],
+          "year": "2001",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1023/a:1017919924342",
+            "https://openalex.org/W1888811121"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 16,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "16",
+      "metadata": {
+        "title": "Bibliometrics: Global gender disparities in science",
+        "doi": "10.1038/504211a",
+        "doi_original": "https://doi.org/10.1038/504211a",
+        "authors": [
+          "Vincent Larivière",
+          "Chaoqun Ni",
+          "Yves Gingras",
+          "Blaise Cronin",
+          "Cassidy R. Sugimoto"
+        ],
+        "year": "2013",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1038/504211a",
+          "https://openalex.org/W2050990045"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:f326aae6e5b12f4b7f5e54b2fc149d81bcc68014e3bb7580151e66ac744225d5",
+      "identity_keys": [
+        "openalex:f326aae6e5b12f4b7f5e54b2fc149d81bcc68014e3bb7580151e66ac744225d5",
+        "openalex:id:16c432e57703d6a63d9a43c6bb12a5137027f91f16c379147de4d0d2e4e2da1d"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2050990045",
+        "source_name": "OpenAlex",
+        "fingerprint": "f326aae6e5b12f4b7f5e54b2fc149d81bcc68014e3bb7580151e66ac744225d5",
+        "doi_original": "https://doi.org/10.1038/504211a",
+        "metadata": {
+          "title": "Bibliometrics: Global gender disparities in science",
+          "doi": "10.1038/504211a",
+          "doi_original": "https://doi.org/10.1038/504211a",
+          "authors": [
+            "Vincent Larivière",
+            "Chaoqun Ni",
+            "Yves Gingras",
+            "Blaise Cronin",
+            "Cassidy R. Sugimoto"
+          ],
+          "year": "2013",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1038/504211a",
+            "https://openalex.org/W2050990045"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 17,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "17",
+      "metadata": {
+        "title": "A bibliometric analysis of literature on bibliometrics in recent half-century",
+        "doi": "10.1177/01655515231191233",
+        "doi_original": "https://doi.org/10.1177/01655515231191233",
+        "authors": [
+          "Peng‐Hui Lyu",
+          "Xiuli Liu",
+          "Ting Yao"
+        ],
+        "year": "2023",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1177/01655515231191233",
+          "https://openalex.org/W4386031268"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:d0fa5f23c205faf8d67fb77e6ed9a62a8722e9a495693bf3c9fb932bf5a48083",
+      "identity_keys": [
+        "openalex:d0fa5f23c205faf8d67fb77e6ed9a62a8722e9a495693bf3c9fb932bf5a48083",
+        "openalex:id:2d3d38af7f2893b8f4a2ca3da3c2dbbd4a95a659829add2cfeb284667ea8ddfb"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4386031268",
+        "source_name": "OpenAlex",
+        "fingerprint": "d0fa5f23c205faf8d67fb77e6ed9a62a8722e9a495693bf3c9fb932bf5a48083",
+        "doi_original": "https://doi.org/10.1177/01655515231191233",
+        "metadata": {
+          "title": "A bibliometric analysis of literature on bibliometrics in recent half-century",
+          "doi": "10.1177/01655515231191233",
+          "doi_original": "https://doi.org/10.1177/01655515231191233",
+          "authors": [
+            "Peng‐Hui Lyu",
+            "Xiuli Liu",
+            "Ting Yao"
+          ],
+          "year": "2023",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1177/01655515231191233",
+            "https://openalex.org/W4386031268"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 18,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "18",
+      "metadata": {
+        "title": "BIBLIOMETRICS AS A RESEARCH FIELD A course on theory and application of bibliometric indicators",
+        "doi": "",
+        "doi_original": "",
+        "authors": [
+          "Wolfgang Glänzel"
+        ],
+        "year": "2003",
+        "edition": "",
+        "urls": [
+          "http://yunus.hacettepe.edu.tr/~tonta/courses/spring2011/bby704/bibliometrics-as-a-research-field-Bib_Module_KUL.pdf",
+          "https://openalex.org/W2159419130"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:ddf344e0282d59f8e21395620edbb4cbc96047b684ce8466fc135e854103ca71",
+      "identity_keys": [
+        "openalex:ddf344e0282d59f8e21395620edbb4cbc96047b684ce8466fc135e854103ca71",
+        "openalex:id:27549951195882e44d907e5a9aaa5b339ba3d05158b345d637feb6d3cf525646"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2159419130",
+        "source_name": "OpenAlex",
+        "fingerprint": "ddf344e0282d59f8e21395620edbb4cbc96047b684ce8466fc135e854103ca71",
+        "doi_original": "",
+        "metadata": {
+          "title": "BIBLIOMETRICS AS A RESEARCH FIELD A course on theory and application of bibliometric indicators",
+          "doi": "",
+          "doi_original": "",
+          "authors": [
+            "Wolfgang Glänzel"
+          ],
+          "year": "2003",
+          "edition": "",
+          "urls": [
+            "http://yunus.hacettepe.edu.tr/~tonta/courses/spring2011/bby704/bibliometrics-as-a-research-field-Bib_Module_KUL.pdf",
+            "https://openalex.org/W2159419130"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 19,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "19",
+      "metadata": {
+        "title": "How to conduct a bibliometric analysis: An overview and guidelines",
+        "doi": "10.1016/j.jbusres.2021.04.070",
+        "doi_original": "https://doi.org/10.1016/j.jbusres.2021.04.070",
+        "authors": [
+          "Naveen Donthu",
+          "Satish Kumar",
+          "Debmalya Mukherjee",
+          "Nitesh Pandey",
+          "Weng Marc Lim"
+        ],
+        "year": "2021",
+        "edition": "",
+        "urls": [
+          "https://doi.org/10.1016/j.jbusres.2021.04.070",
+          "https://openalex.org/W3160856016"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:7d2917eeb7381b2a64ccc9ca976b4006f68b2ef29994adccd4dc4ac82a3a0111",
+      "identity_keys": [
+        "openalex:7d2917eeb7381b2a64ccc9ca976b4006f68b2ef29994adccd4dc4ac82a3a0111",
+        "openalex:id:a3ceef18421d18ce60ee74cca46c18f6603de849bc03df015702cbb8fae37108"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W3160856016",
+        "source_name": "OpenAlex",
+        "fingerprint": "7d2917eeb7381b2a64ccc9ca976b4006f68b2ef29994adccd4dc4ac82a3a0111",
+        "doi_original": "https://doi.org/10.1016/j.jbusres.2021.04.070",
+        "metadata": {
+          "title": "How to conduct a bibliometric analysis: An overview and guidelines",
+          "doi": "10.1016/j.jbusres.2021.04.070",
+          "doi_original": "https://doi.org/10.1016/j.jbusres.2021.04.070",
+          "authors": [
+            "Naveen Donthu",
+            "Satish Kumar",
+            "Debmalya Mukherjee",
+            "Nitesh Pandey",
+            "Weng Marc Lim"
+          ],
+          "year": "2021",
+          "edition": "",
+          "urls": [
+            "https://doi.org/10.1016/j.jbusres.2021.04.070",
+            "https://openalex.org/W3160856016"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    },
+    {
+      "index": 20,
+      "errors": [],
+      "warnings": [],
+      "candidate_id": "20",
+      "metadata": {
+        "title": "Statistical bibliography or bibliometrics",
+        "doi": "",
+        "doi_original": "",
+        "authors": [
+          "Angela E. Pritchard"
+        ],
+        "year": "1969",
+        "edition": "",
+        "urls": [
+          "http://ci.nii.ac.jp/naid/10016754266",
+          "https://openalex.org/W2275696275"
+        ]
+      },
+      "duplicate": null,
+      "batch_duplicates": [],
+      "conflicts": [],
+      "similar": [],
+      "import_key": "openalex:2efb3cf07f1df6977b0456b3815106bf187baff0b75109476fb8c49a05a378fc",
+      "identity_keys": [
+        "openalex:2efb3cf07f1df6977b0456b3815106bf187baff0b75109476fb8c49a05a378fc",
+        "openalex:id:afad44051e21d3955fd133ccbaae84d8e82fd0b39644a37eba3cad3bac203ad4"
+      ],
+      "provenance": {
+        "source": "openalex",
+        "source_id": "https://openalex.org/W2275696275",
+        "source_name": "OpenAlex",
+        "fingerprint": "2efb3cf07f1df6977b0456b3815106bf187baff0b75109476fb8c49a05a378fc",
+        "doi_original": "",
+        "metadata": {
+          "title": "Statistical bibliography or bibliometrics",
+          "doi": "",
+          "doi_original": "",
+          "authors": [
+            "Angela E. Pritchard"
+          ],
+          "year": "1969",
+          "edition": "",
+          "urls": [
+            "http://ci.nii.ac.jp/naid/10016754266",
+            "https://openalex.org/W2275696275"
+          ]
+        },
+        "query": "bibliometrics",
+        "year": null,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-21T12:19:18.779053+00:00"
+      }
+    }
+  ],
+  "search": {
+    "query": "bibliometrics",
+    "year": null,
+    "open_access": false,
+    "page": 1,
+    "per_page": 20,
+    "status": "success",
+    "error": null,
+    "retry_at": null,
+    "last_attempt_at": "2026-11-21T12:19:14.161590+00:00",
+    "last_success_at": "2026-11-21T12:19:18.779453+00:00",
+    "queried_at": "2026-11-21T12:19:18.779053+00:00",
+    "total": 493884,
+    "has_more": true,
+    "cached": false,
+    "cache_stale": false
+  }
+}

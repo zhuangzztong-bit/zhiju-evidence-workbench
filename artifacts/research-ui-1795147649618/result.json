@@ -1,0 +1,11 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "setup",
+      "status": "failed",
+      "error": "DOM.scrollIntoViewIfNeeded: {\"code\":-32000,\"message\":\"Node is detached from document\"}"
+    }
+  ],
+  "errors": []
+}

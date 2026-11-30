@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-11-21",
+  "reference": "v0.5 (D:\\CodexWork\\Zhiju-Qoder-v05)",
+  "replica": "v0.6 (D:\\CodexWork\\Zhiju-Qoder-v06)",
+  "method": "同一回放脚本分别打 v0.5 与 v0.6 两个实例，对归一化后的请求日志逐条比对；上传瞬间的异步笔记状态按 harness 的 settle_uploads 规则中性化。",
+  "scenarios": [
+    {
+      "scenario": "core",
+      "entries": 132,
+      "diff_count": 3,
+      "delivery_consistency_problems": 0,
+      "expectation_problems": 0,
+      "differences": [
+        {
+          "index": 15,
+          "step": "workbench js",
+          "path": "/workbench.js",
+          "fields": [
+            "body_size",
+            "body_text"
+          ],
+          "insert_hunks": 8,
+          "extended_hunks": 1,
+          "rewritten_hunks": 2,
+          "classification": "additive-with-reviewed-rewrite",
+          "judge_review": [
+            {
+              "removed": "function canLeave() { return !state.dirty || window.confirm(\"当前页面有尚未保存的修改。确定放弃这些修改并切换吗？\"); }",
+              "replacement": "function canLeave() { if (!state.dirty) return true; if (!window.confirm(\"当前页面有尚未保存的修改。确定放弃这些修改并切换吗？\")) return false; $$('form[data-unsaved]').forEach(form => { delete form.dataset.unsaved; }); return true; }\ndocument.addEventListener('input', () => { state.editSequence = (state.editSequence || 0) + 1; }, true);",
+              "reviewer_note": "v0.5 判断保持不变：dirty -> confirm -> 取消则不跳转。v0.6 额外清除 form[data-unsaved] 标记，使第四个标签页也能安全离开；浏览器验收 artifacts/research-ui-1795267070795（36/36）确认未保存表单拦截仍然有效。"
+            },
+            {
+              "removed": "  if (breadcrumb) breadcrumb.innerHTML = `科研工作流 <span>/</span> ${state.tab === \"notes\" ? \"阅读笔记\" : \"引文核验\"}`;",
+              "replacement": "  if (breadcrumb) breadcrumb.innerHTML = `科研工作流 <span>/</span> ${({notes:\"阅读笔记\",research:\"论点与证据\",sources:\"来源文献\"})[state.tab] || \"引文核验\"}`;",
+              "reviewer_note": "v0.5 标签显示不变：notes -> 阅读笔记，citations -> 引文核验（缺省）。v0.6 新增 research -> 论点与证据，并把 sources 标签的显示文字由 引文核验 更正为 来源文献（仅显示文字，不改变行为）。"
+            }
+          ]
+        },
+        {
+          "index": 28,
+          "step": "op orders page",
+          "path": "/operator",
+          "fields": [
+            "body_size",
+            "body_text"
+          ],
+          "insert_hunks": 0,
+          "extended_hunks": 1,
+          "rewritten_hunks": 0,
+          "classification": "additive-research"
+        },
+        {
+          "index": 31,
+          "step": "app page cust1",
+          "path": "/app",
+          "fields": [
+            "body_size",
+            "body_text"
+          ],
+          "insert_hunks": 1,
+          "extended_hunks": 3,
+          "rewritten_hunks": 0,
+          "classification": "additive-research"
+        }
+      ],
+      "unreviewed": [],
+      "legacy_regression_count": 0
+    },
+    {
+      "scenario": "orders",
+      "entries": 86,
+      "diff_count": 20,
+      "delivery_consistency_problems": 0,
+      "expectation_problems": 0,
+      "differences": [
+        {
+          "index": 7,
+          "step": "submit order",
+          "path": "/api/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 8,
+          "step": "submit duplicate",
+          "path": "/api/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 13,
+          "step": "operator queue",
+          "path": "/api/operator/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/orders[0]/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 15,
+          "step": "op2 reads oid1",
+          "path": "/api/operator/orders/<ID5:id>",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 20,
+          "step": "op1 take",
+          "path": "/api/operator/orders/<ID5:id>/action",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 43,
+          "step": "request materials",
+          "path": "/api/operator/orders/<ID5:id>/action",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 47,
+          "step": "cust1 adds pdf",
+          "path": "/api/orders/<ID5:id>/files?kind=pdf&name=notes-long.pdf",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 48,
+          "step": "respond materials",
+          "path": "/api/orders/<ID5:id>/action",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 52,
+          "step": "deliver v1",
+          "path": "/api/operator/orders/<ID5:id>/deliver",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 53,
+          "step": "order delivered",
+          "path": "/api/orders/<ID5:id>",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 65,
+          "step": "request revision",
+          "path": "/api/orders/<ID5:id>/action",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 67,
+          "step": "deliver v2",
+          "path": "/api/operator/orders/<ID5:id>/deliver",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 76,
+          "step": "accept",
+          "path": "/api/orders/<ID5:id>/action",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 78,
+          "step": "order final",
+          "path": "/api/orders/<ID5:id>",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 79,
+          "step": "submit order2",
+          "path": "/api/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 80,
+          "step": "cust2 submit",
+          "path": "/api/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 81,
+          "step": "cust2 cancel",
+          "path": "/api/orders/<ID30:id>/action",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/order/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 83,
+          "step": "orders final cust1",
+          "path": "/api/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/orders[0]/research",
+            "added-in-replica /json/orders[1]/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 84,
+          "step": "orders final cust2",
+          "path": "/api/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/orders[0]/research"
+          ],
+          "classification": "additive-research"
+        },
+        {
+          "index": 85,
+          "step": "operator queue final",
+          "path": "/api/operator/orders",
+          "fields": [
+            "json"
+          ],
+          "json_difference_paths": [
+            "added-in-replica /json/orders[0]/research",
+            "added-in-replica /json/orders[1]/research",
+            "added-in-replica /json/orders[2]/research"
+          ],
+          "classification": "additive-research"
+        }
+      ],
+      "unreviewed": [],
+      "legacy_regression_count": 0
+    },
+    {
+      "scenario": "subs",
+      "entries": 80,
+      "diff_count": 0,
+      "delivery_consistency_problems": 0,
+      "expectation_problems": 0,
+      "differences": [],
+      "unreviewed": [],
+      "legacy_regression_count": 0
+    },
+    {
+      "scenario": "roles",
+      "entries": 17,
+      "diff_count": 0,
+      "delivery_consistency_problems": 0,
+      "expectation_problems": 0,
+      "differences": [],
+      "unreviewed": [],
+      "legacy_regression_count": 0
+    }
+  ],
+  "total_entries": 315,
+  "total_diffs": 23,
+  "total_legacy_regressions": 0,
+  "verdict": "no-legacy-regression"
+}

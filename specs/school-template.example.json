@@ -1,0 +1,32 @@
+{
+  "id": "school-example",
+  "rank": 50,
+  "name": "学校模板示例（无类型标识）",
+  "description": "示例：去掉 [M] 文献类型标识，西文姓氏全大写，页码加 pp.。复制本文件改字段即可适配你的学校模板。",
+  "sort": "citation_order",
+  "numbering": "",
+  "terminal": ".",
+  "require_type_marker": false,
+  "authors": {
+    "format": "uppercase_initials",
+    "separator": ", ",
+    "truncate_at": 3,
+    "suffix_zh": ", 等",
+    "suffix_en": ", et al."
+  },
+  "source": "place_colon_publisher",
+  "pages_prefix": ": pp. ",
+  "fallbacks": {
+    "title": "[题名不详]",
+    "journal": "[刊名不详]",
+    "place": "出版地不详",
+    "publisher": "出版者不详",
+    "institution": "授予单位不详",
+    "year": "[出版年不详]"
+  },
+  "types": {
+    "M": "{?authors}{authors}. {/?}{title}. {source}, {year}{pages}.",
+    "J": "{?authors}{authors}. {/?}{title}. {journal}, {year}{?volume}, {volume}{/?}{?issue}({issue}){/?}{pages}.",
+    "D": "{?authors}{authors}. {/?}{title}. {place}: {institution}, {year}{pages}."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "空研究区与第四页签",
+      "status": "passed"
+    },
+    {
+      "name": "取消切换保留未保存输入",
+      "status": "passed"
+    },
+    {
+      "name": "论点创建与版本保存",
+      "status": "passed"
+    },
+    {
+      "name": "无选区时不提交模糊证据",
+      "status": "passed"
+    },
+    {
+      "name": "capture",
+      "status": "failed",
+      "error": "UI condition not met: !!document.querySelector('#research-candidates input')"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "capture",
+      "kind": "console",
+      "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "url": "http://127.0.0.1:8769/api/jobs/9c1fd2f8a4b84696/research/evidence/preview"
+    }
+  ]
+}

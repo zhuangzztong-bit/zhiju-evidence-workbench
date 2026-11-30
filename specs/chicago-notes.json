@@ -1,0 +1,27 @@
+{
+  "id": "chicago-notes",
+  "rank": 3,
+  "name": "Chicago 17th（注释体例，简化）",
+  "description": "英文人文社科常用。著者全名姓在前、期刊名后接卷号与 no. 期号。",
+  "sort": "alphabetical",
+  "numbering": "",
+  "terminal": ".",
+  "require_type_marker": false,
+  "authors": {
+    "format": "surname_comma_full",
+    "separator": ", ",
+    "truncate_at": 10,
+    "suffix_en": " et al.",
+    "suffix_zh": " 等"
+  },
+  "source": "place_colon_publisher",
+  "pages_prefix": ", ",
+  "fallbacks": {
+    "year": "n.d."
+  },
+  "types": {
+    "M": "{?authors}{authors}. {/?}{title}. {source}, {year}{?pages_bare}, {pages_bare}{/?}.",
+    "J": "{?authors}{authors}. {/?}\"{title}.\" {journal}{?volume} {volume}{/?}{?issue}, no. {issue}{/?} ({year}): {pages_bare}.",
+    "D": "{?authors}{authors}. {/?}\"{title}.\" {?degree}{degree}, {/}{institution}, {year}."
+  }
+}

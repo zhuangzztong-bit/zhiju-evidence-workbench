@@ -1,0 +1,115 @@
+{
+  "base": "http://127.0.0.1:58599",
+  "artifacts": "D:\\CodexWork\\Zhiju-Qoder-v06\\artifacts\\import-ui-1795154575832",
+  "synthetic_data": "D:/CodexWork/tmp/zhiju-v06-test/import-ui-1795154575832",
+  "checks": [
+    {
+      "name": "manual-preview-cancel-commit",
+      "status": "passed"
+    },
+    {
+      "name": "duplicate-explicit-merge",
+      "status": "passed"
+    },
+    {
+      "name": "ris-chinese-bad-batch-conflicts",
+      "status": "passed"
+    },
+    {
+      "name": "ris-encoding",
+      "status": "passed"
+    },
+    {
+      "name": "ten-row-pagination-cross-page-selection",
+      "status": "passed"
+    },
+    {
+      "name": "ris-reimport-and-identity-conflict",
+      "status": "passed"
+    },
+    {
+      "name": "manual-untrusted-metadata-real-input",
+      "status": "passed"
+    },
+    {
+      "name": "pdf-link-edit-history",
+      "status": "passed"
+    },
+    {
+      "name": "independent-form-drafts",
+      "status": "passed"
+    },
+    {
+      "name": "pending-input-changes-and-cancel-switch",
+      "status": "passed"
+    },
+    {
+      "name": "cancel-pending-preview",
+      "status": "passed"
+    },
+    {
+      "name": "openalex-live-explicit-nextpage-and-save",
+      "status": "passed"
+    },
+    {
+      "name": "search-failure-retry-stale-429-simulated",
+      "status": "passed"
+    },
+    {
+      "name": "safe-metadata-mobile-keyboard-simulated",
+      "status": "passed"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "timestamp": 1795154578081.173,
+      "url": "http://127.0.0.1:58599/api/session",
+      "networkRequestId": "20324.7"
+    },
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "timestamp": 1795154578084.763,
+      "url": "http://127.0.0.1:58599/favicon.ico",
+      "networkRequestId": "20324.8"
+    },
+    {
+      "phase": "ris-encoding",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "timestamp": 1795154583238.483,
+      "url": "http://127.0.0.1:58599/api/jobs/86cc0be8ea9d4930/research/imports/ris/preview?encoding=utf-8",
+      "networkRequestId": "38048.123"
+    },
+    {
+      "phase": "search-failure-retry-stale-429-simulated",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "timestamp": 1795154598438.114,
+      "url": "http://127.0.0.1:58599/api/jobs/86cc0be8ea9d4930/research/search",
+      "networkRequestId": "38048.399"
+    },
+    {
+      "phase": "search-failure-retry-stale-429-simulated",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "timestamp": 1795154598671.62,
+      "url": "http://127.0.0.1:58599/api/jobs/86cc0be8ea9d4930/research/search",
+      "networkRequestId": "38048.400"
+    }
+  ]
+}

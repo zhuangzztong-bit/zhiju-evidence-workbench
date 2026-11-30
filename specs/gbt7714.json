@@ -1,0 +1,32 @@
+{
+  "id": "gbt7714",
+  "rank": 1,
+  "name": "GB/T 7714-2015 顺序编码制",
+  "description": "中文学位论文常用。图书[M]、期刊[J]、学位论文[D]；著者超过三人取前三并加“等”。",
+  "sort": "citation_order",
+  "numbering": "[{n}] ",
+  "terminal": ".",
+  "require_type_marker": true,
+  "authors": {
+    "format": "inverted_initials",
+    "separator": ", ",
+    "truncate_at": 3,
+    "suffix_zh": ", 等",
+    "suffix_en": ", et al."
+  },
+  "source": "place_colon_publisher",
+  "pages_prefix": ": ",
+  "fallbacks": {
+    "title": "[题名不详]",
+    "journal": "[刊名不详]",
+    "place": "出版地不详",
+    "publisher": "出版者不详",
+    "institution": "授予单位不详",
+    "year": "[出版年不详]"
+  },
+  "types": {
+    "M": "{?authors}{authors}. {/?}{title}[M].{?edition} {edition}.{/?} {source}, {year}{pages}.",
+    "J": "{?authors}{authors}. {/?}{title}[J]. {journal}, {year}{?volume}, {volume}{/?}{?issue}({issue}){/?}{pages}.",
+    "D": "{?authors}{authors}. {/?}{title}[D]. {place}: {institution}, {year}{pages}."
+  }
+}

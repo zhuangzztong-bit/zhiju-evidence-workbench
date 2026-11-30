@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "first_pid": 2140,
+  "second_pid": 24584,
+  "checks": [
+    "独立服务进程停止后重启",
+    "旧预览令牌失效且既有题录和论点不丢失",
+    "重新预览并重发不增题录版本",
+    "HTML/JSON固定报告原字节与哈希不变"
+  ],
+  "report_hashes": {
+    "json": "8203a166e411b2913576fde6604ca23880feae0d6577897c70f858ade872b92c",
+    "html": "99fa64dffbab9f4bb6a2c5c9c8c772347000c689886365e10c19c68c23e0fa63"
+  }
+}

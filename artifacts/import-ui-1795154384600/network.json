@@ -1,0 +1,305 @@
+[
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34024.45",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34024.45",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "064cba5ff28f4cc6",
+      "works": [],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34024.46",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"独立手工题录\",\"authors\":[\"王小明\",\"李华\"],\"year\":\"2024\",\"doi\":\"https://doi.org/10.5555/UI-MANUAL\",\"doi_original\":\"https://doi.org/10.5555/UI-MANUAL\",\"edition\":\"第二版\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34024.46",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "GUeQNCXSqm24nq0Z8dqfSaoMS-2VE4UR6GyMSVU-PvI",
+      "expires_at": "2026-11-20T06:29:48.153286+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "独立手工题录",
+            "doi": "10.5555/ui-manual",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "authors": [
+              "王小明",
+              "李华"
+            ],
+            "year": "2024",
+            "edition": "第二版",
+            "urls": []
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+          "identity_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "metadata": {
+              "title": "独立手工题录",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "year": "2024",
+              "edition": "第二版",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34024.47",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"独立手工题录\",\"authors\":[\"王小明\",\"李华\"],\"year\":\"2024\",\"doi\":\"https://doi.org/10.5555/UI-MANUAL\",\"doi_original\":\"https://doi.org/10.5555/UI-MANUAL\",\"edition\":\"第二版\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34024.47",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "s0ZWMzGGqGibmSGpVxxZ1EZXUA2Zs0JzpmaRMObpuTQ",
+      "expires_at": "2026-11-20T06:29:48.435042+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "独立手工题录",
+            "doi": "10.5555/ui-manual",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "authors": [
+              "王小明",
+              "李华"
+            ],
+            "year": "2024",
+            "edition": "第二版",
+            "urls": []
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+          "identity_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "metadata": {
+              "title": "独立手工题录",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "year": "2024",
+              "edition": "第二版",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34024.48",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"s0ZWMzGGqGibmSGpVxxZ1EZXUA2Zs0JzpmaRMObpuTQ\",\"selected\":[{\"candidate_id\":\"1\"}]}"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34024.48",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 1,
+        "merged": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "added",
+          "reasons": [],
+          "work_id": "0dda75a5cebc422eb53826aac2067f1f"
+        }
+      ]
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34024.49",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34024.49",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "064cba5ff28f4cc6",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T05:59:48.620632+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [],
+          "id": "0dda75a5cebc422eb53826aac2067f1f",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T05:59:48.620606+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T05:59:48.620634+00:00",
+          "urls": [],
+          "version": 1,
+          "year": "2024"
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34024.50",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/works/0dda75a5cebc422eb53826aac2067f1f/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34024.50",
+    "url": "http://127.0.0.1:51074/api/jobs/064cba5ff28f4cc6/research/works/0dda75a5cebc422eb53826aac2067f1f/updates",
+    "status": 200,
+    "body": {
+      "work_id": "0dda75a5cebc422eb53826aac2067f1f",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  }
+]

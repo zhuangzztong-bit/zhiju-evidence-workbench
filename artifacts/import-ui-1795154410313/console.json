@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "setup",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "timestamp": 1795154412702.071,
+    "url": "http://127.0.0.1:50428/api/session",
+    "networkRequestId": "34292.7"
+  },
+  {
+    "phase": "setup",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": 1795154412706.479,
+    "url": "http://127.0.0.1:50428/favicon.ico",
+    "networkRequestId": "34292.8"
+  },
+  {
+    "phase": "ris-encoding",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+    "timestamp": 1795154417692.169,
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=utf-8",
+    "networkRequestId": "34292.140"
+  }
+]

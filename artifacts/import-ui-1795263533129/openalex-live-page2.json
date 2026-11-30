@@ -1,0 +1,31 @@
+{
+  "preview_id": "bg-xBHfBmQWLSrGf68a5Kob4f0HSmrZj64x7DXYEpNw",
+  "expires_at": "2026-11-21T12:49:25.471153+00:00",
+  "source": "openalex",
+  "context": {
+    "query": "bibliometrics",
+    "year": null,
+    "open_access": false,
+    "page": 2,
+    "per_page": 20,
+    "queried_at": null
+  },
+  "rows": [],
+  "search": {
+    "query": "bibliometrics",
+    "year": null,
+    "open_access": false,
+    "page": 2,
+    "per_page": 20,
+    "status": "timeout",
+    "error": "OpenAlex 检索已超过允许时长，请稍后显式重试。",
+    "retry_at": null,
+    "last_attempt_at": "2026-11-21T12:19:18.959382+00:00",
+    "last_success_at": null,
+    "queried_at": null,
+    "total": null,
+    "has_more": false,
+    "cached": false,
+    "cache_stale": false
+  }
+}

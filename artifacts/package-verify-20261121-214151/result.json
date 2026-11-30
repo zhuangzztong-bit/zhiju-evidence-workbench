@@ -1,0 +1,79 @@
+{
+  "package": "dist/zhiju-website-v06.zip",
+  "sha256": "fa791e6c2f70382d97608a26f8e6a625c90dc6c58371483942839e97a942b6e4  zhiju-website-v06.zip",
+  "unpacked_root": "D:/CodexWork/tmp/zhiju-v06-unpack",
+  "manifest_files": 99,
+  "manifest_hash_mismatches": 0,
+  "unpacked_checks": [
+    {
+      "name": "health-ok",
+      "ok": true
+    },
+    {
+      "name": "asset/site/research.js",
+      "ok": true
+    },
+    {
+      "name": "asset/site/research.css",
+      "ok": true
+    },
+    {
+      "name": "asset/site/research-publications.js",
+      "ok": true
+    },
+    {
+      "name": "asset/site/research-library.js",
+      "ok": true
+    },
+    {
+      "name": "asset/site/research-manuscript.js",
+      "ok": true
+    },
+    {
+      "name": "research-tab-label-in-js",
+      "ok": true
+    },
+    {
+      "name": "app-redirects-to-login-without-session",
+      "ok": true
+    },
+    {
+      "name": "register-ok",
+      "ok": true
+    },
+    {
+      "name": "workbench-has-research-flag",
+      "ok": true
+    },
+    {
+      "name": "workbench-loads-research-scripts",
+      "ok": true
+    },
+    {
+      "name": "unauthenticated-research-refused",
+      "ok": true
+    }
+  ],
+  "unpacked_offline_demo": [
+    {
+      "name": "离线处理完成",
+      "status": "passed"
+    },
+    {
+      "name": "离线摘录入库",
+      "status": "passed"
+    },
+    {
+      "name": "论点与证据关联",
+      "status": "passed"
+    },
+    {
+      "name": "稿内引用分项覆盖",
+      "status": "passed"
+    },
+    {
+      "name": "固定版本报告",
+      "status": "passed"
+    }
+  ]
+}

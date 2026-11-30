@@ -1,0 +1,22 @@
+[
+  {
+    "phase": "setup",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "timestamp": 1795154668240.042,
+    "url": "http://127.0.0.1:52608/api/session",
+    "networkRequestId": "24864.7"
+  },
+  {
+    "phase": "setup",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": 1795154668245.506,
+    "url": "http://127.0.0.1:52608/favicon.ico",
+    "networkRequestId": "24864.8"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "setup",
+      "status": "failed",
+      "error": "{\"code\":-32000,\"message\":\"Could not find node with given id\"}"
+    }
+  ],
+  "errors": []
+}

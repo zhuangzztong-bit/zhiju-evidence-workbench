@@ -1,0 +1,8 @@
+# Optional native-server example. For Docker Compose use deploy/Caddyfile.
+# Replace both this host and SITE_BASE_URL with your actual HTTPS domain.
+citations.example.com {
+    request_body {
+        max_size 104857600
+    }
+    reverse_proxy 127.0.0.1:8767
+}

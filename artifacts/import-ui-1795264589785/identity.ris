@@ -1,0 +1,12 @@
+TY  - JOUR
+TI  - Identified source alpha
+ID  - source-identity-1
+DB  - Synthetic catalog
+DO  - 10.5555/identity-a
+ER  - 
+TY  - JOUR
+TI  - Conflicting source beta
+ID  - source-identity-1
+DB  - Synthetic catalog
+DO  - 10.5555/identity-b
+ER  - 

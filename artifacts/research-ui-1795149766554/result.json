@@ -1,0 +1,39 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "空研究区与第四页签",
+      "status": "passed"
+    },
+    {
+      "name": "取消切换保留未保存输入",
+      "status": "passed"
+    },
+    {
+      "name": "论点创建与版本保存",
+      "status": "passed"
+    },
+    {
+      "name": "无选区时不提交模糊证据",
+      "status": "passed"
+    },
+    {
+      "name": "真实原页核对并收藏",
+      "status": "passed"
+    },
+    {
+      "name": "论点与证据关联",
+      "status": "passed"
+    },
+    {
+      "name": "由论点返回物理原页",
+      "status": "passed"
+    },
+    {
+      "name": "evidence-edit",
+      "status": "failed",
+      "error": "Input did not replace its previous value: #research-relation-form [name=reason]\n+ actual - expected\n\n+ '这里只支持记载了款项，不能推定全部会员已经付款。'\n- '已对照证据新版本，仍仅支持账册记载。'\n"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "first_pid": 31704,
+  "second_pid": 34788,
+  "backup_files": [
+    "accounts.sqlite3",
+    "accounts.sqlite3.email-key",
+    "beta-metrics.sqlite3",
+    "orders.sqlite3",
+    "reading-note-usage.sqlite3",
+    "subscriptions.sqlite3",
+    "users"
+  ],
+  "checks": [
+    "停止实例后整目录复制形成一致备份点",
+    "恢复后旧会话仍然有效",
+    "题录、论点、关系与证据逐字段一致",
+    "证据摘录文字与 PDF 物理页保持不变",
+    "固定版本 HTML/JSON 报告字节与 SHA-256 未变",
+    "恢复后数据库可继续写入"
+  ],
+  "counts": {
+    "works": 1,
+    "evidence": 1,
+    "claims": 1,
+    "relations": 1
+  },
+  "report_sha256": {
+    "html": "b818148eff662462cbf5dc80c8db795f542f85ddb22dadf8719f70c1c293f685",
+    "json": "1594a31cd560c140220ff98f79a10cfc37321187fe869f533ce1099eb64db796"
+  }
+}

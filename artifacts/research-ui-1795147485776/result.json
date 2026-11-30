@@ -1,0 +1,22 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "setup",
+      "status": "failed",
+      "error": "{\"code\":-32000,\"message\":\"Could not find node with given id\"}"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "setup",
+      "kind": "console",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "phase": "setup",
+      "kind": "console",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

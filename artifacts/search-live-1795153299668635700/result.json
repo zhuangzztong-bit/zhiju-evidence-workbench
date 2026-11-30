@@ -1,0 +1,2202 @@
+{
+  "source": "OpenAlex via PyAlex, explicit public HTTP search",
+  "observed_at": "2026-11-20T05:41:39.668815+00:00",
+  "pages": [
+    {
+      "request": {
+        "query": "Evidence of near-ambient superconductivity",
+        "year": 2023,
+        "open_access": false,
+        "page": 1
+      },
+      "search": {
+        "query": "Evidence of near-ambient superconductivity",
+        "year": 2023,
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "status": "success",
+        "error": null,
+        "retry_at": null,
+        "last_attempt_at": "2026-11-20T05:41:39.989197+00:00",
+        "last_success_at": "2026-11-20T05:41:45.325639+00:00",
+        "queried_at": "2026-11-20T05:41:45.325235+00:00",
+        "total": 741,
+        "has_more": true,
+        "cached": false,
+        "cache_stale": false
+      },
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "Evidence for Near Ambient Superconductivity in the Lu-N-H System",
+            "doi": "10.48550/arxiv.2306.06301",
+            "doi_original": "https://doi.org/10.48550/arxiv.2306.06301",
+            "authors": [
+              "Nilesh P. Salke",
+              "Alexander C. Mark",
+              "Muhtar Ahart",
+              "Russell J. Hemley"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://arxiv.org/abs/2306.06301",
+              "https://openalex.org/W4380551300"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+          "identity_keys": [
+            "openalex:b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+            "openalex:id:8b04decad7e61dcf325b4fe306d94ff078e74083413d004d28f5b33d6df86b4b"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4380551300",
+            "source_name": "OpenAlex",
+            "fingerprint": "b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+            "doi_original": "https://doi.org/10.48550/arxiv.2306.06301",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 2,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "2",
+          "metadata": {
+            "title": "Retraction Note: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+            "doi": "10.1038/s41586-023-06774-2",
+            "doi_original": "https://doi.org/10.1038/s41586-023-06774-2",
+            "authors": [
+              "Nathan Dasenbrock‐Gammon",
+              "Elliot Snider",
+              "Raymond McBride",
+              "Hiranya Pasan",
+              "Dylan Durkee",
+              "Nugzari Khalvashi-Sutter",
+              "Sasanka Munasinghe",
+              "Sachith Dissanayake",
+              "Keith V. Lawler",
+              "Ashkan Salamat",
+              "Ranga P. Dias"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s41586-023-06774-2",
+              "https://openalex.org/W4388455837"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:d6f6277dd6a2dcb6c12881028485874816d4fd0bfb6dedfcda5d047cc75fc5c8",
+          "identity_keys": [
+            "openalex:d6f6277dd6a2dcb6c12881028485874816d4fd0bfb6dedfcda5d047cc75fc5c8",
+            "openalex:id:ea30507cd4fbcf09dc04605603df8555d49f5ba50c1f5981dbb902197e1cc351"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4388455837",
+            "source_name": "OpenAlex",
+            "fingerprint": "d6f6277dd6a2dcb6c12881028485874816d4fd0bfb6dedfcda5d047cc75fc5c8",
+            "doi_original": "https://doi.org/10.1038/s41586-023-06774-2",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 3,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "3",
+          "metadata": {
+            "title": "Absence of near-ambient superconductivity in LuH2±xNy",
+            "doi": "10.1038/s41586-023-06162-w",
+            "doi_original": "https://doi.org/10.1038/s41586-023-06162-w",
+            "authors": [
+              "Xue Ming",
+              "Yingjie Zhang",
+              "Xiyu Zhu",
+              "Qing Li",
+              "Chengping He",
+              "Yuecong Liu",
+              "Tianheng Huang",
+              "Gan Liu",
+              "Bo Zheng",
+              "Huan Yang",
+              "Jian Sun",
+              "Xiaoxiang Xi",
+              "Hai‐Hu Wen"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s41586-023-06162-w",
+              "https://openalex.org/W4376134769"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:e2105dc769fa3270f6c17900c00f5b00eb631b5ba000cbc3aa09d2fc577c45f6",
+          "identity_keys": [
+            "openalex:e2105dc769fa3270f6c17900c00f5b00eb631b5ba000cbc3aa09d2fc577c45f6",
+            "openalex:id:e2a38fa3dcff207a784781eeb1b012d51c2b25bbf1cc2af4e2c52f0d3bac0905"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4376134769",
+            "source_name": "OpenAlex",
+            "fingerprint": "e2105dc769fa3270f6c17900c00f5b00eb631b5ba000cbc3aa09d2fc577c45f6",
+            "doi_original": "https://doi.org/10.1038/s41586-023-06162-w",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 4,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "4",
+          "metadata": {
+            "title": "Absence of Superconductivity in LK-99 at Ambient Conditions",
+            "doi": "10.1021/acsomega.3c06096",
+            "doi_original": "https://doi.org/10.1021/acsomega.3c06096",
+            "authors": [
+              "Kapil Kumar",
+              "NAVNEET  KUMAR KARN",
+              "Yogesh Kumar",
+              "Veer P. S. Awana"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1021/acsomega.3c06096",
+              "https://openalex.org/W4387937518"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:f9bd8a74a373f3a072ca4b3ab26021182f65332bced97bca7791886f551a0108",
+          "identity_keys": [
+            "openalex:f9bd8a74a373f3a072ca4b3ab26021182f65332bced97bca7791886f551a0108",
+            "openalex:id:cca9fed98cc6f8bd87bed7e83cd37ef009e9c13adab9c001c3739a77f8bdffb8"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4387937518",
+            "source_name": "OpenAlex",
+            "fingerprint": "f9bd8a74a373f3a072ca4b3ab26021182f65332bced97bca7791886f551a0108",
+            "doi_original": "https://doi.org/10.1021/acsomega.3c06096",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 5,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "5",
+          "metadata": {
+            "title": "No evidence of superconductivity in a compressed sample prepared from lutetium foil and H2/N2 gas mixture",
+            "doi": "10.1063/5.0153447",
+            "doi_original": "https://doi.org/10.1063/5.0153447",
+            "authors": [
+              "Shu Cai",
+              "Jing Guo",
+              "Haiyun Shu",
+              "Liuxiang Yang",
+              "Pengyu Wang",
+              "Yazhou Zhou",
+              "Jinyu Zhao",
+              "Jinyu Han",
+              "Qi Hong Wu",
+              "Wenge Yang",
+              "Tao Xiang",
+              "Ho‐kwang Mao",
+              "Liling Sun"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1063/5.0153447",
+              "https://openalex.org/W4376891931"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:0215aa46bfca89c294b3261c33486b1cc561fd4815a380990dda26754baeaa23",
+          "identity_keys": [
+            "openalex:0215aa46bfca89c294b3261c33486b1cc561fd4815a380990dda26754baeaa23",
+            "openalex:id:240feb76c16aa6e2f51c60a6e135459968182e3a23ef52b427d546d0c93f0837"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4376891931",
+            "source_name": "OpenAlex",
+            "fingerprint": "0215aa46bfca89c294b3261c33486b1cc561fd4815a380990dda26754baeaa23",
+            "doi_original": "https://doi.org/10.1063/5.0153447",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 6,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "6",
+          "metadata": {
+            "title": "Search for ambient superconductivity in the Lu-N-H system",
+            "doi": "10.1038/s41467-023-41005-2",
+            "doi_original": "https://doi.org/10.1038/s41467-023-41005-2",
+            "authors": [
+              "Pedro P. Ferreira",
+              "Lewis J. Conway",
+              "Alessio Cucciari",
+              "Simone Di Cataldo",
+              "Federico Giannessi",
+              "Eva Kogler",
+              "Luiz T. F. Eleno",
+              "Chris J. Pickard",
+              "Christoph Heil",
+              "Lilia Boeri"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s41467-023-41005-2",
+              "https://openalex.org/W4386408701"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:31cb3d199cf68f0dfc3873f038589dad29b0a376cdbbaafbb01bbb5c6eaac3f3",
+          "identity_keys": [
+            "openalex:31cb3d199cf68f0dfc3873f038589dad29b0a376cdbbaafbb01bbb5c6eaac3f3",
+            "openalex:id:dadeb6a546ca47c0e3bf9892ed6fc23b09489ed60fc8bbee7bf23ac5be0f2ff5"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4386408701",
+            "source_name": "OpenAlex",
+            "fingerprint": "31cb3d199cf68f0dfc3873f038589dad29b0a376cdbbaafbb01bbb5c6eaac3f3",
+            "doi_original": "https://doi.org/10.1038/s41467-023-41005-2",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 7,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "7",
+          "metadata": {
+            "title": "True superconductivity at near ambient temperature has not been confirmed by Dasenbrock-Gammon et al. Nature, volume 615, pages 244–250 (2023)",
+            "doi": "10.1016/j.jpcs.2023.111381",
+            "doi_original": "https://doi.org/10.1016/j.jpcs.2023.111381",
+            "authors": [
+              "Srinivas Sridhar"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1016/j.jpcs.2023.111381",
+              "http://arxiv.org/abs/2303.05987",
+              "https://openalex.org/W4377030716"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:ef18455abad79df5356baefb8920cc33eb847903e30bb809f9a2deaa3b625716",
+          "identity_keys": [
+            "openalex:ef18455abad79df5356baefb8920cc33eb847903e30bb809f9a2deaa3b625716",
+            "openalex:id:671467c89ac3ad5d559c6861a3c82de742c66cfec142e915899869e4740b3f44"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4377030716",
+            "source_name": "OpenAlex",
+            "fingerprint": "ef18455abad79df5356baefb8920cc33eb847903e30bb809f9a2deaa3b625716",
+            "doi_original": "https://doi.org/10.1016/j.jpcs.2023.111381",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 8,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "8",
+          "metadata": {
+            "title": "Near Ambient Superconductivity by 15N as Needles in the Haystack: Lower Temperatures and Pressures for Possible ¹⁵N Enrichment in LuH₂",
+            "doi": "10.24018/ejphysics.2023.5.3.255",
+            "doi_original": "https://doi.org/10.24018/ejphysics.2023.5.3.255",
+            "authors": [
+              "Reginald B. Little"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://dx.doi.org/10.24018/ejphysics.2023.5.3.255",
+              "https://openalex.org/W4381835430"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:559332559153f210ffacda28296ced09e30eca7995f9eef96e6effb0fe08fad7",
+          "identity_keys": [
+            "openalex:559332559153f210ffacda28296ced09e30eca7995f9eef96e6effb0fe08fad7",
+            "openalex:id:6fc61eae2ffb2d7dcb66f342e738a771031887b6bdc8bb81d88213403bd52f6a"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4381835430",
+            "source_name": "OpenAlex",
+            "fingerprint": "559332559153f210ffacda28296ced09e30eca7995f9eef96e6effb0fe08fad7",
+            "doi_original": "https://doi.org/10.24018/ejphysics.2023.5.3.255",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 9,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "9",
+          "metadata": {
+            "title": "Near-ambient superconductivity in an N-doped lutetium hydride",
+            "doi": "10.1107/s2053273323090459",
+            "doi_original": "https://doi.org/10.1107/s2053273323090459",
+            "authors": [
+              "Nathan Dasenbrock‐Gammon",
+              "R. McBride",
+              "Hiranya Pasan",
+              "Dylan Durkee",
+              "Nugzari Khalvashi-Sutter",
+              "Sasanka Munasinghe",
+              "Sachith Dissanayake",
+              "Keith V. Lawler",
+              "Ashkan Salamat",
+              "Ranga P. Dias"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://doi.org/10.1107/s2053273323090459",
+              "https://openalex.org/W4396800422"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:2fe131c0c6e5b3f76bfa3f31ad93537d38cefb17c464250b247143b85c6d3c8d",
+          "identity_keys": [
+            "openalex:2fe131c0c6e5b3f76bfa3f31ad93537d38cefb17c464250b247143b85c6d3c8d",
+            "openalex:id:3d5660db7bc51dfb92c90b98ea10c8eb3d17b29e9ae95bf2b388979904f5c191"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4396800422",
+            "source_name": "OpenAlex",
+            "fingerprint": "2fe131c0c6e5b3f76bfa3f31ad93537d38cefb17c464250b247143b85c6d3c8d",
+            "doi_original": "https://doi.org/10.1107/s2053273323090459",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 10,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "10",
+          "metadata": {
+            "title": "Signatures of superconductivity near 80 K in a nickelate under high pressure",
+            "doi": "10.1038/s41586-023-06408-7",
+            "doi_original": "https://doi.org/10.1038/s41586-023-06408-7",
+            "authors": [
+              "Hualei Sun",
+              "Mengwu Huo",
+              "Xunwu Hu",
+              "Jingyuan Li",
+              "Zengjia Liu",
+              "Yifeng Han",
+              "Lingyun Tang",
+              "Zhongquan Mao",
+              "Pengtao Yang",
+              "Bosen Wang",
+              "Jinguang Cheng",
+              "Dao‐Xin Yao",
+              "Guang-Ming Zhang",
+              "Meng Wang"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s41586-023-06408-7",
+              "http://arxiv.org/abs/2305.09586",
+              "https://openalex.org/W4384028978"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:603521049bd6e0edef0852fb5e319df036c54e0dabc839329c877a368e87c2a9",
+          "identity_keys": [
+            "openalex:603521049bd6e0edef0852fb5e319df036c54e0dabc839329c877a368e87c2a9",
+            "openalex:id:59935f8addf1392f3fe3174e362e47702b1dca6b1fc336717344eead1dd851b8"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4384028978",
+            "source_name": "OpenAlex",
+            "fingerprint": "603521049bd6e0edef0852fb5e319df036c54e0dabc839329c877a368e87c2a9",
+            "doi_original": "https://doi.org/10.1038/s41586-023-06408-7",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 11,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "11",
+          "metadata": {
+            "title": "Lu-N-H New Evidence UIC Data",
+            "doi": "10.5281/zenodo.8020418",
+            "doi_original": "https://doi.org/10.5281/zenodo.8020418",
+            "authors": [
+              "Nilesh P. Salke",
+              "Alexander C. Mark",
+              "Muhtar Ahart",
+              "Russell J. Hemley"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://zenodo.org/record/8020419",
+              "https://openalex.org/W4393550880"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:2b880b4217272d330cc70f47a093b5e96bb617e6b71d8f59c12ff64766ff4c42",
+          "identity_keys": [
+            "openalex:2b880b4217272d330cc70f47a093b5e96bb617e6b71d8f59c12ff64766ff4c42",
+            "openalex:id:41a9b6436a9b47550c858e785253e2e300d1023853671979d195cab3a4f29154"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4393550880",
+            "source_name": "OpenAlex",
+            "fingerprint": "2b880b4217272d330cc70f47a093b5e96bb617e6b71d8f59c12ff64766ff4c42",
+            "doi_original": "https://doi.org/10.5281/zenodo.8020418",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 12,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "12",
+          "metadata": {
+            "title": "Signature of Superconductivity in Pressurized La 4 Ni 3 O 10",
+            "doi": "10.1088/0256-307x/41/1/017401",
+            "doi_original": "https://doi.org/10.1088/0256-307x/41/1/017401",
+            "authors": [
+              "Qing 庆 Li 李",
+              "Ying-Jie 英杰 Zhang 张",
+              "Zhe‐Ning Xiang",
+              "Yuhang 宇航 Zhang 张",
+              "Xiyu 熙宇 Zhu 祝",
+              "Hai-Hu 海虎 Wen 闻"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1088/0256-307x/41/1/017401",
+              "https://openalex.org/W4389736999"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:534d115c889e125e3ad6b530014ccb5b8f46d4c62b01d8408d5d624c54d9b5ac",
+          "identity_keys": [
+            "openalex:534d115c889e125e3ad6b530014ccb5b8f46d4c62b01d8408d5d624c54d9b5ac",
+            "openalex:id:97bdee3d180b5cd077f928ea3790a9c145d08b51f031561fa5b99ac5f6c75411"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4389736999",
+            "source_name": "OpenAlex",
+            "fingerprint": "534d115c889e125e3ad6b530014ccb5b8f46d4c62b01d8408d5d624c54d9b5ac",
+            "doi_original": "https://doi.org/10.1088/0256-307x/41/1/017401",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 13,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "13",
+          "metadata": {
+            "title": "Crystal structure prediction and non-superconductivity of N-doped LuH3 at near ambient pressure",
+            "doi": "10.1088/1361-648x/ad0a4c",
+            "doi_original": "https://doi.org/10.1088/1361-648x/ad0a4c",
+            "authors": [
+              "Kai Cheng Hu",
+              "Yixing Geng",
+              "Jinqing Yu",
+              "Yuqiu Gu"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1088/1361-648x/ad0a4c",
+              "https://openalex.org/W4388454656"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:ea49d423e1a6db7b9d714e48bc6c28860b540d957c4b74524907916cebaf16be",
+          "identity_keys": [
+            "openalex:ea49d423e1a6db7b9d714e48bc6c28860b540d957c4b74524907916cebaf16be",
+            "openalex:id:9dd9cb097fe42f796774b73244a97fab9914419e8df28ae08d3ea017dbbf81ff"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4388454656",
+            "source_name": "OpenAlex",
+            "fingerprint": "ea49d423e1a6db7b9d714e48bc6c28860b540d957c4b74524907916cebaf16be",
+            "doi_original": "https://doi.org/10.1088/1361-648x/ad0a4c",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 14,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "14",
+          "metadata": {
+            "title": "Superconductivity in SrB 3 C 3 clathrate",
+            "doi": "10.1103/physrevresearch.5.013012",
+            "doi_original": "https://doi.org/10.1103/physrevresearch.5.013012",
+            "authors": [
+              "Li Zhu",
+              "Hanyu Liu",
+              "Maddury S. Somayazulu",
+              "Yue Meng",
+              "Piotr Aleksander Guńka",
+              "Thomas B. Shiell",
+              "Curtis Kenney‐Benson",
+              "Stella Chariton",
+              "Vitali B. Prakapenka",
+              "Hyeok Yoon",
+              "Jarryd A. Horn",
+              "Johnpierre Paglione",
+              "Roald Hoffmann",
+              "R. E. Cohen",
+              "Timothy A. Strobel"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1103/physrevresearch.5.013012",
+              "https://openalex.org/W4315705203"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:d91f6563de1915f1d3b27cf4a655d244c593dfd5366463a5a69e6f4d59e73727",
+          "identity_keys": [
+            "openalex:d91f6563de1915f1d3b27cf4a655d244c593dfd5366463a5a69e6f4d59e73727",
+            "openalex:id:e407f5b565576d9b50aca294de212455b00db63cc4fc06e7d1d87f2dfa4d85c3"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4315705203",
+            "source_name": "OpenAlex",
+            "fingerprint": "d91f6563de1915f1d3b27cf4a655d244c593dfd5366463a5a69e6f4d59e73727",
+            "doi_original": "https://doi.org/10.1103/physrevresearch.5.013012",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 15,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "15",
+          "metadata": {
+            "title": "On the Experimental Evidence for Possible Superconductivity in LK99",
+            "doi": "10.48550/arxiv.2308.06589",
+            "doi_original": "https://doi.org/10.48550/arxiv.2308.06589",
+            "authors": [
+              "Singh, H.",
+              "A. Gautam",
+              "Singh, M.",
+              "Saha, P.",
+              "Pradeep Kumar",
+              "Das, P.",
+              "M. Lamba",
+              "Kunal Yadav",
+              "Prabhash Mishra",
+              "S. Patnaik",
+              "Ashok K. Ganguli"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://arxiv.org/abs/2308.06589",
+              "https://openalex.org/W4385848664"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:5d5491ab45856ee1c946bc842cf0ac0226601c5c75c0a13948f4573a0b0c1823",
+          "identity_keys": [
+            "openalex:5d5491ab45856ee1c946bc842cf0ac0226601c5c75c0a13948f4573a0b0c1823",
+            "openalex:id:2d361c59fad9db2641f7cdbaac14112b710c3e0f083e398dfe64e0b92f97e60c"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4385848664",
+            "source_name": "OpenAlex",
+            "fingerprint": "5d5491ab45856ee1c946bc842cf0ac0226601c5c75c0a13948f4573a0b0c1823",
+            "doi_original": "https://doi.org/10.48550/arxiv.2308.06589",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 16,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "16",
+          "metadata": {
+            "title": "Superconductivity in a Nickelate",
+            "doi": "10.36471/jccm_november_2023_03",
+            "doi_original": "https://doi.org/10.36471/jccm_november_2023_03",
+            "authors": [
+              "Qimiao Si"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://dx.doi.org/10.36471/jccm_november_2023_03",
+              "https://openalex.org/W4389164489"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:8fa5812c9c015d81c5e4024306d42176307aa8fefd207be8971bd7a2a0f6fc6a",
+          "identity_keys": [
+            "openalex:8fa5812c9c015d81c5e4024306d42176307aa8fefd207be8971bd7a2a0f6fc6a",
+            "openalex:id:0ce0f3f14e1aab96361c7d1222b7f5fe223ac0bbe267089b56e1fdbb598dc468"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4389164489",
+            "source_name": "OpenAlex",
+            "fingerprint": "8fa5812c9c015d81c5e4024306d42176307aa8fefd207be8971bd7a2a0f6fc6a",
+            "doi_original": "https://doi.org/10.36471/jccm_november_2023_03",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 17,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "17",
+          "metadata": {
+            "title": "The near-room-temperature upsurge of electrical resistivity in Lu-H-N is not superconductivity, but a metal-to-poor-conductor transition",
+            "doi": "10.1063/5.0166430",
+            "doi_original": "https://doi.org/10.1063/5.0166430",
+            "authors": [
+              "Di Peng",
+              "Qiaoshi Zeng",
+              "Fujun Lan",
+              "Zhenfang Xing",
+              "Yang Ding",
+              "Ho‐kwang Mao"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1063/5.0166430",
+              "https://openalex.org/W4385341252"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:f7d13991265e1f7a4f341ecc6413f388d2e119c551bd50c2222aeded51c21a2d",
+          "identity_keys": [
+            "openalex:f7d13991265e1f7a4f341ecc6413f388d2e119c551bd50c2222aeded51c21a2d",
+            "openalex:id:bf438befe7dc8ab1ee755ae0d4b4aa3bdf46987672e7302fd08c3426a4418310"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4385341252",
+            "source_name": "OpenAlex",
+            "fingerprint": "f7d13991265e1f7a4f341ecc6413f388d2e119c551bd50c2222aeded51c21a2d",
+            "doi_original": "https://doi.org/10.1063/5.0166430",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 18,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "18",
+          "metadata": {
+            "title": "Electrical Resistance of Hydrides Under High Pressure: Evidence of Superconductivity or Confirmation Bias?",
+            "doi": "10.1007/s10948-023-06594-5",
+            "doi_original": "https://doi.org/10.1007/s10948-023-06594-5",
+            "authors": [
+              "J. E. Hirsch"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1007/s10948-023-06594-5",
+              "https://openalex.org/W4381550272"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:b5f2776d10701b1bac1582036c09edd728ecfdc8f4c35cfa91d2709091983060",
+          "identity_keys": [
+            "openalex:b5f2776d10701b1bac1582036c09edd728ecfdc8f4c35cfa91d2709091983060",
+            "openalex:id:6721542cd665b50c37308f7f3c37b94594254731340bb83e1f15ea160fa759a1"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4381550272",
+            "source_name": "OpenAlex",
+            "fingerprint": "b5f2776d10701b1bac1582036c09edd728ecfdc8f4c35cfa91d2709091983060",
+            "doi_original": "https://doi.org/10.1007/s10948-023-06594-5",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 19,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "19",
+          "metadata": {
+            "title": "High-Temperature Superconductivity in Doped Boron Clathrates",
+            "doi": "10.1088/0256-307x/40/8/086201",
+            "doi_original": "https://doi.org/10.1088/0256-307x/40/8/086201",
+            "authors": [
+              "Liang Ma",
+              "Lingrui Wang",
+              "Yifang Yuan",
+              "Haizhong Guo",
+              "Hongbo Wang"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1088/0256-307x/40/8/086201",
+              "https://openalex.org/W4382060183"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:42a96222021c2ae9f1bd43c8f263b1ddeaf63656bd35e9a189a5297e24dc4a49",
+          "identity_keys": [
+            "openalex:42a96222021c2ae9f1bd43c8f263b1ddeaf63656bd35e9a189a5297e24dc4a49",
+            "openalex:id:e4c6b1c6188709992f2244bc74f1a99cc5f547107e23187897fab4d4c8e236c3"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4382060183",
+            "source_name": "OpenAlex",
+            "fingerprint": "42a96222021c2ae9f1bd43c8f263b1ddeaf63656bd35e9a189a5297e24dc4a49",
+            "doi_original": "https://doi.org/10.1088/0256-307x/40/8/086201",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        },
+        {
+          "index": 20,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "20",
+          "metadata": {
+            "title": "Superconductivity at ambient pressure in hole-doped LuH$_3$",
+            "doi": "10.48550/arxiv.2306.13981",
+            "doi_original": "https://doi.org/10.48550/arxiv.2306.13981",
+            "authors": [
+              "Zhenfeng Ouyang",
+              "Miao Gao",
+              "Zhong-Yi Lu"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://arxiv.org/abs/2306.13981",
+              "https://openalex.org/W4382319836"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:a5f25d8689eff2068fc391a762ebda91df4634946848949c411247be46a0caf1",
+          "identity_keys": [
+            "openalex:a5f25d8689eff2068fc391a762ebda91df4634946848949c411247be46a0caf1",
+            "openalex:id:2b7c50f9fb84bb0c3e469d68e4b41acfe0b6ef1cb40a4087c8dc6c22d481a524"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4382319836",
+            "source_name": "OpenAlex",
+            "fingerprint": "a5f25d8689eff2068fc391a762ebda91df4634946848949c411247be46a0caf1",
+            "doi_original": "https://doi.org/10.48550/arxiv.2306.13981",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "request": {
+        "query": "Evidence of near-ambient superconductivity",
+        "year": 2023,
+        "open_access": false,
+        "page": 2
+      },
+      "search": {
+        "query": "Evidence of near-ambient superconductivity",
+        "year": 2023,
+        "open_access": false,
+        "page": 2,
+        "per_page": 20,
+        "status": "success",
+        "error": null,
+        "retry_at": null,
+        "last_attempt_at": "2026-11-20T05:41:45.350789+00:00",
+        "last_success_at": "2026-11-20T05:41:51.098276+00:00",
+        "queried_at": "2026-11-20T05:41:51.097995+00:00",
+        "total": 741,
+        "has_more": true,
+        "cached": false,
+        "cache_stale": false
+      },
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "Parent structures of near-ambient nitrogen-doped lutetium hydride superconductor",
+            "doi": "10.1103/physrevb.108.l020102",
+            "doi_original": "https://doi.org/10.1103/physrevb.108.l020102",
+            "authors": [
+              "Mingfeng Liu",
+              "Xiangyang Liu",
+              "Jiangxu Li",
+              "Jiaxi Liu",
+              "Yan Sun",
+              "Xing‐Qiu Chen",
+              "Peitao Liu"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1103/physrevb.108.l020102",
+              "http://arxiv.org/abs/2303.06554",
+              "https://openalex.org/W4384659399"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:8298947e82641be414b0e1f31cba0af72f2bba98f98e73b40052b025cb5c1964",
+          "identity_keys": [
+            "openalex:8298947e82641be414b0e1f31cba0af72f2bba98f98e73b40052b025cb5c1964",
+            "openalex:id:cc2e4c6e33ecb419243d41a0503dd3d0c44686e63dcb65c55f9444bd274cbd09"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4384659399",
+            "source_name": "OpenAlex",
+            "fingerprint": "8298947e82641be414b0e1f31cba0af72f2bba98f98e73b40052b025cb5c1964",
+            "doi_original": "https://doi.org/10.1103/physrevb.108.l020102",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 2,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "2",
+          "metadata": {
+            "title": "Superconductivity above 70 K observed in lutetium polyhydrides",
+            "doi": "10.1007/s11433-023-2101-9",
+            "doi_original": "https://doi.org/10.1007/s11433-023-2101-9",
+            "authors": [
+              "Zhiwen Li",
+              "Xin He",
+              "Changling Zhang",
+              "Ke Lu",
+              "Baosen Min",
+              "Jun Zhang",
+              "Sijia Zhang",
+              "Jianfa Zhao",
+              "Luchuan Shi",
+              "Yi Peng",
+              "Shaomin Feng",
+              "Zheng Deng",
+              "Jing Song",
+              "Qingqing Liu",
+              "Xiancheng Wang",
+              "Richeng Yu",
+              "Luhong Wang",
+              "Yingzhe Li",
+              "Jay D. Bass",
+              "Vitali B. Prakapenka",
+              "Stella Chariton",
+              "Haozhe Liu",
+              "Changqing Jin"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1007/s11433-023-2101-9",
+              "http://arxiv.org/abs/2303.05117",
+              "https://openalex.org/W4361028616"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:59c56a820743f2680b5b7ff513501f6534783d1601e94e48b5f339bf93b51e0d",
+          "identity_keys": [
+            "openalex:59c56a820743f2680b5b7ff513501f6534783d1601e94e48b5f339bf93b51e0d",
+            "openalex:id:2516bde00fbb10a686fedf3dbe7145fc9eb23e0d35ac6f846b399b47eaa7f416"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4361028616",
+            "source_name": "OpenAlex",
+            "fingerprint": "59c56a820743f2680b5b7ff513501f6534783d1601e94e48b5f339bf93b51e0d",
+            "doi_original": "https://doi.org/10.1007/s11433-023-2101-9",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 3,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "3",
+          "metadata": {
+            "title": "Precise Determination of Energy Levels, Work Function and Explanation of Near-Ambient Superconductivity of Solids By Quantum Quantitative Model",
+            "doi": "10.21608/ajbas.2023.227822.1169",
+            "doi_original": "https://doi.org/10.21608/ajbas.2023.227822.1169",
+            "authors": [
+              "Tarek El Ashram"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://dx.doi.org/10.21608/ajbas.2023.227822.1169",
+              "https://openalex.org/W4387040593"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:e66886490102d5c42e3f730ee7968189a47ebb6a2ba0e3b91278f0dbd59168de",
+          "identity_keys": [
+            "openalex:e66886490102d5c42e3f730ee7968189a47ebb6a2ba0e3b91278f0dbd59168de",
+            "openalex:id:bf54ccc3892141723893ad56f39d230d2eeba54de18acf26c70c904249ef0981"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4387040593",
+            "source_name": "OpenAlex",
+            "fingerprint": "e66886490102d5c42e3f730ee7968189a47ebb6a2ba0e3b91278f0dbd59168de",
+            "doi_original": "https://doi.org/10.21608/ajbas.2023.227822.1169",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 4,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "4",
+          "metadata": {
+            "title": "Roadmap on artificial intelligence and big data techniques for superconductivity",
+            "doi": "10.1088/1361-6668/acbb34",
+            "doi_original": "https://doi.org/10.1088/1361-6668/acbb34",
+            "authors": [
+              "Mohammad Yazdani-Asrami",
+              "Wenjuan Song",
+              "Antonio Morandi",
+              "Giovanni De Carne",
+              "João Murta-Pina",
+              "Anabela Goncalves Pronto",
+              "Roberto Oliveira",
+              "Francesco Grilli",
+              "Enric Pardo",
+              "Michael Parizh",
+              "Boyang Shen",
+              "Tim A. Coombs",
+              "Tiina Salmi",
+              "Di Wu",
+              "Éric Coatanéa",
+              "Dominic A. Moseley",
+              "Rodney Alan Badcock",
+              "Mengjie Zhang",
+              "Vittorio Marinozzi",
+              "Nhan Viet Tran",
+              "Maciej Wielgosz",
+              "Andrzej Skoczeń",
+              "Dimitrios Tzelepis",
+              "A. P. Sakis Meliopoulos",
+              "Nuno Vilhena",
+              "Guilherme Gonçalves Sotelo",
+              "Zhenan Jiang",
+              "V. Große",
+              "Tommaso Bagni",
+              "Diego Mauro",
+              "Carmine Senatore",
+              "Alexey Mankevich",
+              "Амеличев Вадим Анатольевич",
+              "Sergey Samoilenkov",
+              "Tiem Leong Yoon",
+              "Yao Wang",
+              "Renato P. Camata",
+              "Cheng-Chien Chen",
+              "Ana Maria Madureira",
+              "Ajith Abraham"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1088/1361-6668/acbb34",
+              "https://openalex.org/W4319872108"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:2d82240f8505d1a3ec4bef1ab6dd110a9f1d774d86df44a1e755f600e9cf29b8",
+          "identity_keys": [
+            "openalex:2d82240f8505d1a3ec4bef1ab6dd110a9f1d774d86df44a1e755f600e9cf29b8",
+            "openalex:id:28ac19142465844530033c9957f8062f72ed442d46d45c71dbfa74fd1216eb38"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4319872108",
+            "source_name": "OpenAlex",
+            "fingerprint": "2d82240f8505d1a3ec4bef1ab6dd110a9f1d774d86df44a1e755f600e9cf29b8",
+            "doi_original": "https://doi.org/10.1088/1361-6668/acbb34",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 5,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "5",
+          "metadata": {
+            "title": "Fragile superconductivity in a Dirac metal",
+            "doi": "10.48550/arxiv.2307.01976",
+            "doi_original": "https://doi.org/10.48550/arxiv.2307.01976",
+            "authors": [
+              "Chris Lygouras",
+              "Junyi Zhang",
+              "J. Gautreau",
+              "M. Pula",
+              "S. Sharma",
+              "Shiyuan Gao",
+              "Tanya Berry",
+              "Thomas Halloran",
+              "Peter T. Orban",
+              "G. Grissonnanche",
+              "Juan R. Chamorro",
+              "Kagetora Mikuri",
+              "Dilip Bhoi",
+              "Maxime A. Siegler",
+              "Kenneth K. Livi",
+              "Yoshiya Uwatoko",
+              "Satoru Nakatsuji",
+              "Brad J. Ramshaw",
+              "Li, Yi",
+              "G. M. Luke",
+              "C. Broholm",
+              "Tyrel M. McQueen"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://arxiv.org/abs/2307.01976",
+              "https://openalex.org/W4383472697"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:c3f22e9acafda7ee64f3731efe3cb32e9e6c7de9391c9339f7b05c953c727d86",
+          "identity_keys": [
+            "openalex:c3f22e9acafda7ee64f3731efe3cb32e9e6c7de9391c9339f7b05c953c727d86",
+            "openalex:id:536dd9190002e568ed22851065960edc39d6a96dcf75b8dbdbdf39243d11f8cc"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4383472697",
+            "source_name": "OpenAlex",
+            "fingerprint": "c3f22e9acafda7ee64f3731efe3cb32e9e6c7de9391c9339f7b05c953c727d86",
+            "doi_original": "https://doi.org/10.48550/arxiv.2307.01976",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 6,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "6",
+          "metadata": {
+            "title": "Superconductivity by alloying the topological insulator SnBi2Te4",
+            "doi": "10.1103/physrevmaterials.7.034802",
+            "doi_original": "https://doi.org/10.1103/physrevmaterials.7.034802",
+            "authors": [
+              "Michael A. McGuire",
+              "Heda Zhang",
+              "Andrew F. May",
+              "Satoshi Okamoto",
+              "R. G. Moore",
+              "Xiaoping P. Wang",
+              "C Girod",
+              "Sean M. Thomas",
+              "F. Ronning",
+              "Jiaqiang Yan"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1103/physrevmaterials.7.034802",
+              "http://arxiv.org/abs/2212.08125",
+              "https://openalex.org/W4362470172"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:76a80470bd7729ec8019cc35ef3b8578488fb50f2e6cd4acac5d5972d9c3a07c",
+          "identity_keys": [
+            "openalex:76a80470bd7729ec8019cc35ef3b8578488fb50f2e6cd4acac5d5972d9c3a07c",
+            "openalex:id:6b5ee624095129c0256b013553ffd3e6f6a2697f8fc5a833c2044d30730bd41e"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4362470172",
+            "source_name": "OpenAlex",
+            "fingerprint": "76a80470bd7729ec8019cc35ef3b8578488fb50f2e6cd4acac5d5972d9c3a07c",
+            "doi_original": "https://doi.org/10.1103/physrevmaterials.7.034802",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 7,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "7",
+          "metadata": {
+            "title": "Superconductivity in Te-Deficient ZrTe 2",
+            "doi": "10.1021/acs.jpcc.2c08836",
+            "doi_original": "https://doi.org/10.1021/acs.jpcc.2c08836",
+            "authors": [
+              "L. E. Corrêa",
+              "Pedro P. Ferreira",
+              "Leandro R. de Faria",
+              "V. M. Fim",
+              "M. S. da Luz",
+              "Milton Starosta Torikachvili",
+              "Christoph Heil",
+              "Luiz T. F. Eleno",
+              "Antonio Jefferson da Silva Machado"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1021/acs.jpcc.2c08836",
+              "https://openalex.org/W4323556826"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:377eacc930bd1a78c1b7eee932dd1166b1264aff08d1d0cb9ef132af7c21664c",
+          "identity_keys": [
+            "openalex:377eacc930bd1a78c1b7eee932dd1166b1264aff08d1d0cb9ef132af7c21664c",
+            "openalex:id:b5781f75cb7c6fb2da02c8e385d2dd2b80c34c364e6d6b53e3305c2c14474275"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4323556826",
+            "source_name": "OpenAlex",
+            "fingerprint": "377eacc930bd1a78c1b7eee932dd1166b1264aff08d1d0cb9ef132af7c21664c",
+            "doi_original": "https://doi.org/10.1021/acs.jpcc.2c08836",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 8,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "8",
+          "metadata": {
+            "title": "Superconductivity above 30K Achieved in Dense Scandium",
+            "doi": "10.1088/0256-307x/40/10/107403",
+            "doi_original": "https://doi.org/10.1088/0256-307x/40/10/107403",
+            "authors": [
+              "Xin 鑫 He 何",
+              "Changling 昌玲 Zhang 张",
+              "Zhiwen 芷文 Li 李",
+              "Sijia 思佳 Zhang 张",
+              "Shaomin Feng",
+              "Jianfa 建发 Zhao 赵",
+              "Ke 可 Lu 卢",
+              "Baosen Min",
+              "Yi 毅 Peng 彭",
+              "Xiancheng 贤成 Wang 望",
+              "Jin 静 Song 宋",
+              "Luhong Wang",
+              "Saori Imada Kawaguchi",
+              "Cheng 诚 Ji 吉",
+              "Bing 冰 Li 李",
+              "Haozhe Liu",
+              "John S. Tse",
+              "Changqing 常青 Jin 靳"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1088/0256-307x/40/10/107403",
+              "https://openalex.org/W4386715181"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:955ffa494adaa1a34e006dfc4c03d7f1be96e394f081fa993ebad8c527169e37",
+          "identity_keys": [
+            "openalex:955ffa494adaa1a34e006dfc4c03d7f1be96e394f081fa993ebad8c527169e37",
+            "openalex:id:99d325b88924bc7841b4f927774ab42926dbdff99c221c0c623c7b2c1545b6cd"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4386715181",
+            "source_name": "OpenAlex",
+            "fingerprint": "955ffa494adaa1a34e006dfc4c03d7f1be96e394f081fa993ebad8c527169e37",
+            "doi_original": "https://doi.org/10.1088/0256-307x/40/10/107403",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 9,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "9",
+          "metadata": {
+            "title": "Spectroscopic evidence for the superconductivity of elemental metal Y under pressure",
+            "doi": "10.1038/s41427-022-00457-6",
+            "doi_original": "https://doi.org/10.1038/s41427-022-00457-6",
+            "authors": [
+              "Zi-Yu Cao",
+              "Harim Jang",
+              "Seokmin Choi",
+              "Jihyun Kim",
+              "Suyoung Kim",
+              "Jianbo Zhang",
+              "Anir S. Sharbirin",
+              "Jeongyong Kim",
+              "Tuson Park"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s41427-022-00457-6",
+              "https://openalex.org/W4318939635"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:5fd23175d8c32a6ce6777a97fcb44a36012211fe73d7ba107a7fb4d20dda1757",
+          "identity_keys": [
+            "openalex:5fd23175d8c32a6ce6777a97fcb44a36012211fe73d7ba107a7fb4d20dda1757",
+            "openalex:id:c70fad1b79b24b486f181399ecbdbfc937b3b3e0f03a3640cf87134d55b92b5f"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4318939635",
+            "source_name": "OpenAlex",
+            "fingerprint": "5fd23175d8c32a6ce6777a97fcb44a36012211fe73d7ba107a7fb4d20dda1757",
+            "doi_original": "https://doi.org/10.1038/s41427-022-00457-6",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 10,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "10",
+          "metadata": {
+            "title": "Evidence for Anisotropic Superconductivity Beyond Pauli Limit in Infinite‐Layer Lanthanum Nickelates",
+            "doi": "10.1002/adma.202303400",
+            "doi_original": "https://doi.org/10.1002/adma.202303400",
+            "authors": [
+              "Wenjie Sun",
+              "Yueying Li",
+              "Ruxin Liu",
+              "Jiangfeng Yang",
+              "Jiayi Li",
+              "Wei Wei",
+              "Gangjian Jin",
+              "Shengjun Yan",
+              "Haoying Sun",
+              "Wei Guo",
+              "Zhengbin Gu",
+              "Zengwei Zhu",
+              "Yue Sun",
+              "Zhixiang Shi",
+              "Yu Deng",
+              "Xuefeng Wang",
+              "Yuefeng Nie"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1002/adma.202303400",
+              "https://openalex.org/W4378363514"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:c34f9c3fbe09f15d57d455cd11116f9a887f9645cadbb34e9bfcff548fdfa75e",
+          "identity_keys": [
+            "openalex:c34f9c3fbe09f15d57d455cd11116f9a887f9645cadbb34e9bfcff548fdfa75e",
+            "openalex:id:28b9c24ac4aa0196f9dabc358cced559d28050d11bd14b79b5dd00f92a87c637"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4378363514",
+            "source_name": "OpenAlex",
+            "fingerprint": "c34f9c3fbe09f15d57d455cd11116f9a887f9645cadbb34e9bfcff548fdfa75e",
+            "doi_original": "https://doi.org/10.1002/adma.202303400",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 11,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "11",
+          "metadata": {
+            "title": "Superconductivity discovered in niobium polyhydride at high pressures",
+            "doi": "10.1016/j.mtphys.2023.101298",
+            "doi_original": "https://doi.org/10.1016/j.mtphys.2023.101298",
+            "authors": [
+              "Xin He",
+              "Chunhua Zhang",
+              "Zhenkun Li",
+              "Kun Lu",
+              "Shaojian Zhang",
+              "Baosen Min",
+              "Jinhai Zhang",
+              "Lamei Shi",
+              "S. M. Feng",
+              "Q.Q. Liu",
+              "Jing Song",
+              "Xiaocong Wang",
+              "Y. Peng",
+              "Luhong Wang",
+              "Vitali B. Prakapenka",
+              "Stella Chariton",
+              "Haozhe Liu",
+              "Changqing Jin"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1016/j.mtphys.2023.101298",
+              "http://arxiv.org/abs/2408.05726",
+              "https://openalex.org/W4389194570"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:e0cccccdc811dc7fe6218595103092250ed67a028ad862aaac80b2837411397f",
+          "identity_keys": [
+            "openalex:e0cccccdc811dc7fe6218595103092250ed67a028ad862aaac80b2837411397f",
+            "openalex:id:56ecb8b906011822d800cc39ef527af1fc24fb74b3e50e07902ffcd3b84e20d0"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4389194570",
+            "source_name": "OpenAlex",
+            "fingerprint": "e0cccccdc811dc7fe6218595103092250ed67a028ad862aaac80b2837411397f",
+            "doi_original": "https://doi.org/10.1016/j.mtphys.2023.101298",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 12,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "12",
+          "metadata": {
+            "title": "Coexistence of zigzag antiferromagnetic order and superconductivity in compressed NiPSe3",
+            "doi": "10.1016/j.mtphys.2023.101188",
+            "doi_original": "https://doi.org/10.1016/j.mtphys.2023.101188",
+            "authors": [
+              "Hualei Sun",
+              "Liang Qiu",
+              "Yifeng Han",
+              "Enkui Yi",
+              "Junlong Li",
+              "Mengwu Huo",
+              "Chaoxin Huang",
+              "Hui Liu",
+              "Manrong Li",
+              "Weiliang Wang",
+              "Dao‐Xin Yao",
+              "Benjamin A. Frandsen",
+              "Bing Shen",
+              "Yusheng Hou",
+              "Meng Wang"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1016/j.mtphys.2023.101188",
+              "http://arxiv.org/abs/2301.04329",
+              "https://openalex.org/W4385407786"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:349f8a32b14c4563f0bd37ef69e4fff058954a977f0a208ca74566b0f9ceb475",
+          "identity_keys": [
+            "openalex:349f8a32b14c4563f0bd37ef69e4fff058954a977f0a208ca74566b0f9ceb475",
+            "openalex:id:f525fb69d4bd4a3c78116398e37a7121c9f348082d3f864ec62b89eb37de9b2a"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4385407786",
+            "source_name": "OpenAlex",
+            "fingerprint": "349f8a32b14c4563f0bd37ef69e4fff058954a977f0a208ca74566b0f9ceb475",
+            "doi_original": "https://doi.org/10.1016/j.mtphys.2023.101188",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 13,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "13",
+          "metadata": {
+            "title": "Emergence of superconductivity near 11 K by suppressing the 3-fold helical-chain structure in noncentrosymmetric HgS",
+            "doi": "10.48550/arxiv.2312.16484",
+            "doi_original": "https://doi.org/10.48550/arxiv.2312.16484",
+            "authors": [
+              "He Zhang",
+              "Wei Zhong",
+              "Yanghao Meng",
+              "Bowen Tang",
+              "Binbin Yue",
+              "Xiaohui Yu",
+              "Fang Hong"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "http://arxiv.org/abs/2312.16484",
+              "https://openalex.org/W4390437394"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:78c387bb4b2278322323e26d3f4773deee8a96ede51daf8f22528fc37a9b4bae",
+          "identity_keys": [
+            "openalex:78c387bb4b2278322323e26d3f4773deee8a96ede51daf8f22528fc37a9b4bae",
+            "openalex:id:7efff8b231d5fd77d4f51da537d857a6d997f5d534614df8bd6997eaf003528d"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4390437394",
+            "source_name": "OpenAlex",
+            "fingerprint": "78c387bb4b2278322323e26d3f4773deee8a96ede51daf8f22528fc37a9b4bae",
+            "doi_original": "https://doi.org/10.48550/arxiv.2312.16484",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 14,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "14",
+          "metadata": {
+            "title": "Tunable unconventional kagome superconductivity in charge ordered RbV3Sb5 and KV3Sb5",
+            "doi": "10.1038/s41467-022-35718-z",
+            "doi_original": "https://doi.org/10.1038/s41467-022-35718-z",
+            "authors": [
+              "Z. Guguchia",
+              "Charles Hillis Mielke III",
+              "Debarchan Das",
+              "Ritu Gupta",
+              "Jia‐Xin Yin",
+              "H. Liu",
+              "Q. W. Yin",
+              "Morten H. Christensen",
+              "Z. J. Tu",
+              "Chunsheng Gong",
+              "Nana Shumiya",
+              "Md Shafayat Hossain",
+              "Ts. Gamsakhurdashvili",
+              "Matthias Elender",
+              "Pengcheng Dai",
+              "Alex Amato",
+              "Youguo Shi",
+              "Hechang Lei",
+              "Rafael M. Fernandes",
+              "M. Zahid Hasan",
+              "Hubertus Luetkens",
+              "Rustem Khasanov"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s41467-022-35718-z",
+              "https://openalex.org/W4315573242"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:579911d99aa6776777bd50b0bdb7de6ab3549c098e62e974a5bbc8dd790dab39",
+          "identity_keys": [
+            "openalex:579911d99aa6776777bd50b0bdb7de6ab3549c098e62e974a5bbc8dd790dab39",
+            "openalex:id:e4a6f10644700f5a9f8075c84673b1e255e86ca1cae6f7fd1b7fd7f1707ad1a3"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4315573242",
+            "source_name": "OpenAlex",
+            "fingerprint": "579911d99aa6776777bd50b0bdb7de6ab3549c098e62e974a5bbc8dd790dab39",
+            "doi_original": "https://doi.org/10.1038/s41467-022-35718-z",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 15,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "15",
+          "metadata": {
+            "title": "Effect of nitrogen doping and pressure on the stability of LuH3",
+            "doi": "10.1103/physrevb.108.l020101",
+            "doi_original": "https://doi.org/10.1103/physrevb.108.l020101",
+            "authors": [
+              "Yang Sun",
+              "Feng Zhang",
+              "Shunqing Wu",
+              "Vladimir Antropov",
+              "Kai‐Ming Ho"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1103/physrevb.108.l020101",
+              "http://arxiv.org/abs/2303.14034",
+              "https://openalex.org/W4383822676"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:df5881d65475123e53f065186ae3bc07d8c59643114568a23e5f48052a874252",
+          "identity_keys": [
+            "openalex:df5881d65475123e53f065186ae3bc07d8c59643114568a23e5f48052a874252",
+            "openalex:id:7a740b1d30856747a4fb6dcb3de76dae42f57b473ababe86fe3cd3faf80da916"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4383822676",
+            "source_name": "OpenAlex",
+            "fingerprint": "df5881d65475123e53f065186ae3bc07d8c59643114568a23e5f48052a874252",
+            "doi_original": "https://doi.org/10.1103/physrevb.108.l020101",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 16,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "16",
+          "metadata": {
+            "title": "Thickness dependence of superconductivity in FeSe films",
+            "doi": "10.1140/epjp/s13360-023-04126-7",
+            "doi_original": "https://doi.org/10.1140/epjp/s13360-023-04126-7",
+            "authors": [
+              "Jia Xin Shi",
+              "Duy Le",
+              "Volodymyr Turkowski",
+              "Naseem Ud Din",
+              "Tao Jiang",
+              "Qiang Gu",
+              "Talat Shahnaz Rahman"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1140/epjp/s13360-023-04126-7",
+              "http://arxiv.org/abs/2302.09627",
+              "https://openalex.org/W4379792774"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:57dafa72aaa0332601c0e7c525057fc49929657bbd08523380cc51d8d6364942",
+          "identity_keys": [
+            "openalex:57dafa72aaa0332601c0e7c525057fc49929657bbd08523380cc51d8d6364942",
+            "openalex:id:b10f24b5e2a2210b1e5bc2860ef54cd030f8c10811849272cfb1560a1a770715"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4379792774",
+            "source_name": "OpenAlex",
+            "fingerprint": "57dafa72aaa0332601c0e7c525057fc49929657bbd08523380cc51d8d6364942",
+            "doi_original": "https://doi.org/10.1140/epjp/s13360-023-04126-7",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 17,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "17",
+          "metadata": {
+            "title": "Superconductivity induced by gate-driven hydrogen intercalation in the charge-density-wave compound 1T-TiSe2",
+            "doi": "10.1038/s42005-023-01330-w",
+            "doi_original": "https://doi.org/10.1038/s42005-023-01330-w",
+            "authors": [
+              "Erik Piatti",
+              "Giacomo Prando",
+              "Martina Meinero",
+              "Cesare Tresca",
+              "Marina Putti",
+              "Stefano Roddaro",
+              "G. Lamura",
+              "T. Shiroka",
+              "P. Carretta",
+              "Gianni Profeta",
+              "Dario Daghero",
+              "R. S. Gonnelli"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1038/s42005-023-01330-w",
+              "https://openalex.org/W4385607605"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:ea2aebfe65779af84a122a6ba43d6ccda61b7e14294bdb07876c2cb2a7415dbd",
+          "identity_keys": [
+            "openalex:ea2aebfe65779af84a122a6ba43d6ccda61b7e14294bdb07876c2cb2a7415dbd",
+            "openalex:id:3e048ab715c7981836842305150c0498fc52473c9a860356afe5386d2c0d1e4c"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4385607605",
+            "source_name": "OpenAlex",
+            "fingerprint": "ea2aebfe65779af84a122a6ba43d6ccda61b7e14294bdb07876c2cb2a7415dbd",
+            "doi_original": "https://doi.org/10.1038/s42005-023-01330-w",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 18,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "18",
+          "metadata": {
+            "title": "Vanadium-based superconductivity in the breathing kagome compound Ta2V3.1Si0.9",
+            "doi": "10.1103/physrevb.108.104504",
+            "doi_original": "https://doi.org/10.1103/physrevb.108.104504",
+            "authors": [
+              "Hongxiong Liu",
+              "J. Yao",
+              "JianMin Shi",
+              "ZhiLong Yang",
+              "Dayu Yan",
+              "Yong Li",
+              "DaiHong Chen",
+              "Hai L. Feng",
+              "Shiliang Li",
+              "Zhijun Wang",
+              "Youguo Shi"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1103/physrevb.108.104504",
+              "http://arxiv.org/abs/2306.03370",
+              "https://openalex.org/W4386723242"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:5ef27f980772fb8c22e8ffa8045957bc9ccb0f42d918876d24369ba2d22a66ac",
+          "identity_keys": [
+            "openalex:5ef27f980772fb8c22e8ffa8045957bc9ccb0f42d918876d24369ba2d22a66ac",
+            "openalex:id:aa33e3b84700242076ae8cab892c42afb2c7be3462de45b2e7f3ce3cd412aa1b"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4386723242",
+            "source_name": "OpenAlex",
+            "fingerprint": "5ef27f980772fb8c22e8ffa8045957bc9ccb0f42d918876d24369ba2d22a66ac",
+            "doi_original": "https://doi.org/10.1103/physrevb.108.104504",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 19,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "19",
+          "metadata": {
+            "title": "Evidence of filamentary superconductivity in pressurized La3Ni2O7-delta single crystals",
+            "doi": "10.21203/rs.3.rs-3671383/v1",
+            "doi_original": "https://doi.org/10.21203/rs.3.rs-3671383/v1",
+            "authors": [
+              "Liling Sun",
+              "Yazhou Zhou",
+              "Jing Guo",
+              "Shu Cai",
+              "Pengyu Wang",
+              "Jinyu Zhao",
+              "Jinyu Han",
+              "Xintian Chen",
+              "Qi Wu",
+              "Yang Ding",
+              "Tao Xiang",
+              "Ho‐kwang Mao"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.21203/rs.3.rs-3671383/v1",
+              "https://openalex.org/W4389167799"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:2d4fa67a70f001ae049e53031a56754db66bc9e8f1aab8e032bc0b6320c6c8a0",
+          "identity_keys": [
+            "openalex:2d4fa67a70f001ae049e53031a56754db66bc9e8f1aab8e032bc0b6320c6c8a0",
+            "openalex:id:888c92cab131622589520d66350968049477daba8a0e7b9352b15bda245b4b30"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4389167799",
+            "source_name": "OpenAlex",
+            "fingerprint": "2d4fa67a70f001ae049e53031a56754db66bc9e8f1aab8e032bc0b6320c6c8a0",
+            "doi_original": "https://doi.org/10.21203/rs.3.rs-3671383/v1",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        },
+        {
+          "index": 20,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "20",
+          "metadata": {
+            "title": "Pressure-induced superconductivity at 32 K in MoB2",
+            "doi": "10.1093/nsr/nwad034",
+            "doi_original": "https://doi.org/10.1093/nsr/nwad034",
+            "authors": [
+              "Cuiying Pei",
+              "Jianfeng Zhang",
+              "Qi Wang",
+              "Yi Zhao",
+              "Lingling Gao",
+              "Chunsheng Gong",
+              "Shangjie Tian",
+              "Ruitao Luo",
+              "Mingtao Li",
+              "Wenge Yang",
+              "Zhong-Yi Lu",
+              "Hechang Lei",
+              "Kai Liu",
+              "Yanpeng Qi"
+            ],
+            "year": "2023",
+            "edition": "",
+            "urls": [
+              "https://doi.org/10.1093/nsr/nwad034",
+              "https://openalex.org/W4287166988"
+            ]
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "openalex:47f183eda191a85ffc3686915429fff7101b1609e6249033a5da524cca50a14c",
+          "identity_keys": [
+            "openalex:47f183eda191a85ffc3686915429fff7101b1609e6249033a5da524cca50a14c",
+            "openalex:id:93c75c9b3cb516d442d4701b272ed226d403edf0f4395435ed83390fe58923a5"
+          ],
+          "provenance": {
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4287166988",
+            "source_name": "OpenAlex",
+            "fingerprint": "47f183eda191a85ffc3686915429fff7101b1609e6249033a5da524cca50a14c",
+            "doi_original": "https://doi.org/10.1093/nsr/nwad034",
+            "query": "Evidence of near-ambient superconductivity",
+            "year": 2023,
+            "open_access": false,
+            "page": 2,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:51.097995+00:00"
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "status": "passed",
+      "name": "真实公开检索仅预览，不写业务库"
+    },
+    {
+      "status": "passed",
+      "name": "真实公开检索第二页",
+      "reason": null
+    },
+    {
+      "status": "passed",
+      "name": "真实检索收藏一项后RIS同DOI归并，保留双来源且无全文"
+    }
+  ],
+  "saved_work": {
+    "actor": "公开检索合成测试",
+    "authors": [
+      "Nilesh P. Salke",
+      "Alexander C. Mark",
+      "Muhtar Ahart",
+      "Russell J. Hemley"
+    ],
+    "created_at": "2026-11-20T05:41:45.343470+00:00",
+    "doi": "10.48550/arxiv.2306.06301",
+    "doi_original": "https://doi.org/10.48550/arxiv.2306.06301",
+    "edition": "",
+    "files": [],
+    "history": [
+      {
+        "actor": "公开检索合成测试",
+        "authors": [
+          "Nilesh P. Salke",
+          "Alexander C. Mark",
+          "Muhtar Ahart",
+          "Russell J. Hemley"
+        ],
+        "created_at": "2026-11-20T05:41:45.343470+00:00",
+        "doi": "10.48550/arxiv.2306.06301",
+        "doi_original": "https://doi.org/10.48550/arxiv.2306.06301",
+        "edition": "",
+        "files": [],
+        "id": "a399ff49529a457181998d239af9c2e2",
+        "import_keys": [
+          "openalex:b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+          "openalex:id:8b04decad7e61dcf325b4fe306d94ff078e74083413d004d28f5b33d6df86b4b"
+        ],
+        "manual_fields": [],
+        "provenance": [
+          {
+            "at": "2026-11-20T05:41:45.343435+00:00",
+            "doi_original": "https://doi.org/10.48550/arxiv.2306.06301",
+            "fingerprint": "b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+            "open_access": false,
+            "page": 1,
+            "per_page": 20,
+            "queried_at": "2026-11-20T05:41:45.325235+00:00",
+            "query": "Evidence of near-ambient superconductivity",
+            "source": "openalex",
+            "source_id": "https://openalex.org/W4380551300",
+            "source_name": "OpenAlex",
+            "year": 2023
+          }
+        ],
+        "title": "Evidence for Near Ambient Superconductivity in the Lu-N-H System",
+        "updated_at": "2026-11-20T05:41:45.343472+00:00",
+        "urls": [
+          "http://arxiv.org/abs/2306.06301",
+          "https://openalex.org/W4380551300"
+        ],
+        "version": 1,
+        "year": "2023"
+      }
+    ],
+    "id": "a399ff49529a457181998d239af9c2e2",
+    "import_keys": [
+      "openalex:b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+      "openalex:id:8b04decad7e61dcf325b4fe306d94ff078e74083413d004d28f5b33d6df86b4b",
+      "ris:033457b4f04af82f817f077a1771657e24d1f6f36e75dab6ff1a44bf71d22254"
+    ],
+    "manual_fields": [],
+    "provenance": [
+      {
+        "at": "2026-11-20T05:41:45.343435+00:00",
+        "doi_original": "https://doi.org/10.48550/arxiv.2306.06301",
+        "fingerprint": "b5ac557c65b6c726e7a00de5fbdc2dcdd3a81a1447b69cf9098a7519a1be9c29",
+        "open_access": false,
+        "page": 1,
+        "per_page": 20,
+        "queried_at": "2026-11-20T05:41:45.325235+00:00",
+        "query": "Evidence of near-ambient superconductivity",
+        "source": "openalex",
+        "source_id": "https://openalex.org/W4380551300",
+        "source_name": "OpenAlex",
+        "year": 2023
+      },
+      {
+        "at": "2026-11-20T05:41:51.115837+00:00",
+        "doi_original": "10.48550/arxiv.2306.06301",
+        "encoding": "utf-8",
+        "fingerprint": "033457b4f04af82f817f077a1771657e24d1f6f36e75dab6ff1a44bf71d22254",
+        "input_sha256": "2dd96f2d31e0685d44a2576fd99dcb29f400d13ec6aaf3225a59c9fc1f86567e",
+        "source": "ris",
+        "source_id": "",
+        "source_name": "合成RIS回放"
+      }
+    ],
+    "title": "Evidence for Near Ambient Superconductivity in the Lu-N-H System",
+    "updated_at": "2026-11-20T05:41:51.115853+00:00",
+    "urls": [
+      "http://arxiv.org/abs/2306.06301",
+      "https://openalex.org/W4380551300"
+    ],
+    "version": 2,
+    "year": "2023"
+  }
+}

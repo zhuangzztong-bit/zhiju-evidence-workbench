@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6f4ef"><meta name="robots" content="noindex"><title>账户安全 — 知据</title><link rel="stylesheet" href="/site/site.css"><link rel="stylesheet" href="/site/subscription.css"><script defer src="/site/account.js"></script></head>
+<body class="account-page">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header"><a class="brand" href="/"><span class="brand-mark">据</span><span>知据<small>ZHĪJÙ · CITATION REVIEW</small></span></a><nav aria-label="主导航"><a href="/app">论文工作台</a><a href="/orders">我的订单</a><a href="/subscription">订阅与额度</a><a href="/operator" id="operator-link" hidden>运营工作台</a></nav><a class="text-link" href="/orders">返回订单 →</a></header>
+<main id="main" class="account-main section-wrap">
+  <section class="account-heading"><span class="eyebrow">ACCOUNT / SECURITY</span><h1>照看好你的账户。</h1><p>绑定常用邮箱，忘记密码时也能找回你的论文和核验记录。</p></section>
+  <aside class="account-subscription-shortcut" aria-label="订阅与额度"><div><h2>下一篇论文，从这里开始。</h2><p>查看剩余任务次数、套餐有效期与开通申请。</p></div><a class="text-link" href="/subscription">订阅与额度 →</a></aside>
+  <div id="account-error" class="form-message" role="alert" hidden></div>
+  <div id="account-success" class="success-message" role="status" aria-live="polite" hidden></div>
+  <div id="welcome-message" class="service-notice" hidden>账户已创建。建议现在绑定邮箱；也可以<a href="/orders">稍后设置，先去我的订单 →</a></div>
+  <div id="email-unavailable" class="service-notice" role="status">正在检查邮箱验证服务…</div>
+  <section class="account-summary" aria-label="当前账户"><div><span>用户名</span><strong id="account-username">正在读取…</strong></div><div><span>绑定邮箱</span><strong id="account-email">正在读取…</strong></div><div><span>验证状态</span><strong id="email-status">正在读取…</strong></div></section>
+  <section class="security-card" id="binding-card" hidden aria-labelledby="binding-heading">
+    <header><span class="eyebrow">01 / YOUR EMAIL</span><h2 id="binding-heading">绑定常用邮箱</h2><p>邮箱不限品牌，请使用能收到邮件的本人地址。验证码发送到你填写的邮箱，验证通过后才会绑定。</p></header>
+    <form id="binding-form" novalidate>
+      <label class="field" for="binding-password">当前密码<input id="binding-password" name="current_password" type="password" minlength="10" maxlength="128" required autocomplete="current-password"></label>
+      <label class="field" for="binding-email">邮箱地址<input id="binding-email" name="email" type="email" maxlength="254" required autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="请输入常用邮箱"></label>
+      <div class="verification-row"><label class="field" for="binding-code">邮箱验证码<input id="binding-code" name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="one-time-code" required placeholder="6 位数字"></label><button class="button button-outline" id="binding-send" type="button" disabled>发送验证码</button></div>
+      <button class="button button-dark" id="binding-submit" type="submit" disabled>验证并绑定邮箱 →</button>
+      <p class="form-status" id="binding-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+  <section class="security-card" id="password-card" hidden aria-labelledby="password-heading">
+    <header><span class="eyebrow">02 / YOUR PASSWORD</span><h2 id="password-heading">修改密码</h2><p>输入当前密码，并用绑定邮箱的验证码确认。修改成功后，所有设备都需要重新登录。</p></header>
+    <form id="password-form" novalidate>
+      <label class="field" for="current-password">当前密码<input id="current-password" name="current_password" type="password" minlength="10" maxlength="128" required autocomplete="current-password"></label>
+      <div class="verification-row"><label class="field" for="password-code">邮箱验证码<input id="password-code" name="code" type="text" inputmode="numeric" pattern="[0-9]{6}" minlength="6" maxlength="6" autocomplete="one-time-code" required placeholder="6 位数字"></label><button class="button button-outline" id="password-send" type="button" disabled>发送验证码</button></div>
+      <label class="field" for="new-password">新密码<input id="new-password" name="new_password" type="password" minlength="10" maxlength="128" required autocomplete="new-password"><small>10–128 个字符，请勿与其他网站共用。</small></label>
+      <label class="field" for="confirm-password">再次输入新密码<input id="confirm-password" type="password" minlength="10" maxlength="128" required autocomplete="new-password"></label>
+      <button class="button button-dark" id="password-submit" type="submit" disabled>确认修改密码 →</button>
+      <p class="form-status" id="password-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="security-footnote">已验证的邮箱暂不支持自行换绑。若忘记当前密码，请退出登录后使用“忘记密码”入口。</p>
+  </section>
+  <p id="bind-first-note" class="security-footnote" hidden>先完成邮箱验证，即可在这里修改密码，并在登录页通过邮箱找回密码。</p>
+  <div class="account-bottom"><a href="/orders" class="text-link">我的订单 →</a><button id="account-signout" type="button" class="text-action" disabled>退出登录</button></div>
+</main>
+<footer class="auth-footer section-wrap"><span>知据 · 账户安全</span><a href="/#privacy">查看资料保存说明</a></footer>
+</body></html>

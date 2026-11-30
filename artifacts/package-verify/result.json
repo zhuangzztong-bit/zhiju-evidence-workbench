@@ -1,0 +1,152 @@
+{
+  "package": "D:\\CodexWork\\Zhiju-Qoder-v06\\dist\\zhiju-website-v06.zip",
+  "sha256": "5ab70f26ee157e17d07074e679d51b4c5b9dd2bad35ce25f1ef571f3d9dc889e",
+  "unpacked_root": "D:\\CodexWork\\tmp\\zhiju-v06-unpack",
+  "manifest_files": 100,
+  "packaged_files": 100,
+  "hash_mismatches": [],
+  "missing_files": [],
+  "extra_files": [],
+  "excluded_entries": [],
+  "unpacked_check_exit_code": 0,
+  "unpacked_checks": {
+    "status": "passed",
+    "base_url": "http://127.0.0.1:8899",
+    "pid": 17876,
+    "checks": [
+      {
+        "name": "health-ok",
+        "ok": true,
+        "detail": {
+          "version": "0.5",
+          "app": "zhiju-website"
+        }
+      },
+      {
+        "name": "asset/site/research.js",
+        "ok": true,
+        "detail": {
+          "status": 200,
+          "bytes": 24502
+        }
+      },
+      {
+        "name": "asset/site/research.css",
+        "ok": true,
+        "detail": {
+          "status": 200,
+          "bytes": 7721
+        }
+      },
+      {
+        "name": "asset/site/research-publications.js",
+        "ok": true,
+        "detail": {
+          "status": 200,
+          "bytes": 29439
+        }
+      },
+      {
+        "name": "asset/site/research-library.js",
+        "ok": true,
+        "detail": {
+          "status": 200,
+          "bytes": 27525
+        }
+      },
+      {
+        "name": "asset/site/research-manuscript.js",
+        "ok": true,
+        "detail": {
+          "status": 200,
+          "bytes": 13669
+        }
+      },
+      {
+        "name": "research-tab-label-in-js",
+        "ok": true,
+        "detail": {
+          "label": "论点与证据",
+          "found": true
+        }
+      },
+      {
+        "name": "app-redirects-to-login-without-session",
+        "ok": true,
+        "detail": {
+          "status": 200,
+          "final": "http://127.0.0.1:8899/login"
+        }
+      },
+      {
+        "name": "register-ok",
+        "ok": true,
+        "detail": {
+          "status": 201
+        }
+      },
+      {
+        "name": "workbench-has-research-flag",
+        "ok": true,
+        "detail": {
+          "found": true
+        }
+      },
+      {
+        "name": "workbench-loads-research-scripts",
+        "ok": true,
+        "detail": {
+          "found": true
+        }
+      },
+      {
+        "name": "unauthenticated-research-refused",
+        "ok": true,
+        "detail": {
+          "status": 404
+        }
+      }
+    ]
+  },
+  "unpacked_offline_demo_exit_code": 0,
+  "unpacked_offline_demo": {
+    "demo": "知据 v0.6 离线演示",
+    "network": "未联网",
+    "model": "未调用模型",
+    "materials": "现造合成 PDF 与合成 Word",
+    "job_id": "2c7f1b88694f4181",
+    "report_id": "c372f4382a724aebaa9d6a252bd215e3",
+    "report_sha256": {
+      "html": "6bd26964bb77e1cc145e6720cf37174490ee96fca6c2067ad0de76a5379f39b8",
+      "json": "9656897166fd385033c351a2fb041d9b6fa3ee9ff43401f3ca0a8b44e02af649"
+    },
+    "checks": [
+      {
+        "name": "离线处理完成",
+        "status": "passed",
+        "detail": "任务状态 ready，未调用任何模型"
+      },
+      {
+        "name": "离线摘录入库",
+        "status": "passed",
+        "detail": "证据 a901370e4d4f46518dba71441ffc9b77 位于 PDF 物理第 1 页"
+      },
+      {
+        "name": "论点与证据关联",
+        "status": "passed",
+        "detail": "关系 b8d551bcb57b44e19dc7af4964dfd891 保留物理页 1 与摘录文字"
+      },
+      {
+        "name": "稿内引用分项覆盖",
+        "status": "passed",
+        "detail": "分项 df9d1e6ad6294114b8e2f2b375bed0d8 计入覆盖，覆盖口径 1/2"
+      },
+      {
+        "name": "固定版本报告",
+        "status": "passed",
+        "detail": "快照 c372f4382a724aebaa9d6a252bd215e3 · HTML 6bd26964bb77e1cc… · JSON 9656897166fd3850…"
+      }
+    ]
+  },
+  "unpacked_offline_demo_output": "PASS 离线处理完成：任务状态 ready，未调用任何模型\nPASS 离线摘录入库：证据 a901370e4d4f46518dba71441ffc9b77 位于 PDF 物理第 1 页\nPASS 论点与证据关联：关系 b8d551bcb57b44e19dc7af4964dfd891 保留物理页 1 与摘录文字\nPASS 稿内引用分项覆盖：分项 df9d1e6ad6294114b8e2f2b375bed0d8 计入覆盖，覆盖口径 1/2\nPASS 固定版本报告：快照 c372f4382a724aebaa9d6a252bd215e3 · HTML 6bd26964bb77e1cc… · JSON 9656897166fd3850…\n产物目录：D:\\CodexWork\\tmp\\zhiju-v06-unpack\\artifacts\\offline-demo"
+}

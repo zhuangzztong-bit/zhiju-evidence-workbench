@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知据 · 论文证据工作台（在线演示）</title>
+<meta name="description" content="知据：从原文摘录到论点、脚注覆盖与固定版本研究报告的论文证据闭环。在线演示使用合成材料。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c3a31'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23fffefa' font-family='serif'%3E知%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">知</span>
+    <span class="brand-text"><strong>知据</strong><small>论文证据工作台 · 在线演示</small></span>
+  </div>
+  <div class="top-meta">
+    <span class="chip chip-warn">演示数据均为合成材料</span>
+    <span class="chip">无需网络与模型</span>
+  </div>
+  <div class="top-actions">
+    <button class="btn ghost" id="btn-help" type="button">使用说明</button>
+    <button class="btn ghost" id="btn-reset" type="button">重置演示</button>
+  </div>
+</header>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="paper-card">
+      <p class="eyebrow">当前研究项目</p>
+      <h2>可核查性论证</h2>
+      <p class="muted" id="project-meta">第二稿 · 1 篇文献 · 0 条引用</p>
+    </div>
+    <nav class="tabs" aria-label="工作台视图">
+      <button type="button" data-tab="sources" class="tab is-active" aria-selected="true">来源与原文</button>
+      <button type="button" data-tab="claims" class="tab" aria-selected="false">论点与证据</button>
+      <button type="button" data-tab="cites" class="tab" aria-selected="false">稿内引用覆盖</button>
+      <button type="button" data-tab="notices" class="tab" aria-selected="false">出版公告反查</button>
+      <button type="button" data-tab="report" class="tab" aria-selected="false">固定版本报告</button>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="diamond" aria-hidden="true">◇</span>
+      <p>每个判断，都能回到原文。<br>演示数据与修改只保存在本机浏览器。</p>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <section class="panel is-active" id="panel-sources" aria-labelledby="h-sources">
+      <header class="panel-head">
+        <div>
+          <p class="eyebrow">来源</p>
+          <h1 id="h-sources">从上传的 PDF 回到物理原页</h1>
+          <p class="muted">左侧选择文献与页码；在页面文字中划选语句，即可收藏为证据。</p>
+        </div>
+        <span class="chip chip-ok">离线解析 · 不联网</span>
+      </header>
+
+      <div class="source-layout">
+        <div class="source-list">
+          <h3>文献</h3>
+          <div id="source-list"></div>
+          <div class="note-box">
+            <strong>演示说明</strong>
+            <p>两篇文献均为合成材料：一篇为无 DOI 的中文扫描页（演示人工转录），一篇为带 DOI 的英文页。真实使用中，全文由作者按授权上传。</p>
+          </div>
+        </div>
+
+        <div class="reader">
+          <div class="reader-bar">
+            <label>文献
+              <select id="reader-source" aria-label="选择文献"></select>
+            </label>
+            <label>PDF 页
+              <select id="reader-page" aria-label="选择页码"></select>
+            </label>
+            <span class="page-printed" id="reader-printed"></span>
+          </div>
+          <div class="page-sheet" id="page-sheet" tabindex="0" aria-label="原文页面，可划选文字">
+            <div class="page-body" id="page-body"></div>
+          </div>
+          <div class="selection-bar" id="selection-bar" hidden>
+            <span id="selection-text"></span>
+            <button class="btn primary small" id="btn-collect" type="button">收藏为证据</button>
+          </div>
+          <p class="hint">提示：拖动选中一句话，再点「收藏为证据」。页码与字符区间会一并记录，之后可从论点跳回这里。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-claims" aria-labelledby="h-claims" hidden>
+      <header class="panel-head">
+        <div>
+          <p class="eyebrow">论点与证据</p>
+          <h1 id="h-claims">先写论点，再逐条挂证据</h1>
+          <p class="muted">作者确认用途与理由；系统只呈现你选定的原文，不替作者下结论。</p>
+        </div>
+        <span class="chip chip-ok">作者判断不替代人工复核</span>
+      </header>
+
+      <div class="claims-layout">
+        <div class="claims-col">
+          <h3>论点列表</h3>
+          <div id="claim-list" class="stack"></div>
+          <form id="claim-form" class="inline-form">
+            <label class="sr-only" for="claim-input">新论点</label>
+            <input id="claim-input" type="text" placeholder="写一条可检验的论点…" maxlength="120" required>
+            <button class="btn primary" type="submit">添加论点</button>
+          </form>
+          <p class="hint">保存后记录版本；修改论点会生成新版本，旧判断保留但标记「待重查」。</p>
+        </div>
+
+        <div class="evidence-col">
+          <h3>证据收藏 <span class="count" id="evidence-count">0</span></h3>
+          <div id="evidence-list" class="stack"></div>
+
+          <h3 class="mt">关联证据到论点</h3>
+          <form id="relation-form" class="relation-form">
+            <label>论点
+              <select id="rel-claim" required></select>
+            </label>
+            <label>证据
+              <select id="rel-evidence" required></select>
+            </label>
+            <label>作者确认用途
+              <select id="rel-kind">
+                <option value="支持">支持</option>
+                <option value="反驳">反驳</option>
+                <option value="背景">背景</option>
+              </select>
+            </label>
+            <label>判断理由
+              <input id="rel-reason" type="text" maxlength="160" placeholder="例如：只支持记录了款项，不能推断全部履约">
+            </label>
+            <button class="btn primary" type="submit">保存关联</button>
+          </form>
+          <div id="relation-list" class="stack mt"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-cites" aria-labelledby="h-cites" hidden>
+      <header class="panel-head">
+        <div>
+          <p class="eyebrow">稿内引用覆盖</p>
+          <h1 id="h-cites">Word 脚注逐条核对，按项计覆盖</h1>
+          <p class="muted">自动锚点与手工登记分列统计；手工项不声称覆盖全部引用。</p>
+        </div>
+        <span class="chip" id="coverage-chip">覆盖 1/2</span>
+      </header>
+
+      <div class="cite-layout">
+        <div>
+          <h3>稿件：《第二稿：可核查性论证》</h3>
+          <p class="muted small">稿件指纹 3f9c…7a21（演示）· 自动识别 4 处 · 手工登记 1 处</p>
+
+          <article class="manuscript" id="manuscript">
+            <p>十九世纪互助会的账册<sup class="fn" data-cite="c1">[1]</sup>只证明记录了一笔 500 英镑订阅款。账册与审计记录分存<sup class="fn" data-cite="c3">[2]</sup>，使后人可以交叉核对单一文本。</p>
+            <p>英文文献中的对应叙述<sup class="fn" data-cite="c2">[3]</sup>使用同一事实，但措辞更谨慎。</p>
+            <p class="manual-line">扫描页上的人工转录条目<sup class="fn manual" data-cite="m1">[4]</sup>单独登记，不与自动锚点混算。</p>
+          </article>
+
+          <div class="stack" id="cite-list"></div>
+        </div>
+
+        <aside class="cite-side">
+          <div class="stat-card">
+            <p class="eyebrow">来源 A 覆盖口径</p>
+            <p class="big" id="coverage-big">1 / 2</p>
+            <p class="muted small">该来源在本稿被引用 2 处，已确认 1 处。追加同一来源的第二个摘录不会改变分母。</p>
+          </div>
+          <div class="stat-card">
+            <p class="eyebrow">分列统计</p>
+            <dl class="stat-list">
+              <div><dt>自动锚点已确认</dt><dd id="stat-auto-ok">2 / 3</dd></div>
+              <div><dt>手工登记</dt><dd>1 条（合计未知）</dd></div>
+              <div><dt>待重查</dt><dd id="stat-recheck">0</dd></div>
+            </dl>
+            <p class="muted small">稿件或论点变更后，旧锚点保留并标记「待重查」，不冒充当前稿已确认。</p>
+          </div>
+          <button class="btn ghost" id="btn-version-bump" type="button">模拟更换 Word 稿件（触发待重查）</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-notices" aria-labelledby="h-notices" hidden>
+      <header class="panel-head">
+        <div>
+          <p class="eyebrow">出版公告反查</p>
+          <h1 id="h-notices">撤稿、更正与关注声明，逐项处理</h1>
+          <p class="muted">公告来自本地公开响应快照；重复检查不重建已处理事项。</p>
+        </div>
+        <span class="chip chip-warn">本次为快照，未联网验证</span>
+      </header>
+
+      <div class="notice-layout">
+        <div id="notice-list" class="stack"></div>
+        <aside class="cite-side">
+          <div class="stat-card">
+            <p class="eyebrow">检查状态</p>
+            <p class="small">来源：Crossref 公开响应快照</p>
+            <p class="small muted">采集时间：2026-11-20 · 查询条件：本稿 2 个 DOI</p>
+            <p class="small muted">最近成功：2026-11-20 14:07（演示）</p>
+          </div>
+          <div class="stat-card">
+            <p class="eyebrow">反查说明</p>
+            <p class="small">点「反查本稿引用处」可跳到对应稿内引用与原页。处理理由与处理状态会写入下一版报告；旧版报告字节不变。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-report" aria-labelledby="h-report" hidden>
+      <header class="panel-head">
+        <div>
+          <p class="eyebrow">固定版本报告</p>
+          <h1 id="h-report">导出即冻结：同一快照，HTML 与 JSON 一致</h1>
+          <p class="muted">报告含所选摘录与出处，不含完整 PDF、私有路径、密钥或 Cookie。</p>
+        </div>
+        <span class="chip chip-ok">离线可打开</span>
+      </header>
+
+      <div class="report-layout">
+        <div>
+          <h3>报告版本</h3>
+          <div id="report-versions" class="stack"></div>
+          <div class="report-actions">
+            <button class="btn primary" id="btn-make-report" type="button">生成并下载新版本报告</button>
+            <button class="btn ghost" id="btn-export-json" type="button">导出 JSON 快照</button>
+          </div>
+          <p class="hint">新版本会记录哈希与生成时间；已生成的版本保持原字节，不随之后的修改变化。</p>
+        </div>
+        <div class="report-preview">
+          <h3>报告内容预览</h3>
+          <div id="report-preview" class="preview-sheet"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<dialog id="help">
+  <h2>怎么用（5 步）</h2>
+  <ol>
+    <li><strong>看原文</strong>：在「来源与原文」选择文献与页码，核对印刷页码。</li>
+    <li><strong>划选收藏</strong>：选中一句话，点「收藏为证据」，记录页码与字符区间。</li>
+    <li><strong>写论点挂证据</strong>：在「论点与证据」添加论点，选择支持／反驳／背景并写理由。</li>
+    <li><strong>核稿内引用</strong>：在「稿内引用覆盖」逐条确认脚注，点编号跳回原页；手工登记单独统计。</li>
+    <li><strong>查公告并导出</strong>：在「出版公告反查」逐项处理，再到「固定版本报告」生成 HTML／JSON，两版各自留哈希。</li>
+  </ol>
+  <p class="muted small">本演示使用合成材料，全部操作在浏览器本地完成；完整版为离线部署的 FastAPI 应用，含 PDF 解析、Word 锚点与 Crossref 查询。</p>
+  <div class="dialog-actions"><button class="btn primary" id="btn-help-close" type="button">开始体验</button></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

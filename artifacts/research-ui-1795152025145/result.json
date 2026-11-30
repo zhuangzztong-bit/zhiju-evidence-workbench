@@ -1,0 +1,122 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "空研究区与第四页签",
+      "status": "passed"
+    },
+    {
+      "name": "取消切换保留未保存输入",
+      "status": "passed"
+    },
+    {
+      "name": "论点创建与版本保存",
+      "status": "passed"
+    },
+    {
+      "name": "无选区时不提交模糊证据",
+      "status": "passed"
+    },
+    {
+      "name": "真实原页核对并收藏",
+      "status": "passed"
+    },
+    {
+      "name": "论点与证据关联",
+      "status": "passed"
+    },
+    {
+      "name": "由论点返回物理原页",
+      "status": "passed"
+    },
+    {
+      "name": "证据订正保留历史并重新确认用途",
+      "status": "passed"
+    },
+    {
+      "name": "相邻跨页原文分别核验并收藏",
+      "status": "passed"
+    },
+    {
+      "name": "无Word无模型的固定双格式报告与离线打开",
+      "status": "passed"
+    },
+    {
+      "name": "Word脚注到论点证据的分项确认及1/2口径",
+      "status": "passed"
+    },
+    {
+      "name": "手打引用登记与自动锚点分列",
+      "status": "passed"
+    },
+    {
+      "name": "第二版含稿内引用且第一版报告原字节不变",
+      "status": "passed"
+    },
+    {
+      "name": "390×844移动端布局与焦点返回",
+      "status": "passed"
+    },
+    {
+      "name": "键盘焦点顺序",
+      "status": "passed"
+    },
+    {
+      "name": "失败提示与显式重试恢复",
+      "status": "passed"
+    },
+    {
+      "name": "迟到任务响应不覆盖新输入",
+      "status": "passed"
+    },
+    {
+      "name": "浏览器写入的持久化结果核验",
+      "status": "passed"
+    },
+    {
+      "name": "保存期间迟到overview不能重建可编辑表单",
+      "status": "passed"
+    },
+    {
+      "name": "多表单草稿可分别放弃而不丢弃其他输入",
+      "status": "passed"
+    },
+    {
+      "name": "原引文跨页匹配raw_offsets直接收藏",
+      "status": "passed"
+    },
+    {
+      "name": "两个真实标签页保存冲突不覆盖新版本或丢失草稿",
+      "status": "passed"
+    },
+    {
+      "name": "无全文公开题录在两处引用中分别登记用途",
+      "status": "passed"
+    },
+    {
+      "name": "正式UI经Habanero真实查询取得公开撤稿公告",
+      "status": "passed"
+    },
+    {
+      "name": "两处引用独立处理且重复检查不重建或覆盖事项",
+      "status": "passed"
+    },
+    {
+      "name": "公告请求失败保留旧记录且可显式读取恢复（故障模拟）",
+      "status": "passed"
+    },
+    {
+      "name": "手机公告表单切题录保护未保存判断",
+      "status": "passed"
+    },
+    {
+      "name": "公告与逐项处理写入新报告且旧报告原字节不变",
+      "status": "passed"
+    },
+    {
+      "name": "浏览器异常与控制台检查",
+      "status": "passed"
+    }
+  ],
+  "errors": []
+}

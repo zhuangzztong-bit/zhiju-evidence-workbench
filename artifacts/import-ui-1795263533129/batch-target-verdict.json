@@ -1,0 +1,58 @@
+{
+  "selectedLabels": [
+    "按同一身份保存（同批选中项归并）",
+    "按同一身份保存（同批选中项归并）"
+  ],
+  "submitted": {
+    "preview_id": "CfRijgiVurF9Ns7LnbFEnBPkzlVid4bqraH4QZQ7rOs",
+    "selected": [
+      {
+        "candidate_id": "1",
+        "decision": "identity"
+      },
+      {
+        "candidate_id": "2",
+        "decision": "identity"
+      }
+    ]
+  },
+  "receipt": {
+    "counts": {
+      "added": 1,
+      "merged": 1,
+      "skipped": 0,
+      "failed": 0
+    },
+    "results": [
+      {
+        "candidate_id": "1",
+        "status": "added",
+        "reasons": [],
+        "work_id": "f777298eba134c56a2d161804ca41e07"
+      },
+      {
+        "candidate_id": "2",
+        "status": "merged",
+        "reasons": [],
+        "conflicts": [
+          {
+            "field": "title",
+            "saved": "First batch semantic title",
+            "incoming": "Conflicting second title"
+          },
+          {
+            "field": "authors",
+            "saved": [
+              "First Author"
+            ],
+            "incoming": [
+              "Second Author"
+            ]
+          }
+        ],
+        "work_id": "f777298eba134c56a2d161804ca41e07"
+      }
+    ]
+  },
+  "expected": "No non-merge option for known batch identity; no request until explicit choice; only confirmed identity merging succeeds."
+}

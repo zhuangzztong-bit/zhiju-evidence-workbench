@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "first_pid": 31272,
+  "second_pid": 37996,
+  "checks": [
+    "独立服务进程停止后重启",
+    "旧预览令牌失效且既有题录和论点不丢失",
+    "重新预览并重发不增题录版本",
+    "HTML/JSON固定报告原字节与哈希不变",
+    "双PDF局部E1、同页第二次命中、非BMP汉字和跨页断行的五条证据保留",
+    "真实笔记重算后再重启，五条关系与每个所选原页均保持"
+  ],
+  "evidence_count": 5,
+  "report_hashes": {
+    "json": "efad5e26054ed1f2a7cf310565e847b9353fae5c912bb3ecf50980ce7d3bbcc1",
+    "html": "38681c5548bc8a799999536b72cbe741c1e2d334341bb0c17abaa477f68ba96c"
+  }
+}

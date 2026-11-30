@@ -1,0 +1,45 @@
+{
+  "selectedLabels": [
+    "分开保留为新题录（非归并）",
+    "分开保留为新题录（非归并）"
+  ],
+  "receipt": {
+    "counts": {
+      "added": 1,
+      "merged": 1,
+      "skipped": 0,
+      "failed": 0
+    },
+    "results": [
+      {
+        "candidate_id": "1",
+        "status": "added",
+        "reasons": [],
+        "work_id": "f82a87cffb0147f28ad0d7712441c86d"
+      },
+      {
+        "candidate_id": "2",
+        "status": "merged",
+        "reasons": [],
+        "conflicts": [
+          {
+            "field": "title",
+            "saved": "First batch semantic title",
+            "incoming": "Conflicting second title"
+          },
+          {
+            "field": "authors",
+            "saved": [
+              "First Author"
+            ],
+            "incoming": [
+              "Second Author"
+            ]
+          }
+        ],
+        "work_id": "f82a87cffb0147f28ad0d7712441c86d"
+      }
+    ]
+  },
+  "expected": "Duplicate identity requires explicit merge; selecting non-merge must not silently merge."
+}

@@ -1,0 +1,275 @@
+{
+  "url": "http://127.0.0.1:62721/app",
+  "tab": "sources",
+  "job": "cadab9efe1ad4109",
+  "dirty": true,
+  "busy": false,
+  "focus": "<h3 tabindex=\"-1\" data-library-preview-title=\"\">共用候选预览 · 1 项</h3>",
+  "body": "跳到核验内容\n知\n知据\n文献与引文工作台\n我的论文工作空间\n＋\n新建核验任务\n任务列表\n↻\n合成验收 pdf\n文献阅读 · 1 篇文献\n11/21\n合成验收 second\n待导入 / 运行 · 0 条引文\n11/21\n合成验收 main\n待导入 / 运行 · 0 条引文\n11/21\n◈\n每个判断，都能回到原文\n当前账户的文件与核验记录单独保存\n科研工作流 / 来源文献\n网站首页\n我的订单\n账户安全\n订阅与额度\n提交人工核验 →\n论文工作台 · 统一题录合成验收\n退出登录\nCITATION REVIEW\n合成验收 main\n\n逐条对照原文，确认页码、来源与引用范围。\n\n导入文件\n开始核验 →\n全部引文\n0\n本次论文脚注\n发现风险\n0\n优先核对与修订\n待人工核对\n0\n补证据、查语义\n人工已复核\n0\n完成来源与范围确认\n引文核验 0\n阅读笔记 0\n来源文献 0\n论点与证据\n导出结果 ↓\n研究题录 · 2\n可先存题录，稍后上传 PDF\n\n手工、RIS、OpenAlex 共用候选预览。只有明确勾选并确认才入库；每个表单独立保留草稿。\n\n手工录入题录\n导入 RIS 题录\nRIS 文件（原始字节交由服务端解析）\n文件编码\n自动识别（歧义时请明确选择）\nutf-8\ngb18030\nutf-16\n预览 RIS\nOpenAlex 文献检索\n\n预览已就绪，尚未入库。请逐项核对、勾选并确认。\n\n共用候选预览 · 1 项\n\n来源：ris · 预览有效至 2026-11-21T13:06:36.973354+00:00\n默认均未勾选；归并仅补充允许的空字段，人工订正及刻意清空优先。外部全文请自行取得授权后通过原上传入口添加，不自动下载。\n\n导入上下文：{\"input_sha256\":\"0b39c2cd9486b232692b2c79158a9ec4880c0552ac4fa47238b4cbd3a2260cd3\",\"encoding\":\"gb18030\"}\n\n1. 中文编码验证\n\nRIS 行 1–5\n\n王小明；李华 · 年份未提供 · 版次：未提供\nDOI：无 DOI\n原始 DOI：未提供\n\n未提供可用来源链接；仍可保存题录。\n\n来源：ris · 来源 ID：未提供\n\n完整来源与检索出处\n本候选处理方式（勾选后才提交）\n请选择处理方式\n分开保留为新题录（非归并）\n前 10 项\n第 1 / 1 页 · 每页最多 10 项，跨页保留勾选\n后 10 项\n已勾选 0 项（含其他候选页）\n确认勾选项入库\n取消本预览（不入库）\n通过原入口上传 PDF\n上传成功后，可在下方关联既有文件；中断后可重试关联。\n独立手工题录\n\n王小明；李华 · 2024 · 版次：第二版\nDOI：10.5555/ui-manual\n原始 DOI：https://doi.org/10.5555/UI-MANUAL\n\n未提供可用来源链接；仍可保存题录。\n\n题录版本 2 · 待上传来源\n\n编辑完整题录\n题录历史 · 1\n题录来源记录\n关联本任务已上传 PDF\n请选择已有文件\n确认关联\n收藏此文献选段\n中文甲记录\n\n王小明；李华 · 年份未提供 · 版次：未提供\nDOI：10.5555/ris-batch\n原始 DOI：10.5555/ris-batch\n\n未提供可用来源链接；仍可保存题录。\n\n题录版本 2 · 待上传来源\n\n编辑完整题录\n题录历史 · 1\n题录来源记录\n关联本任务已上传 PDF\n请选择已有文件\n确认关联\n收藏此文献选段\n出版公告与本稿引用处理\n\n撤稿、更正、关注声明与恢复是不同出版事件；公告状态、作者用途判断、原文命中与正式人工复核不能混为一谈。\n\n选择研究题录（切换不会自动联网）\n独立手工题录 · 10.5555/ui-manual\n中文甲记录 · 10.5555/ris-batch\n重新读取本地缓存\n联网查询公告\n联网查询说明与强制重查\n\n本地缓存已读取。需要更新公告时，请显式选择联网查询。\n\n尚未查询：没有进行过公告查询，不能视为没有公告。点击联网查询才会访问外部服务。\n\n原始状态：not_queried · DOI：10.5555/ui-manual\n最后成功：尚无成功记录\n最后尝试：尚无尝试记录\n\n本页读取仅访问本地缓存，不会自动联网。\n\n本题录已确认引用分项：0 · 未确认候选引用位置：0\n本稿尚未关联任何文献的位置：0 · 仅研究提纲关联论点：0\n\n以上范围分别计数，可能重叠；候选与仅提纲关联不算已确认稿内引用，不能称为全文覆盖。\n\n本地公告与历史 · 0\n本题录的已确认引用分项 · 0\n本稿处理队列（仅当前题录）\n\n待处理 0 项 · 待重查 0 项（可重叠） · 全部 0 项。\n\n每项对应一条公告 × 一个已确认引用分项。保存只记录作者决定，不改写稿件、不执行全文替换，也不是论文真假判断。\n\n查看处理事项\n待处理或待重查\n全部处理记录\n待处理\n待重查（所有处理状态）\n已注明\n已替换\n有理由保留\n\n当前筛选下没有处理事项；这不代表全文已覆盖或论文已通过复核。\n\n上一页\n第 1 / 1 页 · 0 / 0 项（每页最多 10 项）\n下一页\n来源文献与导入文件\n0 份 PDF 来源\n\n尚未导入文件。请上传 Word 论文与来源 PDF，文件将保存至当前账户。\n\n引用规范\nGB/T 7714-2015 顺序编码制\nAPA 7th\nChicago 17th（注释体例，简化）\n学校模板示例（无类型标识）\n检查著录格式\n找到原文 ≠ 完成语义核验。绿色仅表示已保存人工复核记录。\n任务 cadab9efe1ad4109",
+  "forms": [
+    {
+      "html": "<form data-library-form=\"manual\"><label class=\"field\">题名<input name=\"title\" maxlength=\"2000\" required=\"\" value=\"\"></label><label class=\"field\">作者（分号或换行分隔）<textarea name=\"authors\" rows=\"2\"></textarea></label><div class=\"field-row\"><label class=\"field\">年份<input name=\"year\" maxlength=\"40\" value=\"\"></label><label class=\"field\">版次<input name=\"edition\" maxlength=\"200\" value=\"\"></label></div><label class=\"field\">DOI（可留空；保留原始写法，服务端规范化）<input name=\"doi\" maxlength=\"500\" value=\"\"></label><label class=\"field\">来源链接（每行一条 http / https 页面）<textarea name=\"urls\" rows=\"2\"></textarea></label><button class=\"button secondary small\" type=\"submit\">预览手工题录</button></form>",
+      "values": [
+        {
+          "name": "title",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "authors",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "year",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "edition",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "doi",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "urls",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form data-library-form=\"ris\"><label class=\"field\">RIS 文件（原始字节交由服务端解析）<input name=\"ris\" type=\"file\" accept=\".ris\" required=\"\"></label><label class=\"field\">文件编码<select name=\"encoding\"><option value=\"auto\">自动识别（歧义时请明确选择）</option><option value=\"utf-8\">utf-8</option><option value=\"gb18030\" selected=\"\">gb18030</option><option value=\"utf-16\">utf-16</option></select></label><button class=\"button secondary small\" type=\"submit\">预览 RIS</button></form>",
+      "values": [
+        {
+          "name": "ris",
+          "value": [
+            "gb18030.ris"
+          ],
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "encoding",
+          "value": "gb18030",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form data-library-form=\"search\"><label class=\"field\">关键词<input name=\"query\" type=\"search\" maxlength=\"500\" required=\"\"></label><label class=\"field\">年份（留空不限）<input name=\"year\" type=\"number\" min=\"1000\" max=\"9999\" step=\"1\"></label><label class=\"check-field\"><input name=\"open_access\" type=\"checkbox\">仅开放获取</label><div class=\"research-actions\"><button class=\"button secondary small\" type=\"submit\">检索并预览</button><button class=\"text-button\" type=\"submit\" data-library-force=\"true\">强制重新检索</button></div><p class=\"muted\">仅发送主动输入的公开关键词与筛选条件。不预加载下一页；强制检索仍遵守服务限流。</p></form>",
+      "values": [
+        {
+          "name": "query",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "year",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "open_access",
+          "value": "on",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form class=\"library-preview\" data-library-candidates=\"\" aria-label=\"候选选择与入库\" data-unsaved=\"true\" aria-busy=\"false\"><p data-library-message=\"\" role=\"status\" aria-live=\"polite\" class=\"muted\">预览已就绪，尚未入库。请逐项核对、勾选并确认。</p><div data-library-content=\"\"><h3 tabindex=\"-1\" data-library-preview-title=\"\">共用候选预览 · 1 项</h3><p>来源：ris · 预览有效至 2026-11-21T13:06:36.973354+00:00<br>默认均未勾选；归并仅补充允许的空字段，人工订正及刻意清空优先。外部全文请自行取得授权后通过原上传入口添加，不自动下载。</p><p>导入上下文：{\"input_sha256\":\"0b39c2cd9486b232692b2c79158a9ec4880c0552ac4fa47238b4cbd3a2260cd3\",\"encoding\":\"gb18030\"}</p><div class=\"library-candidates\"><article class=\"library-candidate \"><label class=\"check-field\"><input type=\"checkbox\" data-library-check=\"1\"><strong>1. 中文编码验证</strong></label><p>RIS 行 1–5</p><p>王小明；李华 · 年份未提供 · 版次：未提供<br>DOI：无 DOI<br>原始 DOI：未提供</p><div class=\"library-links\"><span class=\"muted\">未提供可用来源链接；仍可保存题录。</span></div><p>来源：ris · 来源 ID：未提供</p><details><summary class=\"disclosure\">完整来源与检索出处</summary><p class=\"library-prewrap\">{\"source\":\"ris\",\"source_id\":\"\",\"source_name\":\"\",\"fingerprint\":\"d29048c07ef01ea5154900dad0a236ba91ce9c818fb01a42e75b14132559d25d\",\"doi_original\":\"\",\"metadata\":{\"title\":\"中文编码验证\",\"doi\":\"\",\"doi_original\":\"\",\"authors\":[\"王小明\",\"李华\"],\"year\":\"\",\"edition\":\"\",\"urls\":[]},\"input_sha256\":\"0b39c2cd9486b232692b2c79158a9ec4880c0552ac4fa47238b4cbd3a2260cd3\",\"encoding\":\"gb18030\"}</p></details><label class=\"field\">本候选处理方式（勾选后才提交）<select data-library-target=\"1\"><option value=\"\">请选择处理方式</option><option value=\"new\" selected=\"\">分开保留为新题录（非归并）</option></select></label></article></div><nav class=\"research-actions\" aria-label=\"候选本地分页\"><button type=\"button\" class=\"button secondary small\" data-library-page=\"-1\" disabled=\"\">前 10 项</button><span>第 1 / 1 页 · 每页最多 10 项，跨页保留勾选</span><button type=\"button\" class=\"button secondary small\" data-library-page=\"1\" disabled=\"\">后 10 项</button></nav><div class=\"form-actions\"><span data-library-selected=\"\" role=\"status\">已勾选 0 项（含其他候选页）</span><button type=\"submit\" class=\"button primary small\" disabled=\"\">确认勾选项入库</button></div></div><button type=\"button\" class=\"text-button\" data-discard-form=\"\">取消本预览（不入库）</button></form>",
+      "values": [
+        {
+          "name": "",
+          "value": "on",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "new",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": true
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": true
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": true
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form data-library-edit=\"095122f8f2f941c1aabb15c106690e59\"><label class=\"field\">题名<input name=\"title\" maxlength=\"2000\" required=\"\" value=\"独立手工题录\"></label><label class=\"field\">作者（分号或换行分隔）<textarea name=\"authors\" rows=\"2\">王小明；李华</textarea></label><div class=\"field-row\"><label class=\"field\">年份<input name=\"year\" maxlength=\"40\" value=\"2024\"></label><label class=\"field\">版次<input name=\"edition\" maxlength=\"200\" value=\"第二版\"></label></div><label class=\"field\">DOI（可留空；保留原始写法，服务端规范化）<input name=\"doi\" maxlength=\"500\" value=\"https://doi.org/10.5555/UI-MANUAL\"></label><label class=\"field\">来源链接（每行一条 http / https 页面）<textarea name=\"urls\" rows=\"2\"></textarea></label><p class=\"muted\">保存全部字段，留空即明确清空；保留旧版本和人工订正优先级。</p><button class=\"button secondary small\" type=\"submit\">保存题录新版本</button></form>",
+      "values": [
+        {
+          "name": "title",
+          "value": "独立手工题录",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "authors",
+          "value": "王小明；李华",
+          "disabled": false
+        },
+        {
+          "name": "year",
+          "value": "2024",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "edition",
+          "value": "第二版",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "doi",
+          "value": "https://doi.org/10.5555/UI-MANUAL",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "urls",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form data-library-link=\"095122f8f2f941c1aabb15c106690e59\"><label class=\"field\">关联本任务已上传 PDF<select name=\"source_id\" required=\"\"><option value=\"\" selected=\"\">请选择已有文件</option></select></label><div class=\"research-actions\"><button class=\"button secondary small\" type=\"submit\" disabled=\"\">确认关联</button><button type=\"button\" class=\"text-button\" data-library-collect=\"095122f8f2f941c1aabb15c106690e59\">收藏此文献选段</button></div></form>",
+      "values": [
+        {
+          "name": "source_id",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": true
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form data-library-edit=\"a8da15b4f2b84ffe8ff5923d8aed64a9\"><label class=\"field\">题名<input name=\"title\" maxlength=\"2000\" required=\"\" value=\"中文甲记录\"></label><label class=\"field\">作者（分号或换行分隔）<textarea name=\"authors\" rows=\"2\">王小明；李华</textarea></label><div class=\"field-row\"><label class=\"field\">年份<input name=\"year\" maxlength=\"40\" value=\"\"></label><label class=\"field\">版次<input name=\"edition\" maxlength=\"200\" value=\"\"></label></div><label class=\"field\">DOI（可留空；保留原始写法，服务端规范化）<input name=\"doi\" maxlength=\"500\" value=\"10.5555/ris-batch\"></label><label class=\"field\">来源链接（每行一条 http / https 页面）<textarea name=\"urls\" rows=\"2\"></textarea></label><p class=\"muted\">保存全部字段，留空即明确清空；保留旧版本和人工订正优先级。</p><button class=\"button secondary small\" type=\"submit\">保存题录新版本</button></form>",
+      "values": [
+        {
+          "name": "title",
+          "value": "中文甲记录",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "authors",
+          "value": "王小明；李华",
+          "disabled": false
+        },
+        {
+          "name": "year",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "edition",
+          "value": "",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "doi",
+          "value": "10.5555/ris-batch",
+          "checked": false,
+          "disabled": false
+        },
+        {
+          "name": "urls",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "html": "<form data-library-link=\"a8da15b4f2b84ffe8ff5923d8aed64a9\"><label class=\"field\">关联本任务已上传 PDF<select name=\"source_id\" required=\"\"><option value=\"\" selected=\"\">请选择已有文件</option></select></label><div class=\"research-actions\"><button class=\"button secondary small\" type=\"submit\" disabled=\"\">确认关联</button><button type=\"button\" class=\"text-button\" data-library-collect=\"a8da15b4f2b84ffe8ff5923d8aed64a9\">收藏此文献选段</button></div></form>",
+      "values": [
+        {
+          "name": "source_id",
+          "value": "",
+          "disabled": false
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": true
+        },
+        {
+          "name": "",
+          "value": "",
+          "disabled": false
+        }
+      ]
+    }
+  ]
+}

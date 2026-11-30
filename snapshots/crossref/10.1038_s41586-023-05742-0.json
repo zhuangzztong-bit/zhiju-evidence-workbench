@@ -1,0 +1,163 @@
+{
+ "provider": "Crossref",
+ "doi": "10.1038/s41586-023-05742-0",
+ "captured_at": "2026-11-19T15:56:57+00:00",
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "method": "GET",
+  "params": {
+   "filter": "updates:10.1038/s41586-023-05742-0",
+   "rows": 50,
+   "offset": 0
+  },
+  "user_agent": "Zhiju/0.6",
+  "condition": "联网成功采集一次公开题录响应；本次仅保存公开书目字段，未保存论文全文、授权头或私有材料。"
+ },
+ "response": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "total-results": 2,
+   "items-per-page": 5,
+   "items": [
+    {
+     "DOI": "10.1038/s41586-023-05742-0",
+     "type": "journal-article",
+     "title": [
+      "RETRACTED ARTICLE: Evidence of near-ambient superconductivity in a N-doped lutetium hydride"
+     ],
+     "source": "Crossref",
+     "published": {
+      "date-parts": [
+       [
+        2023,
+        3,
+        8
+       ]
+      ]
+     },
+     "created": {
+      "date-parts": [
+       [
+        2023,
+        3,
+        8
+       ]
+      ],
+      "date-time": "2023-03-08T17:03:24Z",
+      "timestamp": 1678295004000
+     },
+     "update-to": [
+      {
+       "DOI": "10.1038/s41586-023-05742-0",
+       "type": "expression_of_concern",
+       "label": "Expression of concern",
+       "source": "retraction-watch",
+       "updated": {
+        "date-parts": [
+         [
+          2023,
+          9,
+          1
+         ]
+        ],
+        "date-time": "2023-09-01T00:00:00Z",
+        "timestamp": 1693526400000
+       }
+      },
+      {
+       "DOI": "10.1038/s41586-023-05742-0",
+       "type": "correction",
+       "label": "Correction",
+       "source": "retraction-watch",
+       "updated": {
+        "date-parts": [
+         [
+          2023,
+          3,
+          24
+         ]
+        ],
+        "date-time": "2023-03-24T00:00:00Z",
+        "timestamp": 1679616000000
+       }
+      }
+     ],
+     "container-title": [
+      "Nature"
+     ],
+     "publisher": "Springer Science and Business Media LLC"
+    },
+    {
+     "DOI": "10.1038/s41586-023-06774-2",
+     "type": "journal-article",
+     "title": [
+      "Retraction Note: Evidence of near-ambient superconductivity in a N-doped lutetium hydride"
+     ],
+     "source": "Crossref",
+     "published": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        7
+       ]
+      ]
+     },
+     "created": {
+      "date-parts": [
+       [
+        2023,
+        11,
+        7
+       ]
+      ],
+      "date-time": "2023-11-07T06:02:15Z",
+      "timestamp": 1699336935000
+     },
+     "update-to": [
+      {
+       "DOI": "10.1038/s41586-023-05742-0",
+       "type": "retraction",
+       "label": "Retraction",
+       "source": "retraction-watch",
+       "updated": {
+        "date-parts": [
+         [
+          2023,
+          11,
+          7
+         ]
+        ],
+        "date-time": "2023-11-07T00:00:00Z",
+        "timestamp": 1699315200000
+       }
+      },
+      {
+       "DOI": "10.1038/s41586-023-05742-0",
+       "type": "retraction",
+       "label": "Retraction",
+       "source": "publisher",
+       "updated": {
+        "date-parts": [
+         [
+          2023,
+          11,
+          7
+         ]
+        ],
+        "date-time": "2023-11-07T00:00:00Z",
+        "timestamp": 1699315200000
+       }
+      }
+     ],
+     "container-title": [
+      "Nature"
+     ],
+     "publisher": "Springer Science and Business Media LLC"
+    }
+   ]
+  }
+ }
+}

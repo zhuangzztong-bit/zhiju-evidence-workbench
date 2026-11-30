@@ -1,0 +1,675 @@
+[
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#username"
+  },
+  {
+    "phase": "setup",
+    "action": "fill",
+    "css": "#username",
+    "value": "import_1795154410313"
+  },
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#password"
+  },
+  {
+    "phase": "setup",
+    "action": "fill",
+    "css": "#password",
+    "value": "[synthetic password]"
+  },
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#auth-submit"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=manual]) > summary"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "独立手工题录"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=authors]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=authors]",
+    "value": "王小明；李华"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=year]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=year]",
+    "value": "2024"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=edition]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=edition]",
+    "value": "第二版"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=doi]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=doi]",
+    "value": "https://doi.org/10.5555/UI-MANUAL"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-candidates] [data-discard-form]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=manual]) > summary"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "同 DOI 外来改名"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=doi]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=doi]",
+    "value": "10.5555/ui-manual"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=authors]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=authors]",
+    "value": "另一作者"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-target]"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=ris]) > summary"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "upload",
+    "css": "[data-library-form=ris] [name=ris]",
+    "file": "D:\\CodexWork\\tmp\\zhiju-v06-test\\import-ui-1795154410313\\materials\\mixed.ris"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "[data-library-form=ris] button[type=submit]"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "[data-library-check=\"3\"]"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=ris]) > summary"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "upload",
+    "css": "[data-library-form=ris] [name=ris]",
+    "file": "D:\\CodexWork\\tmp\\zhiju-v06-test\\import-ui-1795154410313\\materials\\gb18030.ris"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-form=ris] [name=encoding]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-form=ris] button[type=submit]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-candidates] [data-discard-form]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "upload",
+    "css": "[data-library-form=ris] [name=ris]",
+    "file": "D:\\CodexWork\\tmp\\zhiju-v06-test\\import-ui-1795154410313\\materials\\utf16.ris"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-form=ris] [name=encoding]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-form=ris] button[type=submit]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-candidates] [data-discard-form]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "upload",
+    "css": "[data-library-form=ris] [name=ris]",
+    "file": "D:\\CodexWork\\tmp\\zhiju-v06-test\\import-ui-1795154410313\\materials\\invalid-utf8.ris"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-form=ris] [name=encoding]"
+  },
+  {
+    "phase": "ris-encoding",
+    "action": "click",
+    "css": "[data-library-form=ris] button[type=submit]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "dialog",
+    "message": "",
+    "accept": false
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "upload",
+    "css": "[data-library-form=ris] [name=ris]",
+    "file": "D:\\CodexWork\\tmp\\zhiju-v06-test\\import-ui-1795154410313\\materials\\twelve.ris"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-library-form=ris] button[type=submit]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-library-page=\"1\"]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-library-check=\"11\"]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-library-page=\"-1\"]"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-job=\"ea12950539254067\"]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=manual]) > summary"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "手工关联的独立来源"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=authors]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=authors]",
+    "value": "合成作者"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=edition]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=edition]",
+    "value": "初版"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "#notification button"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-link=\"bcfa75fc10fb4d698941686c336f8521\"] [name=source_id]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-link=\"bcfa75fc10fb4d698941686c336f8521\"] button[type=submit]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "#notification button"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "details:has(> [data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"]) > summary"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"] [name=edition]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "fill",
+    "css": "[data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"] [name=edition]",
+    "value": "修订版"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"] [name=authors]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "fill",
+    "css": "[data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"] [name=authors]",
+    "value": ""
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "[data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"] button[type=submit]"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": "#notification button"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "action": "click",
+    "css": ".research-work-list article:has([data-library-edit=\"bcfa75fc10fb4d698941686c336f8521\"]) > details:nth-of-type(2) > summary"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=manual]) > summary"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "独立手工草稿"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=search]) > summary"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-form=search] [name=query]"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "fill",
+    "css": "[data-library-form=search] [name=query]",
+    "value": "public draft keywords"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  },
+  {
+    "phase": "pending-input-changes-and-cancel-switch",
+    "action": "dialog",
+    "message": "",
+    "accept": false
+  },
+  {
+    "phase": "pending-input-changes-and-cancel-switch",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "pending-input-changes-and-cancel-switch",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "pending-input-changes-and-cancel-switch",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "等待前题名"
+  },
+  {
+    "phase": "pending-input-changes-and-cancel-switch",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "cancel-pending-preview",
+    "action": "dialog",
+    "message": "",
+    "accept": false
+  },
+  {
+    "phase": "cancel-pending-preview",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "cancel-pending-preview",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "cancel-pending-preview",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "取消中的题名"
+  },
+  {
+    "phase": "cancel-pending-preview",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "openalex-live-explicit-nextpage-and-save",
+    "action": "dialog",
+    "message": "",
+    "accept": false
+  },
+  {
+    "phase": "openalex-live-explicit-nextpage-and-save",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "openalex-live-explicit-nextpage-and-save",
+    "action": "click",
+    "css": "[data-library-form=search] [name=query]"
+  },
+  {
+    "phase": "openalex-live-explicit-nextpage-and-save",
+    "action": "fill",
+    "css": "[data-library-form=search] [name=query]",
+    "value": "bibliometrics"
+  },
+  {
+    "phase": "openalex-live-explicit-nextpage-and-save",
+    "action": "click",
+    "css": "[data-library-form=search] button[type=submit]"
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "action": "dialog",
+    "message": "",
+    "accept": false
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "action": "click",
+    "css": "[data-library-form=search] [name=query]"
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "action": "fill",
+    "css": "[data-library-form=search] [name=query]",
+    "value": "synthetic public query"
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "action": "click",
+    "css": "[data-library-form=search] button[type=submit]"
+  },
+  {
+    "phase": "safe-metadata-mobile-keyboard-simulated",
+    "action": "dialog",
+    "message": "",
+    "accept": false
+  },
+  {
+    "phase": "safe-metadata-mobile-keyboard-simulated",
+    "action": "click",
+    "css": "[data-job=\"32dbd8f4d6434cb9\"]"
+  },
+  {
+    "phase": "safe-metadata-mobile-keyboard-simulated",
+    "action": "click",
+    "css": "[data-library-form=search] [name=query]"
+  },
+  {
+    "phase": "safe-metadata-mobile-keyboard-simulated",
+    "action": "fill",
+    "css": "[data-library-form=search] [name=query]",
+    "value": "synthetic public query"
+  },
+  {
+    "phase": "safe-metadata-mobile-keyboard-simulated",
+    "action": "click",
+    "css": "[data-library-form=search] button[type=submit]"
+  }
+]

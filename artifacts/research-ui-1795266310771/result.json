@@ -1,0 +1,59 @@
+{
+  "base": "http://127.0.0.1:8769",
+  "checks": [
+    {
+      "name": "空研究区与第四页签",
+      "status": "passed"
+    },
+    {
+      "name": "取消切换保留未保存输入",
+      "status": "passed"
+    },
+    {
+      "name": "论点创建与版本保存",
+      "status": "passed"
+    },
+    {
+      "name": "无选区时不提交模糊证据",
+      "status": "passed"
+    },
+    {
+      "name": "真实原页核对并收藏",
+      "status": "passed"
+    },
+    {
+      "name": "论点与证据关联",
+      "status": "passed"
+    },
+    {
+      "name": "由论点返回物理原页",
+      "status": "passed"
+    },
+    {
+      "name": "证据订正保留历史并重新确认用途",
+      "status": "passed"
+    },
+    {
+      "name": "关联改判保留上次判断与操作时间",
+      "status": "passed"
+    },
+    {
+      "name": "相邻跨页原文分别核验并收藏",
+      "status": "passed"
+    },
+    {
+      "name": "无Word无模型的固定双格式报告与离线打开",
+      "status": "passed"
+    },
+    {
+      "name": "Word脚注到论点证据的分项确认及1/2口径",
+      "status": "passed"
+    },
+    {
+      "name": "withdraw",
+      "status": "failed",
+      "error": "The expression evaluated to a falsy value:\n\n  assert.ok(registeredWork)\n"
+    }
+  ],
+  "errors": []
+}

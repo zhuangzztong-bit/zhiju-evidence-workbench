@@ -1,0 +1,52 @@
+[
+  {
+    "phase": "setup",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "timestamp": 1795264592286.418,
+    "url": "http://127.0.0.1:62721/api/session",
+    "networkRequestId": "30752.7"
+  },
+  {
+    "phase": "setup",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": 1795264592303.183,
+    "url": "http://127.0.0.1:62721/favicon.ico",
+    "networkRequestId": "30752.8"
+  },
+  {
+    "phase": "ris-encoding",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+    "timestamp": 1795264597562.331,
+    "url": "http://127.0.0.1:62721/api/jobs/cadab9efe1ad4109/research/imports/ris/preview?encoding=utf-8",
+    "networkRequestId": "30752.142"
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+    "timestamp": 1795264615129.045,
+    "url": "http://127.0.0.1:62721/api/jobs/cadab9efe1ad4109/research/search",
+    "networkRequestId": "30752.450"
+  },
+  {
+    "phase": "search-failure-retry-stale-429-simulated",
+    "kind": "console",
+    "source": "network",
+    "level": "error",
+    "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+    "timestamp": 1795264615345.528,
+    "url": "http://127.0.0.1:62721/api/jobs/cadab9efe1ad4109/research/search",
+    "networkRequestId": "30752.451"
+  }
+]

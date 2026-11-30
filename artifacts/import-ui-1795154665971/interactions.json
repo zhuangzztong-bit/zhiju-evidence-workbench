@@ -1,0 +1,80 @@
+[
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#username"
+  },
+  {
+    "phase": "setup",
+    "action": "fill",
+    "css": "#username",
+    "value": "import_1795154665971"
+  },
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#password"
+  },
+  {
+    "phase": "setup",
+    "action": "fill",
+    "css": "#password",
+    "value": "[synthetic password]"
+  },
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#auth-submit"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-job=\"1de3a087124d4f6b\"]"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=ris]) > summary"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "upload",
+    "css": "[data-library-form=ris] [name=ris]",
+    "file": "D:\\CodexWork\\tmp\\zhiju-v06-test\\import-ui-1795154665971\\materials\\batch-target.ris"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-form=ris] button[type=submit]"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-target=\"1\"]"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-check=\"2\"]"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-target=\"2\"]"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  }
+]

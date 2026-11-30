@@ -1,0 +1,14 @@
+{
+    admin 127.0.0.1:2019
+    persist_config off
+    storage file_system {
+        root "{$CADDY_DATA_DIR}"
+    }
+}
+
+{$SITE_BASE_URL} {
+    request_body {
+        max_size 104857600
+    }
+    reverse_proxy 127.0.0.1:8767
+}

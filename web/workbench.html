@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>知据 · 论文引文核验工作台</title>
+  <link rel="stylesheet" href="/workbench.css">
+  <script src="/workbench.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">跳到核验内容</a>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="知据工作台首页"><span class="brand-mark">知</span><span>知据<small>文献与引文工作台</small></span></a>
+    <div class="workspace-label"><span class="live-dot"></span>本地工作空间</div>
+    <button id="new-job" class="button sidebar-new"><span aria-hidden="true">＋</span> 新建核验任务</button>
+    <div class="queue-heading"><span>任务列表</span><button id="refresh-jobs" class="icon-button" title="刷新任务列表" aria-label="刷新任务列表">↻</button></div>
+    <nav id="job-list" class="job-list" aria-label="核验任务"><p class="sidebar-empty">正在读取任务…</p></nav>
+    <div class="sidebar-footer"><span class="footer-symbol">◈</span><div>每个判断，都能回到原文<small>原始文件保留 · 核验结果单独保存</small></div></div>
+  </aside>
+  <main id="workspace" class="workspace">
+    <header class="topbar"><div class="breadcrumb">科研工作流 <span>/</span> 引文核验</div><span class="local-badge"><span></span>本地版 · 人工复核</span></header>
+    <div id="notification" class="notification" role="status" aria-live="polite" hidden></div>
+    <section id="welcome" class="welcome" hidden>
+      <div class="eyebrow">从一条引用，找到可靠的依据</div>
+      <h1>让论文里的每一句引用，<br>都有据可查。</h1>
+      <p class="welcome-description">导入 PDF，自动整理带原文位置的阅读笔记；<br class="desktop-only">再加入 Word 论文，定位引文、核对页码。</p>
+      <button id="welcome-create" class="button primary">创建第一份核验任务 <span aria-hidden="true">↗</span></button>
+      <div class="welcome-steps"><article><span>01</span><h2>导入论文与文献</h2><p>读取 Word 脚注，保留原始文件；也可从本机 Zotero 取入文献。</p></article><article><span>02</span><h2>定位原文与页码</h2><p>区分 PDF 页与书页。找不到、版本不明和扫描件，会明确标记。</p></article><article><span>03</span><h2>复核与交付</h2><p>对照原页确认语义与归属，导出问题清单和带证据的阅读草稿。</p></article></div>
+      <div class="principle">每份文献单独生成笔记，并显示实际读取范围。引文是否用得恰当，仍需结合上下文复核。</div>
+    </section>
+    <section id="job-workspace" hidden>
+      <div class="page-heading"><div><div class="eyebrow">CITATION REVIEW</div><h1 id="job-title"></h1><p id="job-description" class="muted"></p></div><div class="heading-actions"><button id="add-files" class="button secondary">导入文件</button><button id="run-job" class="button primary">开始核验 <span aria-hidden="true">→</span></button></div></div>
+      <div id="progress" class="progress-banner" role="status" hidden><span class="spinner"></span><span id="progress-text"></span></div>
+      <div id="job-warnings" class="warning-stack"></div>
+      <div class="stats" aria-label="任务统计"><div class="stat"><span class="stat-label">全部引文</span><strong id="stat-total">0</strong><small>本次论文脚注</small></div><div class="stat risk"><span class="stat-label"><i></i>发现风险</span><strong id="stat-risk">0</strong><small>优先核对与修订</small></div><div class="stat pending"><span class="stat-label"><i></i>待人工核对</span><strong id="stat-pending">0</strong><small>补证据、查语义</small></div><div class="stat reviewed"><span class="stat-label"><i></i>人工已复核</span><strong id="stat-reviewed">0</strong><small>完成来源与范围确认</small></div></div>
+      <div class="workspace-toolbar"><div class="view-tabs" role="tablist" aria-label="任务内容"><button id="tab-citations" class="view-tab active" role="tab" aria-selected="true" aria-controls="citations-panel">引文核验 <span id="citation-count">0</span></button><button id="tab-notes" class="view-tab" role="tab" aria-selected="false" aria-controls="notes-panel">阅读笔记 <span id="note-count">0</span></button><button id="tab-sources" class="view-tab" role="tab" aria-selected="false" aria-controls="sources-panel">来源文献 <span id="source-count">0</span></button><button id="tab-research" class="view-tab" role="tab" aria-selected="false" aria-controls="research-panel" hidden>论点与证据</button></div><div class="toolbar-actions"><button id="zotero-import" class="text-button">导入本机 Zotero</button><details class="export-menu"><summary class="button secondary small">导出结果 ↓</summary><div id="export-links" class="export-links"></div></details></div></div>
+      <div id="citations-panel" class="review-layout"><section class="citation-queue" aria-label="引文列表"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="citation-search" type="search" placeholder="搜索引文、脚注或问题" aria-label="搜索引文"></label><div class="filters" aria-label="筛选引文"><button data-filter="all" class="filter active">全部</button><button data-filter="risk" class="filter">风险</button><button data-filter="pending" class="filter">待核</button><button data-filter="reviewed" class="filter">已复核</button></div><div id="citation-list" class="citation-list"></div></section><section id="citation-detail" class="citation-detail" aria-label="引文详情"></section></div>
+      <section id="research-panel" class="research-panel" role="tabpanel" aria-labelledby="tab-research" hidden></section>
+      <section id="sources-panel" class="sources-panel" hidden></section>
+      <section id="notes-panel" class="notes-panel" role="tabpanel" aria-labelledby="tab-notes" hidden></section>
+      <footer class="main-footer"><span>找到原文 ≠ 完成语义核验。绿色仅表示已保存人工复核记录。</span><span id="job-id"></span></footer>
+    </section>
+  </main>
+  <dialog id="create-dialog" class="dialog"><form id="create-form"><div class="dialog-header"><div><div class="eyebrow">NEW REVIEW</div><h2>新建核验任务</h2></div><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><p class="muted">先给任务起个名字，再导入 PDF 自动整理阅读笔记；核验脚注时可同时加入 Word 论文。</p><label class="field">任务名称 <span class="required">*</span><input name="title" required maxlength="150" placeholder="例如：毕业论文 · 第一轮引文核验"></label><label class="field">论文主题<textarea name="topic" rows="2" placeholder="例如：19 世纪英国反谷物法运动"></textarea></label><label class="field">学校格式要求 / 核验备注<textarea name="requirements" rows="3" placeholder="填写引用规范、重点章节或需要特别检查的问题。此栏记录要求，不代表自动完成格式校验。"></textarea></label><label class="upload-zone"><span class="upload-icon">↑</span><strong>选择 Word 论文与 PDF 原文</strong><span>支持一份 .docx 和多份 .pdf；也可以稍后添加</span><input id="create-files" type="file" accept=".docx,.pdf" multiple><small id="create-file-count">尚未选择文件</small></label><div class="dialog-footer"><button type="button" class="button secondary close-dialog">取消</button><button id="create-submit" type="submit" class="button primary">创建并导入 →</button></div></form></dialog>
+  <dialog id="upload-dialog" class="dialog"><form id="upload-form"><div class="dialog-header"><h2>导入论文与来源文献</h2><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><p class="muted">可只上传 PDF 自动整理阅读笔记，无需 Word。每个任务最多对应一份 Word 论文；论文修改版请新建任务，保留本轮记录。</p><label class="upload-zone"><span class="upload-icon">↑</span><strong>选择本地文件</strong><span>Word .docx / PDF .pdf</span><input id="upload-files" type="file" accept=".docx,.pdf" multiple required><small id="upload-file-count">尚未选择文件</small></label><div class="dialog-footer"><button type="button" class="button secondary close-dialog">取消</button><button id="upload-submit" type="submit" class="button primary">导入文件</button></div></form></dialog>
+</body>
+</html>

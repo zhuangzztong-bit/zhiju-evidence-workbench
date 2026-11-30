@@ -1,0 +1,39 @@
+{
+  "demo": "知据 v0.6 离线演示",
+  "network": "未联网",
+  "model": "未调用模型",
+  "materials": "现造合成 PDF 与合成 Word",
+  "job_id": "888f4f82a1ae436d",
+  "report_id": "3a120a6aee274f529ce67b42b563c52a",
+  "report_sha256": {
+    "html": "c0c8931e8d12317a783d1afbfc98b2deccc8c3f97e60b62b2d95deeb5d54d304",
+    "json": "005b4109cf5937f8eab90a31a4b28681606fc47cc8e88fdcf4b5e1ac1c432ad0"
+  },
+  "checks": [
+    {
+      "name": "离线处理完成",
+      "status": "passed",
+      "detail": "任务状态 ready，未调用任何模型"
+    },
+    {
+      "name": "离线摘录入库",
+      "status": "passed",
+      "detail": "证据 bd1fa3ea38f9438899b24bfc596c1904 位于 PDF 物理第 1 页"
+    },
+    {
+      "name": "论点与证据关联",
+      "status": "passed",
+      "detail": "关系 169a76990bd24e5d8e4fe44173d80dcd 保留物理页 1 与摘录文字"
+    },
+    {
+      "name": "稿内引用分项覆盖",
+      "status": "passed",
+      "detail": "分项 c273032078544bef836e06cd1eace77b 计入覆盖，覆盖口径 1/2"
+    },
+    {
+      "name": "固定版本报告",
+      "status": "passed",
+      "detail": "快照 3a120a6aee274f529ce67b42b563c52a · HTML c0c8931e8d12317a… · JSON 005b4109cf5937f8…"
+    }
+  ]
+}

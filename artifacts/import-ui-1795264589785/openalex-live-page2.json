@@ -1,0 +1,31 @@
+{
+  "preview_id": "q_yxmbJ7d0uH9ZirbXyzX_3QUubncS5Jk5BKHnW5xLU",
+  "expires_at": "2026-11-21T13:06:54.590662+00:00",
+  "source": "openalex",
+  "context": {
+    "query": "bibliometrics",
+    "year": null,
+    "open_access": false,
+    "page": 2,
+    "per_page": 20,
+    "queried_at": null
+  },
+  "rows": [],
+  "search": {
+    "query": "bibliometrics",
+    "year": null,
+    "open_access": false,
+    "page": 2,
+    "per_page": 20,
+    "status": "rate_limited",
+    "error": "OpenAlex 检索限流，请等待允许的重试时间。",
+    "retry_at": "2026-11-21T12:37:34.587738+00:00",
+    "last_attempt_at": "2026-11-21T12:36:51.535323+00:00",
+    "last_success_at": null,
+    "queried_at": null,
+    "total": null,
+    "has_more": false,
+    "cached": false,
+    "cache_stale": false
+  }
+}

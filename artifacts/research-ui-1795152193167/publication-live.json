@@ -1,0 +1,411 @@
+{
+  "source": "Crossref via Habanero, explicit browser request",
+  "doi": "10.1038/s41586-023-05742-0",
+  "observed_at": "2026-11-20T05:23:38.282Z",
+  "view": {
+    "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+    "doi": "10.1038/s41586-023-05742-0",
+    "query": {
+      "actor": "合成浏览器测试",
+      "complete": true,
+      "created_at": "2026-11-20T05:23:36.978370+00:00",
+      "doi": "10.1038/s41586-023-05742-0",
+      "error": null,
+      "history": [],
+      "id": "d4503e1b7861b5cb32901b766dac17a6",
+      "jid": "f3f4df3f712c4fc4",
+      "last_attempt_at": "2026-11-20T05:23:34.467664+00:00",
+      "last_success_at": "2026-11-20T05:23:36.977392+00:00",
+      "last_success_total": 2,
+      "last_success_update_ids": [
+        "26cf0b662e38d59de4e004c1f73dbd73",
+        "79e6110aec7879e0d29e1c49a63cee35",
+        "dcc439e462c508a063051b3470a96931"
+      ],
+      "queried_at": "2026-11-20T05:23:36.975789+00:00",
+      "retry_at": null,
+      "status": "success",
+      "total": 2,
+      "updated_at": "2026-11-20T05:23:36.978372+00:00",
+      "version": 1,
+      "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+      "cache_stale": false,
+      "cached": true
+    },
+    "updates": [
+      {
+        "actor": "合成浏览器测试",
+        "created_at": "2026-11-20T05:23:36.977443+00:00",
+        "date": "2023-09-01T00:00:00Z",
+        "first_seen": "2026-11-20T05:23:36.977392+00:00",
+        "history": [],
+        "id": "dcc439e462c508a063051b3470a96931",
+        "jid": "f3f4df3f712c4fc4",
+        "last_seen": "2026-11-20T05:23:36.977392+00:00",
+        "notice_doi": "10.1038/s41586-023-05742-0",
+        "notice_doi_original": "10.1038/s41586-023-05742-0",
+        "official_url": "https://doi.org/10.1038/s41586-023-05742-0",
+        "raw_type": "expression_of_concern",
+        "sources": [
+          "Crossref",
+          "retraction-watch"
+        ],
+        "target_doi": "10.1038/s41586-023-05742-0",
+        "target_doi_original": "10.1038/s41586-023-05742-0",
+        "title": "RETRACTED ARTICLE: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+        "updated_at": "2026-11-20T05:23:36.977455+00:00",
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "current": true
+      },
+      {
+        "actor": "合成浏览器测试",
+        "created_at": "2026-11-20T05:23:36.978290+00:00",
+        "date": "2023-03-24T00:00:00Z",
+        "first_seen": "2026-11-20T05:23:36.977392+00:00",
+        "history": [],
+        "id": "79e6110aec7879e0d29e1c49a63cee35",
+        "jid": "f3f4df3f712c4fc4",
+        "last_seen": "2026-11-20T05:23:36.977392+00:00",
+        "notice_doi": "10.1038/s41586-023-05742-0",
+        "notice_doi_original": "10.1038/s41586-023-05742-0",
+        "official_url": "https://doi.org/10.1038/s41586-023-05742-0",
+        "raw_type": "correction",
+        "sources": [
+          "Crossref",
+          "retraction-watch"
+        ],
+        "target_doi": "10.1038/s41586-023-05742-0",
+        "target_doi_original": "10.1038/s41586-023-05742-0",
+        "title": "RETRACTED ARTICLE: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+        "updated_at": "2026-11-20T05:23:36.978295+00:00",
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "current": true
+      },
+      {
+        "actor": "合成浏览器测试",
+        "created_at": "2026-11-20T05:23:36.978335+00:00",
+        "date": "2023-11-07T00:00:00Z",
+        "first_seen": "2026-11-20T05:23:36.977392+00:00",
+        "history": [],
+        "id": "26cf0b662e38d59de4e004c1f73dbd73",
+        "jid": "f3f4df3f712c4fc4",
+        "last_seen": "2026-11-20T05:23:36.977392+00:00",
+        "notice_doi": "10.1038/s41586-023-06774-2",
+        "notice_doi_original": "10.1038/s41586-023-06774-2",
+        "official_url": "https://doi.org/10.1038/s41586-023-06774-2",
+        "raw_type": "retraction",
+        "sources": [
+          "Crossref",
+          "publisher",
+          "retraction-watch"
+        ],
+        "target_doi": "10.1038/s41586-023-05742-0",
+        "target_doi_original": "10.1038/s41586-023-05742-0",
+        "title": "Retraction Note: Evidence of near-ambient superconductivity in a N-doped lutetium hydride",
+        "updated_at": "2026-11-20T05:23:36.978337+00:00",
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "current": true
+      }
+    ],
+    "actions": [
+      {
+        "actor": "合成浏览器测试",
+        "created_at": "2026-11-20T05:23:37.381606+00:00",
+        "history": [],
+        "id": "16326f570323d6e7cf65e6632a7a510f",
+        "jid": "f3f4df3f712c4fc4",
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "reason": "已补注撤稿情况，仅保留研究史叙述。",
+        "status": "annotated",
+        "update_id": "26cf0b662e38d59de4e004c1f73dbd73",
+        "update_version": 1,
+        "updated_at": "2026-11-20T05:23:37.381610+00:00",
+        "use_id": "2833807c25684f3f88568c44b2874af4",
+        "use_version": 1,
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "needs_recheck": false,
+        "recheck_reasons": []
+      },
+      {
+        "actor": "合成浏览器测试",
+        "created_at": "2026-11-20T05:23:37.734373+00:00",
+        "history": [],
+        "id": "d0284752f3d004e23eb30de4c08cd979",
+        "jid": "f3f4df3f712c4fc4",
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "reason": "删除该处实证依赖，换用可核查的独立依据。",
+        "status": "replaced",
+        "update_id": "26cf0b662e38d59de4e004c1f73dbd73",
+        "update_version": 1,
+        "updated_at": "2026-11-20T05:23:37.734377+00:00",
+        "use_id": "069c68557d414add9f25da4a2c662213",
+        "use_version": 1,
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "needs_recheck": false,
+        "recheck_reasons": []
+      },
+      {
+        "id": "f17010799d017598fe130a4ab378c22f",
+        "jid": "f3f4df3f712c4fc4",
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "update_id": "dcc439e462c508a063051b3470a96931",
+        "use_id": "2833807c25684f3f88568c44b2874af4",
+        "version": 0,
+        "update_version": 1,
+        "use_version": 1,
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "status": "pending",
+        "reason": "",
+        "actor": null,
+        "created_at": null,
+        "updated_at": null,
+        "history": [],
+        "needs_recheck": false,
+        "recheck_reasons": []
+      },
+      {
+        "id": "0768c327d27c5176c04d96f52d28b789",
+        "jid": "f3f4df3f712c4fc4",
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "update_id": "dcc439e462c508a063051b3470a96931",
+        "use_id": "069c68557d414add9f25da4a2c662213",
+        "version": 0,
+        "update_version": 1,
+        "use_version": 1,
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "status": "pending",
+        "reason": "",
+        "actor": null,
+        "created_at": null,
+        "updated_at": null,
+        "history": [],
+        "needs_recheck": false,
+        "recheck_reasons": []
+      },
+      {
+        "id": "12a648fc32096cf6d83e08a5f6a2ee84",
+        "jid": "f3f4df3f712c4fc4",
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "update_id": "79e6110aec7879e0d29e1c49a63cee35",
+        "use_id": "2833807c25684f3f88568c44b2874af4",
+        "version": 0,
+        "update_version": 1,
+        "use_version": 1,
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "status": "pending",
+        "reason": "",
+        "actor": null,
+        "created_at": null,
+        "updated_at": null,
+        "history": [],
+        "needs_recheck": false,
+        "recheck_reasons": []
+      },
+      {
+        "id": "9fefe70d5f9ee4514717122f3e0e0afc",
+        "jid": "f3f4df3f712c4fc4",
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "update_id": "79e6110aec7879e0d29e1c49a63cee35",
+        "use_id": "069c68557d414add9f25da4a2c662213",
+        "version": 0,
+        "update_version": 1,
+        "use_version": 1,
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "status": "pending",
+        "reason": "",
+        "actor": null,
+        "created_at": null,
+        "updated_at": null,
+        "history": [],
+        "needs_recheck": false,
+        "recheck_reasons": []
+      }
+    ],
+    "uses": [
+      {
+        "actor": "合成浏览器测试",
+        "checked": true,
+        "claim_links": [
+          {
+            "claim_id": "1d3c76c3bcda33c05b820ccc7495f93a",
+            "claim_snapshot": {
+              "id": "1d3c76c3bcda33c05b820ccc7495f93a",
+              "text": "在研究史回顾中记述此项已撤回的主张。",
+              "version": 4
+            },
+            "claim_version": 4,
+            "evidence_ids": [],
+            "evidence_snapshots": [],
+            "evidence_versions": {},
+            "reason": "历史背景用途。",
+            "role": "background"
+          }
+        ],
+        "created_at": "2026-11-20T05:23:33.188844+00:00",
+        "history": [],
+        "id": "2833807c25684f3f88568c44b2874af4",
+        "location_id": "c4d8e2bf342b383094050464b16dab29",
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "reason": "仅记述研究史，不采用其结论。",
+        "removed": false,
+        "updated_at": "2026-11-20T05:23:33.188850+00:00",
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "work_snapshot": {
+          "authors": [],
+          "doi": "10.1038/s41586-023-05742-0",
+          "files": [],
+          "id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+          "title": "公开撤稿案例（仅题录，无全文）",
+          "version": 1,
+          "year": ""
+        },
+        "work_version": 1,
+        "recheck_reasons": [],
+        "needs_recheck": false,
+        "location": {
+          "actor": "合成浏览器测试",
+          "anchor_offset": 51,
+          "citation_id": "n1",
+          "cited_page": "12",
+          "created_at": "2026-11-20T05:23:22.004647+00:00",
+          "excerpt": "A subscription of 500 pounds was recorded.",
+          "history": [],
+          "id": "c4d8e2bf342b383094050464b16dab29",
+          "kind": "footnote",
+          "label": "n1",
+          "manuscript_name": "thesis-main.docx",
+          "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+          "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 12.",
+          "number": "1",
+          "origin": "automatic",
+          "paragraph": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+          "quote_candidates": [
+            "A subscription of 500 pounds was recorded."
+          ],
+          "scope_confirmed": true,
+          "sentence": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+          "total": 2,
+          "updated_at": "2026-11-20T05:23:22.004652+00:00",
+          "version": 1,
+          "warnings": [
+            "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+            "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+          ],
+          "current": true,
+          "needs_recheck": false,
+          "recheck_reasons": [],
+          "suggestions": [
+            {
+              "work_id": "c2f22c4e21f24e7381015abca2af556c",
+              "title": "source-a",
+              "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+            }
+          ],
+          "coverage": {
+            "registered": 2,
+            "checked": 1,
+            "total": 2,
+            "scope_confirmed": true
+          }
+        }
+      },
+      {
+        "actor": "合成浏览器测试",
+        "checked": true,
+        "claim_links": [
+          {
+            "claim_id": "eac8d87e4bd6984eacce49cc79067f06",
+            "claim_snapshot": {
+              "id": "eac8d87e4bd6984eacce49cc79067f06",
+              "text": "这篇文献的结论不再作为实证依据。",
+              "version": 1
+            },
+            "claim_version": 1,
+            "evidence_ids": [],
+            "evidence_snapshots": [],
+            "evidence_versions": {},
+            "reason": "原有支持关系需要重查。",
+            "role": "support"
+          }
+        ],
+        "created_at": "2026-11-20T05:23:34.139190+00:00",
+        "history": [],
+        "id": "069c68557d414add9f25da4a2c662213",
+        "location_id": "695a3288f2657af568a73e32b1ae552f",
+        "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+        "reason": "原先作为论证依据，需要替换。",
+        "removed": false,
+        "updated_at": "2026-11-20T05:23:34.139196+00:00",
+        "version": 1,
+        "work_id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+        "work_snapshot": {
+          "authors": [],
+          "doi": "10.1038/s41586-023-05742-0",
+          "files": [],
+          "id": "c4f0dd3b8eda4d55bfea4d3446843ea4",
+          "title": "公开撤稿案例（仅题录，无全文）",
+          "version": 1,
+          "year": ""
+        },
+        "work_version": 1,
+        "recheck_reasons": [],
+        "needs_recheck": false,
+        "location": {
+          "actor": "合成浏览器测试",
+          "anchor_offset": 41,
+          "citation_id": "n2",
+          "cited_page": "12-13",
+          "created_at": "2026-11-20T05:23:34.138440+00:00",
+          "excerpt": "The ledger was audited annually.",
+          "history": [],
+          "id": "695a3288f2657af568a73e32b1ae552f",
+          "kind": "footnote",
+          "label": "n2",
+          "manuscript_name": "thesis-main.docx",
+          "manuscript_sha256": "2a33c1d5ce5620116dac511aa00ed419549cb102869038b603e907d22c7cac8b",
+          "note_text": "John Smith. A History of Subscriptions. London: Example Press, 2006: 12-13.",
+          "number": "2",
+          "origin": "automatic",
+          "paragraph": "审计记录表明，“The ledger was audited annually.”",
+          "quote_candidates": [
+            "The ledger was audited annually."
+          ],
+          "scope_confirmed": false,
+          "sentence": "审计记录表明，“The ledger was audited annually.”",
+          "total": null,
+          "updated_at": "2026-11-20T05:23:34.138446+00:00",
+          "version": 1,
+          "warnings": [
+            "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+            "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+          ],
+          "current": true,
+          "needs_recheck": false,
+          "recheck_reasons": [],
+          "suggestions": [
+            {
+              "work_id": "c2f22c4e21f24e7381015abca2af556c",
+              "title": "source-a",
+              "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+            }
+          ],
+          "coverage": {
+            "registered": 1,
+            "checked": 1,
+            "total": null,
+            "scope_confirmed": false
+          }
+        }
+      }
+    ],
+    "candidate_count": 0,
+    "unlinked_count": 5,
+    "outline_only_count": 0
+  }
+}

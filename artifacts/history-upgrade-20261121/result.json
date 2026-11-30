@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "source_data_dir": "D:\\CodexWork\\tmp\\zhiju-v06-test\\legacy-parity\\core-v05-data",
+  "upgraded_data_dir": "D:\\CodexWork\\tmp\\zhiju-v06-test\\history-upgrade\\upgraded-data",
+  "checks": [
+    {
+      "name": "v0.5 account can log in inside v0.6",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "legacy job list readable",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "jobs": 1
+      }
+    },
+    {
+      "name": "legacy sources, notes and citations readable",
+      "ok": true,
+      "detail": {
+        "sources": 4,
+        "citations": 6,
+        "notes": 4
+      }
+    },
+    {
+      "name": "legacy review state readable",
+      "ok": true,
+      "detail": {
+        "citation_statuses": [
+          "pending",
+          "risk"
+        ]
+      }
+    },
+    {
+      "name": "research area starts empty for a legacy project",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "works": 0,
+        "evidence": 0,
+        "claims": 0
+      }
+    },
+    {
+      "name": "first research save accepted in the upgraded project",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "legacy work registration accepted",
+      "ok": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "first research save survives a restart of the upgraded project",
+      "ok": true,
+      "detail": {
+        "claims": 1,
+        "works": 1
+      }
+    },
+    {
+      "name": "legacy data still readable after the research save",
+      "ok": true,
+      "detail": {
+        "citations": 6,
+        "notes": 4
+      }
+    }
+  ]
+}

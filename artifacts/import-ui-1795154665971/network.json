@@ -1,0 +1,277 @@
+[
+  {
+    "phase": "batch-target-semantics",
+    "event": "request",
+    "requestId": "24864.45",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "response",
+    "requestId": "24864.45",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "1de3a087124d4f6b",
+      "works": [],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "request",
+    "requestId": "24864.46",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/imports/ris/preview?encoding=auto",
+    "method": "POST"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "response",
+    "requestId": "24864.46",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/imports/ris/preview?encoding=auto",
+    "status": 200,
+    "bodyError": "{\"code\":-32000,\"message\":\"Request content was evicted from inspector cache\"}"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "request",
+    "requestId": "24864.47",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"KVfsXD6j-7HCmzUEY_9Qy_FLQSY2hFsrJIYlKeFhVY0\",\"selected\":[{\"candidate_id\":\"1\"},{\"candidate_id\":\"2\"}]}"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "response",
+    "requestId": "24864.47",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 1,
+        "merged": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "added",
+          "reasons": [],
+          "work_id": "f82a87cffb0147f28ad0d7712441c86d"
+        },
+        {
+          "candidate_id": "2",
+          "status": "merged",
+          "reasons": [],
+          "conflicts": [
+            {
+              "field": "title",
+              "saved": "First batch semantic title",
+              "incoming": "Conflicting second title"
+            },
+            {
+              "field": "authors",
+              "saved": [
+                "First Author"
+              ],
+              "incoming": [
+                "Second Author"
+              ]
+            }
+          ],
+          "work_id": "f82a87cffb0147f28ad0d7712441c86d"
+        }
+      ]
+    }
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "request",
+    "requestId": "24864.48",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "response",
+    "requestId": "24864.48",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "1de3a087124d4f6b",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "First Author"
+          ],
+          "created_at": "2026-11-20T06:04:29.765554+00:00",
+          "doi": "10.5555/batch-semantic",
+          "doi_original": "10.5555/batch-semantic",
+          "edition": "",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "First Author"
+              ],
+              "created_at": "2026-11-20T06:04:29.765554+00:00",
+              "doi": "10.5555/batch-semantic",
+              "doi_original": "10.5555/batch-semantic",
+              "edition": "",
+              "files": [],
+              "id": "f82a87cffb0147f28ad0d7712441c86d",
+              "import_keys": [
+                "ris:66d5217d5a912a90f4c0210e094cc3972340aed2c91ee3fa7a8db40ac10388c3"
+              ],
+              "manual_fields": [],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:04:29.765517+00:00",
+                  "doi_original": "10.5555/batch-semantic",
+                  "encoding": "utf-8",
+                  "fingerprint": "66d5217d5a912a90f4c0210e094cc3972340aed2c91ee3fa7a8db40ac10388c3",
+                  "input_sha256": "719fc777a560a2706c6abeb0fb495339413b12d08a387b615ddf0347ca4581e2",
+                  "metadata": {
+                    "authors": [
+                      "First Author"
+                    ],
+                    "doi": "10.5555/batch-semantic",
+                    "doi_original": "10.5555/batch-semantic",
+                    "edition": "",
+                    "title": "First batch semantic title",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "ris",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "First batch semantic title",
+              "updated_at": "2026-11-20T06:04:29.765556+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            }
+          ],
+          "id": "f82a87cffb0147f28ad0d7712441c86d",
+          "import_keys": [
+            "ris:66d5217d5a912a90f4c0210e094cc3972340aed2c91ee3fa7a8db40ac10388c3",
+            "ris:f28c5061be91a7e69153fe72e3989bc38307f2e218680e6bacf318c8b813c5b7"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:04:29.765517+00:00",
+              "doi_original": "10.5555/batch-semantic",
+              "encoding": "utf-8",
+              "fingerprint": "66d5217d5a912a90f4c0210e094cc3972340aed2c91ee3fa7a8db40ac10388c3",
+              "input_sha256": "719fc777a560a2706c6abeb0fb495339413b12d08a387b615ddf0347ca4581e2",
+              "metadata": {
+                "authors": [
+                  "First Author"
+                ],
+                "doi": "10.5555/batch-semantic",
+                "doi_original": "10.5555/batch-semantic",
+                "edition": "",
+                "title": "First batch semantic title",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:04:29.765625+00:00",
+              "doi_original": "10.5555/batch-semantic",
+              "encoding": "utf-8",
+              "fingerprint": "f28c5061be91a7e69153fe72e3989bc38307f2e218680e6bacf318c8b813c5b7",
+              "input_sha256": "719fc777a560a2706c6abeb0fb495339413b12d08a387b615ddf0347ca4581e2",
+              "metadata": {
+                "authors": [
+                  "Second Author"
+                ],
+                "doi": "10.5555/batch-semantic",
+                "doi_original": "10.5555/batch-semantic",
+                "edition": "",
+                "title": "Conflicting second title",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "First batch semantic title",
+          "updated_at": "2026-11-20T06:04:29.765639+00:00",
+          "urls": [],
+          "version": 2,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "request",
+    "requestId": "24864.49",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/works/f82a87cffb0147f28ad0d7712441c86d/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "batch-target-semantics",
+    "event": "response",
+    "requestId": "24864.49",
+    "url": "http://127.0.0.1:52608/api/jobs/1de3a087124d4f6b/research/works/f82a87cffb0147f28ad0d7712441c86d/updates",
+    "status": 200,
+    "body": {
+      "work_id": "f82a87cffb0147f28ad0d7712441c86d",
+      "doi": "10.5555/batch-semantic",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  }
+]

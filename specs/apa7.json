@@ -1,0 +1,28 @@
+{
+  "id": "apa7",
+  "rank": 2,
+  "name": "APA 7th",
+  "description": "英文论文常用。年份前置、按著者字母排序、两位著者用 & 连接。",
+  "sort": "alphabetical",
+  "numbering": "",
+  "terminal": ".",
+  "require_type_marker": false,
+  "authors": {
+    "format": "surname_comma_initials",
+    "separator": ", ",
+    "before_last": ", & ",
+    "truncate_at": 20,
+    "suffix_en": ", et al.",
+    "suffix_zh": ", 等"
+  },
+  "source": "place_colon_publisher",
+  "pages_prefix": ", ",
+  "fallbacks": {
+    "year": "n.d."
+  },
+  "types": {
+    "M": "{?authors}{authors}. {/?}({year}). {title}.{?source} {source}.{/?}",
+    "J": "{?authors}{authors}. {/?}({year}). {title}. {journal}{?volume}, {volume}{/?}{?issue}({issue}){/?}{pages}.",
+    "D": "{?authors}{authors}. {/?}({year}). {title}.{?institution} [{institution}].{/?}"
+  }
+}

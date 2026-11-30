@@ -1,0 +1,124 @@
+[
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#username"
+  },
+  {
+    "phase": "setup",
+    "action": "fill",
+    "css": "#username",
+    "value": "import_1795154384600"
+  },
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#password"
+  },
+  {
+    "phase": "setup",
+    "action": "fill",
+    "css": "#password",
+    "value": "[synthetic password]"
+  },
+  {
+    "phase": "setup",
+    "action": "click",
+    "css": "#auth-submit"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-job=\"064cba5ff28f4cc6\"]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "#tab-sources"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-input]:has([data-library-form=manual]) > summary"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=title]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=title]",
+    "value": "独立手工题录"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=authors]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=authors]",
+    "value": "王小明；李华"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=year]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=year]",
+    "value": "2024"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=edition]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=edition]",
+    "value": "第二版"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] [name=doi]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "fill",
+    "css": "[data-library-form=manual] [name=doi]",
+    "value": "https://doi.org/10.5555/UI-MANUAL"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-candidates] [data-discard-form]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-form=manual] button[type=submit]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-check=\"1\"]"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "action": "click",
+    "css": "[data-library-candidates] button[type=submit]"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "base": "http://127.0.0.1:51074",
+  "artifacts": "D:\\CodexWork\\Zhiju-Qoder-v06\\artifacts\\import-ui-1795154384600",
+  "synthetic_data": "D:/CodexWork/tmp/zhiju-v06-test/import-ui-1795154384600",
+  "checks": [
+    {
+      "name": "manual-preview-cancel-commit",
+      "status": "passed"
+    },
+    {
+      "name": "duplicate-explicit-merge",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "ris-chinese-bad-batch-conflicts",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "ris-encoding",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "ten-row-pagination-cross-page-selection",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "pdf-link-edit-history",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "independent-form-drafts",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "pending-input-changes-and-cancel-switch",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "cancel-pending-preview",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "openalex-live-explicit-nextpage-and-save",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "search-failure-retry-stale-429-simulated",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    },
+    {
+      "name": "safe-metadata-mobile-keyboard-simulated",
+      "status": "untested",
+      "reason": "Not selected in this run"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "timestamp": 1795154386898.382,
+      "url": "http://127.0.0.1:51074/api/session",
+      "networkRequestId": "34024.7"
+    },
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "timestamp": 1795154386902.495,
+      "url": "http://127.0.0.1:51074/favicon.ico",
+      "networkRequestId": "34024.8"
+    }
+  ]
+}

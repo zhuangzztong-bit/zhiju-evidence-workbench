@@ -1,0 +1,15 @@
+{
+  "plans": [
+    {
+      "id": "cn_beta30",
+      "name": "中国区 Beta 会员",
+      "price_fen": 1990,
+      "duration_days": 30,
+      "task_limit": 10,
+      "resources": {
+        "pdf_upload": 100,
+        "page_lookup": 100
+      }
+    }
+  ]
+}

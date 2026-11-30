@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beta 验证数据 — 知据</title><link rel="stylesheet" href="/site/site.css">
+<style>
+body{background:#f5f3ed;color:#183530}main{max-width:1120px;margin:48px auto;padding:0 24px 60px}.beta-nav{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:40px}h1{font-size:clamp(30px,5vw,48px);margin:12px 0}.intro{max-width:780px;line-height:1.8;color:#56645e}.beta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:26px 0}.beta-card{background:#fff;border:1px solid #dce1d9;border-radius:14px;padding:22px}.beta-card strong{display:block;font-size:34px;margin:12px 0}.beta-card p{line-height:1.65;color:#53655d;font-size:14px}.table-wrap{overflow:auto;background:#fff;border:1px solid #dce1d9;border-radius:14px}table{border-collapse:collapse;width:100%;min-width:530px}th,td{padding:15px 20px;text-align:left;border-bottom:1px solid #e8ebe5}th{color:#52685b;font-size:13px}section{margin-top:32px}.notice{background:#eaf0e7;padding:16px 20px;border-radius:10px;line-height:1.8}.error{color:#973f33}button{cursor:pointer}#updated{margin-left:14px;font-size:13px;color:#63736b}details pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}summary{cursor:pointer}
+</style></head><body><main>
+<nav class="beta-nav"><a href="/">知据首页</a><a href="/operator">核验订单</a><a href="/subscription">订阅与核款</a><a href="/app">论文工作台</a></nav>
+<span>CHINA BETA / EVIDENCE FIRST</span><h1>先验证价值，再看增长。</h1>
+<p class="intro">观察用户是否找到原文、是否回来使用，以及额度耗尽后是否愿意付费。这里显示本站实际记录；没有数据的观察期不算作流失，复制行为不算作引用正确。</p>
+<button class="button button-dark" id="refresh" type="button">刷新数据</button><span id="updated" aria-live="polite"></span><p id="error" class="error" role="alert" hidden></p>
+<div id="highlights" class="beta-grid" aria-live="polite"></div>
+<section><h2>使用阶段</h2><p class="intro">每项按账户去重；这是一组阶段计数，不代表每个人都依次走完。首页访问仅统计请求次数，不能当作独立访客。</p><div class="table-wrap"><table><thead><tr><th>阶段</th><th>账户数</th><th>事件次数</th><th>依据</th></tr></thead><tbody id="funnel"></tbody></table></div></section>
+<section><h2>回来使用与付费</h2><div id="cohorts" class="beta-grid"></div><p class="notice">D7／D30 使用完整日窗口：注册满 8／31 天后才纳入对应分母。额度耗尽后付费使用成熟的 30 天观察期；尚未观察满期的用户另计，不提前判定不会付费。Beta 次月续开率仅统计中国区 Beta 套餐：首次到账满 37 天后纳入分母，其间再次到账算续开，允许提前续开；这不是自动订阅留存率。</p></section>
+<section><h2>证据质量与用户反馈</h2><div id="quality" class="beta-grid"></div><p class="notice">“找到页码”指在提供的 PDF 中找到位置，不等于印刷书页已确认，也不等于该引文支持论文观点。用户反馈是待核线索，尚不能直接当作错误率。</p></section>
+<section><h2>记录范围</h2><p class="intro">产品分析不存论文正文、文件名、IP、邮箱或付款凭证。仅运营者能查看汇总。当前没有自动 AI 问答与外部模型调用成本记录；未知成本不会写成 0 元。</p><details><summary>查看统计口径与完整汇总</summary><pre id="raw"></pre></details></section>
+</main><script src="/site/beta.js"></script></body></html>

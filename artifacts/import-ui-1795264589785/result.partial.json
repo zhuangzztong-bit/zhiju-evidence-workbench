@@ -1,0 +1,118 @@
+{
+  "base": "http://127.0.0.1:62721",
+  "checks": [
+    {
+      "name": "manual-preview-cancel-commit",
+      "status": "passed"
+    },
+    {
+      "name": "duplicate-explicit-merge",
+      "status": "passed"
+    },
+    {
+      "name": "ris-chinese-bad-batch-conflicts",
+      "status": "passed"
+    },
+    {
+      "name": "ris-encoding",
+      "status": "passed"
+    },
+    {
+      "name": "ten-row-pagination-cross-page-selection",
+      "status": "passed"
+    },
+    {
+      "name": "batch-target-semantics",
+      "status": "passed"
+    },
+    {
+      "name": "ris-reimport-and-identity-conflict",
+      "status": "passed"
+    },
+    {
+      "name": "manual-untrusted-metadata-real-input",
+      "status": "passed"
+    },
+    {
+      "name": "pdf-link-edit-history",
+      "status": "passed"
+    },
+    {
+      "name": "independent-form-drafts",
+      "status": "passed"
+    },
+    {
+      "name": "pending-input-changes-and-cancel-switch",
+      "status": "passed"
+    },
+    {
+      "name": "cancel-pending-preview",
+      "status": "passed"
+    },
+    {
+      "name": "openalex-live-explicit-nextpage-and-save",
+      "status": "unverified",
+      "reason": "真实上游第二页本次未成功（rate_limited）：OpenAlex 检索限流，请等待允许的重试时间。；第一页成功并已入库前置检查通过，本次不计为在线通过。"
+    },
+    {
+      "name": "search-failure-retry-stale-429-simulated",
+      "status": "passed"
+    },
+    {
+      "name": "safe-metadata-mobile-keyboard-simulated",
+      "status": "passed"
+    }
+  ],
+  "errors": [
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+      "timestamp": 1795264592286.418,
+      "url": "http://127.0.0.1:62721/api/session",
+      "networkRequestId": "30752.7"
+    },
+    {
+      "phase": "setup",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "timestamp": 1795264592303.183,
+      "url": "http://127.0.0.1:62721/favicon.ico",
+      "networkRequestId": "30752.8"
+    },
+    {
+      "phase": "ris-encoding",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+      "timestamp": 1795264597562.331,
+      "url": "http://127.0.0.1:62721/api/jobs/cadab9efe1ad4109/research/imports/ris/preview?encoding=utf-8",
+      "networkRequestId": "30752.142"
+    },
+    {
+      "phase": "search-failure-retry-stale-429-simulated",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+      "timestamp": 1795264615129.045,
+      "url": "http://127.0.0.1:62721/api/jobs/cadab9efe1ad4109/research/search",
+      "networkRequestId": "30752.450"
+    },
+    {
+      "phase": "search-failure-retry-stale-429-simulated",
+      "kind": "console",
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+      "timestamp": 1795264615345.528,
+      "url": "http://127.0.0.1:62721/api/jobs/cadab9efe1ad4109/research/search",
+      "networkRequestId": "30752.451"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "claims": [
+    {
+      "actor": "离线演示",
+      "created_at": "2026-11-21T13:21:17.320992+00:00",
+      "history": [],
+      "id": "e50ec40f79df48c98c629d02698b0066",
+      "text": "合成论点：离线演示用固定断言。",
+      "updated_at": "2026-11-21T13:21:17.320994+00:00",
+      "version": 1
+    }
+  ],
+  "works": [
+    {
+      "actor": "离线演示",
+      "authors": [
+        "演示作者"
+      ],
+      "created_at": "2026-11-21T13:21:17.274631+00:00",
+      "doi": "",
+      "doi_original": "",
+      "edition": "第一版",
+      "files": [
+        {
+          "file_sha256": "e073fdef6f9cc57a33da107850a8e41398cdc2d8e71e118d18ca9d3db1bd091c",
+          "source_id": "se073fdef6f9cc57a"
+        }
+      ],
+      "history": [
+        {
+          "actor": "离线演示",
+          "authors": [
+            "演示作者"
+          ],
+          "created_at": "2026-11-21T13:21:17.274631+00:00",
+          "doi": "",
+          "doi_original": "",
+          "edition": "第一版",
+          "files": [],
+          "id": "92afa92eec494b00a0e08618dbaaf188",
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-21T13:21:17.273270+00:00",
+              "metadata": {
+                "authors": [
+                  "演示作者"
+                ],
+                "doi": "",
+                "doi_original": "",
+                "edition": "第一版",
+                "title": "合成来源文献（演示）",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual"
+            }
+          ],
+          "title": "合成来源文献（演示）",
+          "updated_at": "2026-11-21T13:21:17.274633+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        }
+      ],
+      "id": "92afa92eec494b00a0e08618dbaaf188",
+      "manual_fields": [
+        "title",
+        "authors",
+        "year",
+        "doi",
+        "doi_original",
+        "edition",
+        "urls"
+      ],
+      "provenance": [
+        {
+          "adopted_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "at": "2026-11-21T13:21:17.273270+00:00",
+          "metadata": {
+            "authors": [
+              "演示作者"
+            ],
+            "doi": "",
+            "doi_original": "",
+            "edition": "第一版",
+            "title": "合成来源文献（演示）",
+            "urls": [],
+            "year": ""
+          },
+          "source": "manual"
+        }
+      ],
+      "title": "合成来源文献（演示）",
+      "updated_at": "2026-11-21T13:21:17.285660+00:00",
+      "urls": [],
+      "version": 2,
+      "year": "",
+      "recheck_reasons": []
+    }
+  ],
+  "evidence": [
+    {
+      "actor": "离线演示",
+      "created_at": "2026-11-21T13:21:17.312289+00:00",
+      "excerpt": "This synthetic passage is authored for the offline demonstration only.",
+      "file_sha256": "e073fdef6f9cc57a33da107850a8e41398cdc2d8e71e118d18ca9d3db1bd091c",
+      "history": [],
+      "id": "f4dbf72d003b46569d9668c39c3dbb84",
+      "model_summary": "",
+      "note": "",
+      "page_mapping": {
+        "confirmed": false,
+        "kind": "manual",
+        "labels": {}
+      },
+      "paraphrase": "",
+      "segments": [
+        {
+          "context_after": " It is not evidence about any real publication and n",
+          "context_before": "SYNTHETIC OFFLINE DEMO - NOT A PUBLICATION\n\n\n",
+          "end": 115,
+          "offset_unit": "unicode_codepoint",
+          "pdf_page": 1,
+          "precision": "exact",
+          "printed_page": null,
+          "range_rule": "[start,end)",
+          "start": 45,
+          "text": "This synthetic passage is authored for the offline demonstration only."
+        }
+      ],
+      "source_id": "se073fdef6f9cc57a",
+      "source_title": "demo-source",
+      "text_origin": "verbatim",
+      "translation": "",
+      "updated_at": "2026-11-21T13:21:17.312295+00:00",
+      "version": 1,
+      "work_id": "92afa92eec494b00a0e08618dbaaf188",
+      "recheck_reasons": []
+    }
+  ],
+  "relations": [
+    {
+      "actor": "离线演示",
+      "claim_id": "e50ec40f79df48c98c629d02698b0066",
+      "claim_version": 1,
+      "created_at": "2026-11-21T13:21:17.329399+00:00",
+      "evidence_id": "f4dbf72d003b46569d9668c39c3dbb84",
+      "evidence_version": 1,
+      "history": [],
+      "id": "5d6dd374cb3e4b66b318ed75a1953862",
+      "needs_recheck": false,
+      "reason": "该摘录直接支持此合成论点。",
+      "removed": false,
+      "role": "support",
+      "updated_at": "2026-11-21T13:21:17.329403+00:00",
+      "version": 1
+    }
+  ],
+  "locations": [
+    {
+      "actor": "离线演示",
+      "anchor_offset": 26,
+      "citation_id": "n1",
+      "cited_page": "12",
+      "created_at": "2026-11-21T13:21:17.360182+00:00",
+      "excerpt": "synthetic passage",
+      "history": [],
+      "id": "ecbc2b61756a5b0ebbc405238162e705",
+      "kind": "footnote",
+      "label": "n1",
+      "manuscript_name": "demo-thesis.docx",
+      "manuscript_sha256": "cc2a5d3aeef4d596820d9f3ec924e8b0b425ee8e5721f4c2c5969dfd03ed720a",
+      "note_text": "John Smith. A Synthetic Source. London: Example Press, 2026: 12.",
+      "number": "1",
+      "origin": "automatic",
+      "paragraph": "档案记载显示，“synthetic passage”",
+      "quote_candidates": [
+        "synthetic passage"
+      ],
+      "scope_confirmed": true,
+      "sentence": "档案记载显示，“synthetic passage”",
+      "total": 2,
+      "updated_at": "2026-11-21T13:21:17.360188+00:00",
+      "version": 1,
+      "warnings": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。"
+      ],
+      "current": true,
+      "needs_recheck": false,
+      "recheck_reasons": [],
+      "suggestions": [
+        {
+          "work_id": "92afa92eec494b00a0e08618dbaaf188",
+          "title": "合成来源文献（演示）",
+          "reason": "原核验引擎提出此 PDF 候选；尚未自动登记研究关系"
+        }
+      ],
+      "coverage": {
+        "registered": 1,
+        "checked": 1,
+        "total": 2,
+        "scope_confirmed": true
+      }
+    }
+  ],
+  "uses": [
+    {
+      "actor": "离线演示",
+      "checked": true,
+      "claim_links": [
+        {
+          "claim_id": "e50ec40f79df48c98c629d02698b0066",
+          "claim_snapshot": {
+            "id": "e50ec40f79df48c98c629d02698b0066",
+            "text": "合成论点：离线演示用固定断言。",
+            "version": 1
+          },
+          "claim_version": 1,
+          "evidence_ids": [
+            "f4dbf72d003b46569d9668c39c3dbb84"
+          ],
+          "evidence_snapshots": [
+            {
+              "excerpt": "This synthetic passage is authored for the offline demonstration only.",
+              "file_sha256": "e073fdef6f9cc57a33da107850a8e41398cdc2d8e71e118d18ca9d3db1bd091c",
+              "id": "f4dbf72d003b46569d9668c39c3dbb84",
+              "model_summary": "",
+              "note": "",
+              "page_mapping": {
+                "confirmed": false,
+                "kind": "manual",
+                "labels": {}
+              },
+              "paraphrase": "",
+              "segments": [
+                {
+                  "context_after": " It is not evidence about any real publication and n",
+                  "context_before": "SYNTHETIC OFFLINE DEMO - NOT A PUBLICATION\n\n\n",
+                  "end": 115,
+                  "offset_unit": "unicode_codepoint",
+                  "pdf_page": 1,
+                  "precision": "exact",
+                  "printed_page": null,
+                  "range_rule": "[start,end)",
+                  "start": 45,
+                  "text": "This synthetic passage is authored for the offline demonstration only."
+                }
+              ],
+              "source_id": "se073fdef6f9cc57a",
+              "source_title": "demo-source",
+              "text_origin": "verbatim",
+              "translation": "",
+              "version": 1,
+              "work_id": "92afa92eec494b00a0e08618dbaaf188"
+            }
+          ],
+          "evidence_versions": {
+            "f4dbf72d003b46569d9668c39c3dbb84": 1
+          },
+          "reason": "合成关联。",
+          "role": "support"
+        }
+      ],
+      "created_at": "2026-11-21T13:21:17.371797+00:00",
+      "history": [],
+      "id": "bac54b93984e4e21863f0ad4b8c21bde",
+      "location_id": "ecbc2b61756a5b0ebbc405238162e705",
+      "manuscript_sha256": "cc2a5d3aeef4d596820d9f3ec924e8b0b425ee8e5721f4c2c5969dfd03ed720a",
+      "reason": "合成稿件中该脚注登记了这一来源。",
+      "removed": false,
+      "updated_at": "2026-11-21T13:21:17.371802+00:00",
+      "version": 1,
+      "work_id": "92afa92eec494b00a0e08618dbaaf188",
+      "work_snapshot": {
+        "authors": [
+          "演示作者"
+        ],
+        "doi": "",
+        "files": [
+          {
+            "file_sha256": "e073fdef6f9cc57a33da107850a8e41398cdc2d8e71e118d18ca9d3db1bd091c",
+            "source_id": "se073fdef6f9cc57a"
+          }
+        ],
+        "id": "92afa92eec494b00a0e08618dbaaf188",
+        "title": "合成来源文献（演示）",
+        "version": 2,
+        "year": ""
+      },
+      "work_version": 2,
+      "recheck_reasons": [],
+      "needs_recheck": false
+    }
+  ],
+  "counts": {
+    "automatic": 1,
+    "manual": 0
+  },
+  "manuscript": {
+    "name": "demo-thesis.docx",
+    "sha256": "cc2a5d3aeef4d596820d9f3ec924e8b0b425ee8e5721f4c2c5969dfd03ed720a",
+    "verified": true
+  },
+  "warnings": [
+    "注号保留 Word XML ID；显示编号可能因编号重启而不同，请在 Word 中核对。",
+    "正文锚点是提取文本中的字符偏移；支撑句按锚点前文本推断，不代表已确认的引用范围。"
+  ],
+  "publication_updates": [],
+  "publication_actions": [],
+  "publication_queries": [],
+  "snapshot_id": "651d9b385e444b37b736f09b9618cdf0",
+  "version": 1,
+  "generated_at": "2026-11-21T13:21:17.405980+00:00",
+  "project": {
+    "id": "520bdef109444dcb",
+    "title": "离线演示：证据→论点→稿内分项→固定报告"
+  },
+  "scope_request": {
+    "claim_ids": null,
+    "evidence_ids": null
+  },
+  "formal_reviews": [
+    {
+      "id": "n1",
+      "sentence": "档案记载显示，“synthetic passage”",
+      "source_id": null,
+      "review": {
+        "verdict": "pending"
+      },
+      "status": "pending",
+      "issues": [
+        "支撑句为锚点前文本的启发式提取，需人工确认引用范围。",
+        "引号片段仅来自论文正文，不保证与来源原文同语言或逐字一致。",
+        "请匹配此脚注的来源 PDF。",
+        "来源候选尚未人工确认。",
+        "本版未自动判定语义，须人工对照论文句子与原文上下文。"
+      ],
+      "needs_recheck": false,
+      "provenance": "原引文核验 save_review；保留原理由，按本次材料状态重新标记"
+    }
+  ],
+  "coverage_basis": "引用处＋文献；同源多摘录不增加分母；范围未确认不声称全文覆盖"
+}

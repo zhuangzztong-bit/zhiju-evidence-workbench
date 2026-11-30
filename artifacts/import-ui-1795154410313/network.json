@@ -1,0 +1,3832 @@
+[
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34292.43",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34292.43",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34292.44",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"独立手工题录\",\"authors\":[\"王小明\",\"李华\"],\"year\":\"2024\",\"doi\":\"https://doi.org/10.5555/UI-MANUAL\",\"doi_original\":\"https://doi.org/10.5555/UI-MANUAL\",\"edition\":\"第二版\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34292.44",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "n3R8ptQru6xX9DjGSNxSZgyHQvh-M3IhMnqUsoSlx9o",
+      "expires_at": "2026-11-20T06:30:13.885912+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "独立手工题录",
+            "doi": "10.5555/ui-manual",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "authors": [
+              "王小明",
+              "李华"
+            ],
+            "year": "2024",
+            "edition": "第二版",
+            "urls": []
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+          "identity_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "metadata": {
+              "title": "独立手工题录",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "year": "2024",
+              "edition": "第二版",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34292.45",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"独立手工题录\",\"authors\":[\"王小明\",\"李华\"],\"year\":\"2024\",\"doi\":\"https://doi.org/10.5555/UI-MANUAL\",\"doi_original\":\"https://doi.org/10.5555/UI-MANUAL\",\"edition\":\"第二版\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34292.45",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "WJz45jgDPGLIDBuBHtAfv_jztoJUAP7kx2OlarOPagM",
+      "expires_at": "2026-11-20T06:30:14.200825+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "独立手工题录",
+            "doi": "10.5555/ui-manual",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "authors": [
+              "王小明",
+              "李华"
+            ],
+            "year": "2024",
+            "edition": "第二版",
+            "urls": []
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+          "identity_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+            "metadata": {
+              "title": "独立手工题录",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "year": "2024",
+              "edition": "第二版",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34292.46",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"WJz45jgDPGLIDBuBHtAfv_jztoJUAP7kx2OlarOPagM\",\"selected\":[{\"candidate_id\":\"1\"}]}"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34292.46",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 1,
+        "merged": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "added",
+          "reasons": [],
+          "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee"
+        }
+      ]
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34292.47",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34292.47",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:14.386843+00:00",
+          "urls": [],
+          "version": 1,
+          "year": "2024"
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "request",
+    "requestId": "34292.48",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "manual-preview-cancel-commit",
+    "event": "response",
+    "requestId": "34292.48",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "request",
+    "requestId": "34292.74",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "response",
+    "requestId": "34292.74",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:14.386843+00:00",
+          "urls": [],
+          "version": 1,
+          "year": "2024"
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "request",
+    "requestId": "34292.75",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "response",
+    "requestId": "34292.75",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "request",
+    "requestId": "34292.76",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"同 DOI 外来改名\",\"authors\":[\"另一作者\"],\"year\":\"\",\"doi\":\"10.5555/ui-manual\",\"doi_original\":\"10.5555/ui-manual\",\"edition\":\"\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "response",
+    "requestId": "34292.76",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "VD6_Ypbf9r9sdfTzEiQeTaTR7TRdBMjo6KWtAkaSe8U",
+      "expires_at": "2026-11-20T06:30:15.168105+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "同 DOI 外来改名",
+            "doi": "10.5555/ui-manual",
+            "doi_original": "10.5555/ui-manual",
+            "authors": [
+              "另一作者"
+            ],
+            "year": "",
+            "edition": "",
+            "urls": []
+          },
+          "duplicate": {
+            "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+            "version": 1,
+            "title": "独立手工题录"
+          },
+          "conflicts": [
+            {
+              "field": "title",
+              "saved": "独立手工题录",
+              "incoming": "同 DOI 外来改名"
+            },
+            {
+              "field": "authors",
+              "saved": [
+                "王小明",
+                "李华"
+              ],
+              "incoming": [
+                "另一作者"
+              ]
+            }
+          ],
+          "similar": [],
+          "import_key": "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+          "identity_keys": [
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+            "doi_original": "10.5555/ui-manual",
+            "metadata": {
+              "title": "同 DOI 外来改名",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "10.5555/ui-manual",
+              "authors": [
+                "另一作者"
+              ],
+              "year": "",
+              "edition": "",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "request",
+    "requestId": "34292.77",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"VD6_Ypbf9r9sdfTzEiQeTaTR7TRdBMjo6KWtAkaSe8U\",\"selected\":[{\"candidate_id\":\"1\",\"target_work_id\":\"1ccd778ca4934c51aeb5333bd7c1f7ee\",\"target_version\":1}]}"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "response",
+    "requestId": "34292.77",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 0,
+        "merged": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "merged",
+          "reasons": [],
+          "conflicts": [
+            {
+              "field": "title",
+              "saved": "独立手工题录",
+              "incoming": "同 DOI 外来改名"
+            },
+            {
+              "field": "authors",
+              "saved": [
+                "王小明",
+                "李华"
+              ],
+              "incoming": [
+                "另一作者"
+              ]
+            }
+          ],
+          "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee"
+        }
+      ]
+    }
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "request",
+    "requestId": "34292.78",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "response",
+    "requestId": "34292.78",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:14.386841+00:00",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "edition": "第二版",
+              "files": [],
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "import_keys": [
+                "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:14.386814+00:00",
+                  "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                  "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ui-manual",
+                    "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                    "edition": "第二版",
+                    "title": "独立手工题录",
+                    "urls": [],
+                    "year": "2024"
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "独立手工题录",
+              "updated_at": "2026-11-20T06:00:14.386843+00:00",
+              "urls": [],
+              "version": 1,
+              "year": "2024"
+            }
+          ],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:15.451858+00:00",
+              "doi_original": "10.5555/ui-manual",
+              "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+              "metadata": {
+                "authors": [
+                  "另一作者"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "10.5555/ui-manual",
+                "edition": "",
+                "title": "同 DOI 外来改名",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:15.451875+00:00",
+          "urls": [],
+          "version": 2,
+          "year": "2024"
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "request",
+    "requestId": "34292.79",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "duplicate-explicit-merge",
+    "event": "response",
+    "requestId": "34292.79",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "request",
+    "requestId": "34292.105",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "response",
+    "requestId": "34292.105",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:14.386841+00:00",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "edition": "第二版",
+              "files": [],
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "import_keys": [
+                "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:14.386814+00:00",
+                  "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                  "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ui-manual",
+                    "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                    "edition": "第二版",
+                    "title": "独立手工题录",
+                    "urls": [],
+                    "year": "2024"
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "独立手工题录",
+              "updated_at": "2026-11-20T06:00:14.386843+00:00",
+              "urls": [],
+              "version": 1,
+              "year": "2024"
+            }
+          ],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:15.451858+00:00",
+              "doi_original": "10.5555/ui-manual",
+              "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+              "metadata": {
+                "authors": [
+                  "另一作者"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "10.5555/ui-manual",
+                "edition": "",
+                "title": "同 DOI 外来改名",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:15.451875+00:00",
+          "urls": [],
+          "version": 2,
+          "year": "2024"
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "request",
+    "requestId": "34292.106",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "response",
+    "requestId": "34292.106",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "request",
+    "requestId": "34292.107",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=auto",
+    "method": "POST"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "response",
+    "requestId": "34292.107",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=auto",
+    "status": 200,
+    "bodyError": "{\"code\":-32000,\"message\":\"Request content was evicted from inspector cache\"}"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "request",
+    "requestId": "34292.108",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"j4a69pFHpRi2BEOYMdeC0b2HPrudKlkedObWKLBRseM\",\"selected\":[{\"candidate_id\":\"1\"},{\"candidate_id\":\"3\"}]}"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "response",
+    "requestId": "34292.108",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 1,
+        "merged": 1,
+        "skipped": 0,
+        "failed": 1
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "added",
+          "reasons": [],
+          "work_id": "40ed1d7d2f29448ca8e71584668bd402"
+        },
+        {
+          "candidate_id": "2",
+          "status": "failed",
+          "reasons": [
+            "记录缺少题名（TI 或 T1）。"
+          ]
+        },
+        {
+          "candidate_id": "3",
+          "status": "merged",
+          "reasons": [],
+          "conflicts": [
+            {
+              "field": "title",
+              "saved": "中文甲记录",
+              "incoming": "同批冲突标题"
+            },
+            {
+              "field": "authors",
+              "saved": [
+                "王小明",
+                "李华"
+              ],
+              "incoming": [
+                "张三"
+              ]
+            }
+          ],
+          "work_id": "40ed1d7d2f29448ca8e71584668bd402"
+        }
+      ]
+    }
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "request",
+    "requestId": "34292.109",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "response",
+    "requestId": "34292.109",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:14.386841+00:00",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "edition": "第二版",
+              "files": [],
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "import_keys": [
+                "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:14.386814+00:00",
+                  "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                  "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ui-manual",
+                    "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                    "edition": "第二版",
+                    "title": "独立手工题录",
+                    "urls": [],
+                    "year": "2024"
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "独立手工题录",
+              "updated_at": "2026-11-20T06:00:14.386843+00:00",
+              "urls": [],
+              "version": 1,
+              "year": "2024"
+            }
+          ],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:15.451858+00:00",
+              "doi_original": "10.5555/ui-manual",
+              "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+              "metadata": {
+                "authors": [
+                  "另一作者"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "10.5555/ui-manual",
+                "edition": "",
+                "title": "同 DOI 外来改名",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:15.451875+00:00",
+          "urls": [],
+          "version": 2,
+          "year": "2024"
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:16.418678+00:00",
+          "doi": "10.5555/ris-batch",
+          "doi_original": "10.5555/ris-batch",
+          "edition": "",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:16.418678+00:00",
+              "doi": "10.5555/ris-batch",
+              "doi_original": "10.5555/ris-batch",
+              "edition": "",
+              "files": [],
+              "id": "40ed1d7d2f29448ca8e71584668bd402",
+              "import_keys": [
+                "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44"
+              ],
+              "manual_fields": [],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:16.418646+00:00",
+                  "doi_original": "10.5555/ris-batch",
+                  "encoding": "utf-8",
+                  "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+                  "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ris-batch",
+                    "doi_original": "10.5555/ris-batch",
+                    "edition": "",
+                    "title": "中文甲记录",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "ris",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "中文甲记录",
+              "updated_at": "2026-11-20T06:00:16.418680+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            }
+          ],
+          "id": "40ed1d7d2f29448ca8e71584668bd402",
+          "import_keys": [
+            "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+            "ris:a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:16.418646+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "中文甲记录",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:16.419228+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "张三"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "同批冲突标题",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "中文甲记录",
+          "updated_at": "2026-11-20T06:00:16.419254+00:00",
+          "urls": [],
+          "version": 2,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "request",
+    "requestId": "34292.110",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "ris-chinese-bad-batch-conflicts",
+    "event": "response",
+    "requestId": "34292.110",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "request",
+    "requestId": "34292.136",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "response",
+    "requestId": "34292.136",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:14.386841+00:00",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "edition": "第二版",
+              "files": [],
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "import_keys": [
+                "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:14.386814+00:00",
+                  "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                  "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ui-manual",
+                    "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                    "edition": "第二版",
+                    "title": "独立手工题录",
+                    "urls": [],
+                    "year": "2024"
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "独立手工题录",
+              "updated_at": "2026-11-20T06:00:14.386843+00:00",
+              "urls": [],
+              "version": 1,
+              "year": "2024"
+            }
+          ],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:15.451858+00:00",
+              "doi_original": "10.5555/ui-manual",
+              "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+              "metadata": {
+                "authors": [
+                  "另一作者"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "10.5555/ui-manual",
+                "edition": "",
+                "title": "同 DOI 外来改名",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:15.451875+00:00",
+          "urls": [],
+          "version": 2,
+          "year": "2024"
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:16.418678+00:00",
+          "doi": "10.5555/ris-batch",
+          "doi_original": "10.5555/ris-batch",
+          "edition": "",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:16.418678+00:00",
+              "doi": "10.5555/ris-batch",
+              "doi_original": "10.5555/ris-batch",
+              "edition": "",
+              "files": [],
+              "id": "40ed1d7d2f29448ca8e71584668bd402",
+              "import_keys": [
+                "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44"
+              ],
+              "manual_fields": [],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:16.418646+00:00",
+                  "doi_original": "10.5555/ris-batch",
+                  "encoding": "utf-8",
+                  "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+                  "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ris-batch",
+                    "doi_original": "10.5555/ris-batch",
+                    "edition": "",
+                    "title": "中文甲记录",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "ris",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "中文甲记录",
+              "updated_at": "2026-11-20T06:00:16.418680+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            }
+          ],
+          "id": "40ed1d7d2f29448ca8e71584668bd402",
+          "import_keys": [
+            "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+            "ris:a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:16.418646+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "中文甲记录",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:16.419228+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "张三"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "同批冲突标题",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "中文甲记录",
+          "updated_at": "2026-11-20T06:00:16.419254+00:00",
+          "urls": [],
+          "version": 2,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "request",
+    "requestId": "34292.137",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "response",
+    "requestId": "34292.137",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "request",
+    "requestId": "34292.138",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=gb18030",
+    "method": "POST"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "response",
+    "requestId": "34292.138",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=gb18030",
+    "status": 200,
+    "bodyError": "{\"code\":-32000,\"message\":\"Request content was evicted from inspector cache\"}"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "request",
+    "requestId": "34292.139",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=auto",
+    "method": "POST"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "response",
+    "requestId": "34292.139",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=auto",
+    "status": 200,
+    "bodyError": "{\"code\":-32000,\"message\":\"Request content was evicted from inspector cache\"}"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "request",
+    "requestId": "34292.140",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=utf-8",
+    "method": "POST"
+  },
+  {
+    "phase": "ris-encoding",
+    "event": "response",
+    "requestId": "34292.140",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=utf-8",
+    "status": 400,
+    "bodyError": "{\"code\":-32000,\"message\":\"Request content was evicted from inspector cache\"}"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "request",
+    "requestId": "34292.141",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=utf-8",
+    "method": "POST"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "response",
+    "requestId": "34292.141",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/ris/preview?encoding=utf-8",
+    "status": 200,
+    "bodyError": "{\"code\":-32000,\"message\":\"Request content was evicted from inspector cache\"}"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "request",
+    "requestId": "34292.142",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"0yomvtD7AEm4u_cwrj3Hdgz3CXPlkHesjlznfGNm11M\",\"selected\":[{\"candidate_id\":\"1\"},{\"candidate_id\":\"11\"}]}"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "response",
+    "requestId": "34292.142",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 2,
+        "merged": 0,
+        "skipped": 10,
+        "failed": 0
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "added",
+          "reasons": [],
+          "work_id": "77f39decab3c4faf81c2e812e8fa5a12"
+        },
+        {
+          "candidate_id": "2",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "3",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "4",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "5",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "6",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "7",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "8",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "9",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "10",
+          "status": "skipped",
+          "reasons": []
+        },
+        {
+          "candidate_id": "11",
+          "status": "added",
+          "reasons": [],
+          "work_id": "3dd180f3a4a64462a044c850e019f612"
+        },
+        {
+          "candidate_id": "12",
+          "status": "skipped",
+          "reasons": []
+        }
+      ]
+    }
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "request",
+    "requestId": "34292.143",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "response",
+    "requestId": "34292.143",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:14.386841+00:00",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "edition": "第二版",
+              "files": [],
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "import_keys": [
+                "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:14.386814+00:00",
+                  "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                  "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ui-manual",
+                    "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                    "edition": "第二版",
+                    "title": "独立手工题录",
+                    "urls": [],
+                    "year": "2024"
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "独立手工题录",
+              "updated_at": "2026-11-20T06:00:14.386843+00:00",
+              "urls": [],
+              "version": 1,
+              "year": "2024"
+            }
+          ],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:15.451858+00:00",
+              "doi_original": "10.5555/ui-manual",
+              "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+              "metadata": {
+                "authors": [
+                  "另一作者"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "10.5555/ui-manual",
+                "edition": "",
+                "title": "同 DOI 外来改名",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:15.451875+00:00",
+          "urls": [],
+          "version": 2,
+          "year": "2024"
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:16.418678+00:00",
+          "doi": "10.5555/ris-batch",
+          "doi_original": "10.5555/ris-batch",
+          "edition": "",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:16.418678+00:00",
+              "doi": "10.5555/ris-batch",
+              "doi_original": "10.5555/ris-batch",
+              "edition": "",
+              "files": [],
+              "id": "40ed1d7d2f29448ca8e71584668bd402",
+              "import_keys": [
+                "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44"
+              ],
+              "manual_fields": [],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:16.418646+00:00",
+                  "doi_original": "10.5555/ris-batch",
+                  "encoding": "utf-8",
+                  "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+                  "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ris-batch",
+                    "doi_original": "10.5555/ris-batch",
+                    "edition": "",
+                    "title": "中文甲记录",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "ris",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "中文甲记录",
+              "updated_at": "2026-11-20T06:00:16.418680+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            }
+          ],
+          "id": "40ed1d7d2f29448ca8e71584668bd402",
+          "import_keys": [
+            "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+            "ris:a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:16.418646+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "中文甲记录",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:16.419228+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "张三"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "同批冲突标题",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "中文甲记录",
+          "updated_at": "2026-11-20T06:00:16.419254+00:00",
+          "urls": [],
+          "version": 2,
+          "year": ""
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [],
+          "created_at": "2026-11-20T06:00:18.469043+00:00",
+          "doi": "10.5555/page-1",
+          "doi_original": "10.5555/page-1",
+          "edition": "",
+          "files": [],
+          "history": [],
+          "id": "77f39decab3c4faf81c2e812e8fa5a12",
+          "import_keys": [
+            "ris:d7e482d53f5414e24656bcfe7c1d01e0862500646d0fcdcefe9b4651eae85534"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:18.469022+00:00",
+              "doi_original": "10.5555/page-1",
+              "encoding": "utf-8",
+              "fingerprint": "d7e482d53f5414e24656bcfe7c1d01e0862500646d0fcdcefe9b4651eae85534",
+              "input_sha256": "19083f8ada64856868d2d7313fff9bc967c0b9f0ebf3e8a69cf1754c3cf31591",
+              "metadata": {
+                "authors": [],
+                "doi": "10.5555/page-1",
+                "doi_original": "10.5555/page-1",
+                "edition": "",
+                "title": "Pagination synthetic unique 1",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "Pagination synthetic unique 1",
+          "updated_at": "2026-11-20T06:00:18.469045+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [],
+          "created_at": "2026-11-20T06:00:18.469504+00:00",
+          "doi": "10.5555/page-11",
+          "doi_original": "10.5555/page-11",
+          "edition": "",
+          "files": [],
+          "history": [],
+          "id": "3dd180f3a4a64462a044c850e019f612",
+          "import_keys": [
+            "ris:65dd2dae75a496509c374b9f207be17003cceea28a8de935903ed8c7fee9ac72"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:18.469483+00:00",
+              "doi_original": "10.5555/page-11",
+              "encoding": "utf-8",
+              "fingerprint": "65dd2dae75a496509c374b9f207be17003cceea28a8de935903ed8c7fee9ac72",
+              "input_sha256": "19083f8ada64856868d2d7313fff9bc967c0b9f0ebf3e8a69cf1754c3cf31591",
+              "metadata": {
+                "authors": [],
+                "doi": "10.5555/page-11",
+                "doi_original": "10.5555/page-11",
+                "edition": "",
+                "title": "Pagination synthetic unique 11",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "Pagination synthetic unique 11",
+          "updated_at": "2026-11-20T06:00:18.469505+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "request",
+    "requestId": "34292.144",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "ten-row-pagination-cross-page-selection",
+    "event": "response",
+    "requestId": "34292.144",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.169",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.169",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "ea12950539254067",
+      "works": [],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.170",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"手工关联的独立来源\",\"authors\":[\"合成作者\"],\"year\":\"\",\"doi\":\"\",\"doi_original\":\"\",\"edition\":\"初版\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.170",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "KIs0P7pL15_BdOysHIQlmGEcK4jS4bLJF8mJO_M0X7g",
+      "expires_at": "2026-11-20T06:30:19.184671+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "手工关联的独立来源",
+            "doi": "",
+            "doi_original": "",
+            "authors": [
+              "合成作者"
+            ],
+            "year": "",
+            "edition": "初版",
+            "urls": []
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [],
+          "import_key": "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+          "identity_keys": [
+            "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+            "doi_original": "",
+            "metadata": {
+              "title": "手工关联的独立来源",
+              "doi": "",
+              "doi_original": "",
+              "authors": [
+                "合成作者"
+              ],
+              "year": "",
+              "edition": "初版",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.171",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/imports/commit",
+    "method": "POST",
+    "body": "{\"preview_id\":\"KIs0P7pL15_BdOysHIQlmGEcK4jS4bLJF8mJO_M0X7g\",\"selected\":[{\"candidate_id\":\"1\"}]}"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.171",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/imports/commit",
+    "status": 200,
+    "body": {
+      "counts": {
+        "added": 1,
+        "merged": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "results": [
+        {
+          "candidate_id": "1",
+          "status": "added",
+          "reasons": [],
+          "work_id": "bcfa75fc10fb4d698941686c336f8521"
+        }
+      ]
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.172",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.172",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "ea12950539254067",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "合成作者"
+          ],
+          "created_at": "2026-11-20T06:00:19.369078+00:00",
+          "doi": "",
+          "doi_original": "",
+          "edition": "初版",
+          "files": [],
+          "history": [],
+          "id": "bcfa75fc10fb4d698941686c336f8521",
+          "import_keys": [
+            "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:19.369038+00:00",
+              "doi_original": "",
+              "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+              "metadata": {
+                "authors": [
+                  "合成作者"
+                ],
+                "doi": "",
+                "doi_original": "",
+                "edition": "初版",
+                "title": "手工关联的独立来源",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "手工关联的独立来源",
+          "updated_at": "2026-11-20T06:00:19.369081+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.173",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.173",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/updates",
+    "status": 200,
+    "body": {
+      "work_id": "bcfa75fc10fb4d698941686c336f8521",
+      "doi": "",
+      "query": {
+        "status": "no_doi",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.174",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/files",
+    "method": "POST",
+    "body": "{\"source_id\":\"s1ba270db9d4fe5a4\",\"version\":1}"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.174",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/files",
+    "status": 200,
+    "body": {
+      "work": {
+        "actor": "统一题录合成验收",
+        "authors": [
+          "合成作者"
+        ],
+        "created_at": "2026-11-20T06:00:19.369078+00:00",
+        "doi": "",
+        "doi_original": "",
+        "edition": "初版",
+        "files": [
+          {
+            "source_id": "s1ba270db9d4fe5a4",
+            "file_sha256": "1ba270db9d4fe5a41c763a458a7856d3d0b008c8c14ce5181b10d84791ffcf4d"
+          }
+        ],
+        "history": [
+          {
+            "actor": "统一题录合成验收",
+            "authors": [
+              "合成作者"
+            ],
+            "created_at": "2026-11-20T06:00:19.369078+00:00",
+            "doi": "",
+            "doi_original": "",
+            "edition": "初版",
+            "files": [],
+            "id": "bcfa75fc10fb4d698941686c336f8521",
+            "import_keys": [
+              "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+            ],
+            "manual_fields": [
+              "title",
+              "authors",
+              "year",
+              "doi",
+              "doi_original",
+              "edition",
+              "urls"
+            ],
+            "provenance": [
+              {
+                "adopted_fields": [
+                  "title",
+                  "authors",
+                  "year",
+                  "doi",
+                  "doi_original",
+                  "edition",
+                  "urls"
+                ],
+                "at": "2026-11-20T06:00:19.369038+00:00",
+                "doi_original": "",
+                "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+                "metadata": {
+                  "authors": [
+                    "合成作者"
+                  ],
+                  "doi": "",
+                  "doi_original": "",
+                  "edition": "初版",
+                  "title": "手工关联的独立来源",
+                  "urls": [],
+                  "year": ""
+                },
+                "source": "manual",
+                "source_id": "",
+                "source_name": ""
+              }
+            ],
+            "title": "手工关联的独立来源",
+            "updated_at": "2026-11-20T06:00:19.369081+00:00",
+            "urls": [],
+            "version": 1,
+            "year": ""
+          }
+        ],
+        "id": "bcfa75fc10fb4d698941686c336f8521",
+        "import_keys": [
+          "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+        ],
+        "manual_fields": [
+          "title",
+          "authors",
+          "year",
+          "doi",
+          "doi_original",
+          "edition",
+          "urls"
+        ],
+        "provenance": [
+          {
+            "adopted_fields": [
+              "title",
+              "authors",
+              "year",
+              "doi",
+              "doi_original",
+              "edition",
+              "urls"
+            ],
+            "at": "2026-11-20T06:00:19.369038+00:00",
+            "doi_original": "",
+            "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+            "metadata": {
+              "authors": [
+                "合成作者"
+              ],
+              "doi": "",
+              "doi_original": "",
+              "edition": "初版",
+              "title": "手工关联的独立来源",
+              "urls": [],
+              "year": ""
+            },
+            "source": "manual",
+            "source_id": "",
+            "source_name": ""
+          }
+        ],
+        "title": "手工关联的独立来源",
+        "updated_at": "2026-11-20T06:00:19.619303+00:00",
+        "urls": [],
+        "version": 2,
+        "year": ""
+      }
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.175",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.175",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "ea12950539254067",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "合成作者"
+          ],
+          "created_at": "2026-11-20T06:00:19.369078+00:00",
+          "doi": "",
+          "doi_original": "",
+          "edition": "初版",
+          "files": [
+            {
+              "file_sha256": "1ba270db9d4fe5a41c763a458a7856d3d0b008c8c14ce5181b10d84791ffcf4d",
+              "source_id": "s1ba270db9d4fe5a4"
+            }
+          ],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "合成作者"
+              ],
+              "created_at": "2026-11-20T06:00:19.369078+00:00",
+              "doi": "",
+              "doi_original": "",
+              "edition": "初版",
+              "files": [],
+              "id": "bcfa75fc10fb4d698941686c336f8521",
+              "import_keys": [
+                "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:19.369038+00:00",
+                  "doi_original": "",
+                  "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+                  "metadata": {
+                    "authors": [
+                      "合成作者"
+                    ],
+                    "doi": "",
+                    "doi_original": "",
+                    "edition": "初版",
+                    "title": "手工关联的独立来源",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "手工关联的独立来源",
+              "updated_at": "2026-11-20T06:00:19.369081+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            }
+          ],
+          "id": "bcfa75fc10fb4d698941686c336f8521",
+          "import_keys": [
+            "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:19.369038+00:00",
+              "doi_original": "",
+              "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+              "metadata": {
+                "authors": [
+                  "合成作者"
+                ],
+                "doi": "",
+                "doi_original": "",
+                "edition": "初版",
+                "title": "手工关联的独立来源",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "手工关联的独立来源",
+          "updated_at": "2026-11-20T06:00:19.619303+00:00",
+          "urls": [],
+          "version": 2,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.176",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.176",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/updates",
+    "status": 200,
+    "body": {
+      "work_id": "bcfa75fc10fb4d698941686c336f8521",
+      "doi": "",
+      "query": {
+        "status": "no_doi",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.177",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521",
+    "method": "POST",
+    "body": "{\"title\":\"手工关联的独立来源\",\"authors\":[],\"year\":\"\",\"doi\":\"\",\"doi_original\":\"\",\"edition\":\"修订版\",\"urls\":[],\"version\":2}"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.177",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521",
+    "status": 200,
+    "body": {
+      "work": {
+        "actor": "统一题录合成验收",
+        "authors": [],
+        "created_at": "2026-11-20T06:00:19.369078+00:00",
+        "doi": "",
+        "doi_original": "",
+        "edition": "修订版",
+        "files": [
+          {
+            "file_sha256": "1ba270db9d4fe5a41c763a458a7856d3d0b008c8c14ce5181b10d84791ffcf4d",
+            "source_id": "s1ba270db9d4fe5a4"
+          }
+        ],
+        "history": [
+          {
+            "actor": "统一题录合成验收",
+            "authors": [
+              "合成作者"
+            ],
+            "created_at": "2026-11-20T06:00:19.369078+00:00",
+            "doi": "",
+            "doi_original": "",
+            "edition": "初版",
+            "files": [],
+            "id": "bcfa75fc10fb4d698941686c336f8521",
+            "import_keys": [
+              "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+            ],
+            "manual_fields": [
+              "title",
+              "authors",
+              "year",
+              "doi",
+              "doi_original",
+              "edition",
+              "urls"
+            ],
+            "provenance": [
+              {
+                "adopted_fields": [
+                  "title",
+                  "authors",
+                  "year",
+                  "doi",
+                  "doi_original",
+                  "edition",
+                  "urls"
+                ],
+                "at": "2026-11-20T06:00:19.369038+00:00",
+                "doi_original": "",
+                "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+                "metadata": {
+                  "authors": [
+                    "合成作者"
+                  ],
+                  "doi": "",
+                  "doi_original": "",
+                  "edition": "初版",
+                  "title": "手工关联的独立来源",
+                  "urls": [],
+                  "year": ""
+                },
+                "source": "manual",
+                "source_id": "",
+                "source_name": ""
+              }
+            ],
+            "title": "手工关联的独立来源",
+            "updated_at": "2026-11-20T06:00:19.369081+00:00",
+            "urls": [],
+            "version": 1,
+            "year": ""
+          },
+          {
+            "actor": "统一题录合成验收",
+            "authors": [
+              "合成作者"
+            ],
+            "created_at": "2026-11-20T06:00:19.369078+00:00",
+            "doi": "",
+            "doi_original": "",
+            "edition": "初版",
+            "files": [
+              {
+                "file_sha256": "1ba270db9d4fe5a41c763a458a7856d3d0b008c8c14ce5181b10d84791ffcf4d",
+                "source_id": "s1ba270db9d4fe5a4"
+              }
+            ],
+            "id": "bcfa75fc10fb4d698941686c336f8521",
+            "import_keys": [
+              "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+            ],
+            "manual_fields": [
+              "title",
+              "authors",
+              "year",
+              "doi",
+              "doi_original",
+              "edition",
+              "urls"
+            ],
+            "provenance": [
+              {
+                "adopted_fields": [
+                  "title",
+                  "authors",
+                  "year",
+                  "doi",
+                  "doi_original",
+                  "edition",
+                  "urls"
+                ],
+                "at": "2026-11-20T06:00:19.369038+00:00",
+                "doi_original": "",
+                "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+                "metadata": {
+                  "authors": [
+                    "合成作者"
+                  ],
+                  "doi": "",
+                  "doi_original": "",
+                  "edition": "初版",
+                  "title": "手工关联的独立来源",
+                  "urls": [],
+                  "year": ""
+                },
+                "source": "manual",
+                "source_id": "",
+                "source_name": ""
+              }
+            ],
+            "title": "手工关联的独立来源",
+            "updated_at": "2026-11-20T06:00:19.619303+00:00",
+            "urls": [],
+            "version": 2,
+            "year": ""
+          }
+        ],
+        "id": "bcfa75fc10fb4d698941686c336f8521",
+        "import_keys": [
+          "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+        ],
+        "manual_fields": [
+          "title",
+          "authors",
+          "year",
+          "doi",
+          "doi_original",
+          "edition",
+          "urls"
+        ],
+        "provenance": [
+          {
+            "adopted_fields": [
+              "title",
+              "authors",
+              "year",
+              "doi",
+              "doi_original",
+              "edition",
+              "urls"
+            ],
+            "at": "2026-11-20T06:00:19.369038+00:00",
+            "doi_original": "",
+            "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+            "metadata": {
+              "authors": [
+                "合成作者"
+              ],
+              "doi": "",
+              "doi_original": "",
+              "edition": "初版",
+              "title": "手工关联的独立来源",
+              "urls": [],
+              "year": ""
+            },
+            "source": "manual",
+            "source_id": "",
+            "source_name": ""
+          },
+          {
+            "source": "manual",
+            "at": "2026-11-20T06:00:19.951314+00:00",
+            "metadata": {
+              "title": "手工关联的独立来源",
+              "doi": "",
+              "doi_original": "",
+              "authors": [],
+              "year": "",
+              "edition": "修订版",
+              "urls": []
+            },
+            "adopted_fields": [
+              "title",
+              "authors",
+              "year",
+              "doi",
+              "doi_original",
+              "edition",
+              "urls"
+            ]
+          }
+        ],
+        "title": "手工关联的独立来源",
+        "updated_at": "2026-11-20T06:00:19.952010+00:00",
+        "urls": [],
+        "version": 3,
+        "year": ""
+      },
+      "result": "updated",
+      "warnings": []
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.178",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.178",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "ea12950539254067",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [],
+          "created_at": "2026-11-20T06:00:19.369078+00:00",
+          "doi": "",
+          "doi_original": "",
+          "edition": "修订版",
+          "files": [
+            {
+              "file_sha256": "1ba270db9d4fe5a41c763a458a7856d3d0b008c8c14ce5181b10d84791ffcf4d",
+              "source_id": "s1ba270db9d4fe5a4"
+            }
+          ],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "合成作者"
+              ],
+              "created_at": "2026-11-20T06:00:19.369078+00:00",
+              "doi": "",
+              "doi_original": "",
+              "edition": "初版",
+              "files": [],
+              "id": "bcfa75fc10fb4d698941686c336f8521",
+              "import_keys": [
+                "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:19.369038+00:00",
+                  "doi_original": "",
+                  "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+                  "metadata": {
+                    "authors": [
+                      "合成作者"
+                    ],
+                    "doi": "",
+                    "doi_original": "",
+                    "edition": "初版",
+                    "title": "手工关联的独立来源",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "手工关联的独立来源",
+              "updated_at": "2026-11-20T06:00:19.369081+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            },
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "合成作者"
+              ],
+              "created_at": "2026-11-20T06:00:19.369078+00:00",
+              "doi": "",
+              "doi_original": "",
+              "edition": "初版",
+              "files": [
+                {
+                  "file_sha256": "1ba270db9d4fe5a41c763a458a7856d3d0b008c8c14ce5181b10d84791ffcf4d",
+                  "source_id": "s1ba270db9d4fe5a4"
+                }
+              ],
+              "id": "bcfa75fc10fb4d698941686c336f8521",
+              "import_keys": [
+                "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:19.369038+00:00",
+                  "doi_original": "",
+                  "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+                  "metadata": {
+                    "authors": [
+                      "合成作者"
+                    ],
+                    "doi": "",
+                    "doi_original": "",
+                    "edition": "初版",
+                    "title": "手工关联的独立来源",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "手工关联的独立来源",
+              "updated_at": "2026-11-20T06:00:19.619303+00:00",
+              "urls": [],
+              "version": 2,
+              "year": ""
+            }
+          ],
+          "id": "bcfa75fc10fb4d698941686c336f8521",
+          "import_keys": [
+            "manual:b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:19.369038+00:00",
+              "doi_original": "",
+              "fingerprint": "b90d759235618391233149f424aa1e432d657d3353db31a8d7f5a47c5e4d9d3f",
+              "metadata": {
+                "authors": [
+                  "合成作者"
+                ],
+                "doi": "",
+                "doi_original": "",
+                "edition": "初版",
+                "title": "手工关联的独立来源",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:19.951314+00:00",
+              "metadata": {
+                "authors": [],
+                "doi": "",
+                "doi_original": "",
+                "edition": "修订版",
+                "title": "手工关联的独立来源",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual"
+            }
+          ],
+          "title": "手工关联的独立来源",
+          "updated_at": "2026-11-20T06:00:19.952010+00:00",
+          "urls": [],
+          "version": 3,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "request",
+    "requestId": "34292.179",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "pdf-link-edit-history",
+    "event": "response",
+    "requestId": "34292.179",
+    "url": "http://127.0.0.1:50428/api/jobs/ea12950539254067/research/works/bcfa75fc10fb4d698941686c336f8521/updates",
+    "status": 200,
+    "body": {
+      "work_id": "bcfa75fc10fb4d698941686c336f8521",
+      "doi": "",
+      "query": {
+        "status": "no_doi",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "independent-form-drafts",
+    "event": "request",
+    "requestId": "34292.205",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "method": "GET"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "event": "response",
+    "requestId": "34292.205",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/overview",
+    "status": 200,
+    "body": {
+      "job_id": "32dbd8f4d6434cb9",
+      "works": [
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:14.386841+00:00",
+          "doi": "10.5555/ui-manual",
+          "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+          "edition": "第二版",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:14.386841+00:00",
+              "doi": "10.5555/ui-manual",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "edition": "第二版",
+              "files": [],
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "import_keys": [
+                "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8"
+              ],
+              "manual_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:14.386814+00:00",
+                  "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                  "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ui-manual",
+                    "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                    "edition": "第二版",
+                    "title": "独立手工题录",
+                    "urls": [],
+                    "year": "2024"
+                  },
+                  "source": "manual",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "独立手工题录",
+              "updated_at": "2026-11-20T06:00:14.386843+00:00",
+              "urls": [],
+              "version": 1,
+              "year": "2024"
+            }
+          ],
+          "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+          "import_keys": [
+            "manual:bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+            "manual:d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2"
+          ],
+          "manual_fields": [
+            "title",
+            "authors",
+            "year",
+            "doi",
+            "doi_original",
+            "edition",
+            "urls"
+          ],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:14.386814+00:00",
+              "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+              "fingerprint": "bd7ca33942a1a3b8be9a9bbfa55e1cf4ba3dce3fe25e8da84a4119c94f3365b8",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "https://doi.org/10.5555/UI-MANUAL",
+                "edition": "第二版",
+                "title": "独立手工题录",
+                "urls": [],
+                "year": "2024"
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:15.451858+00:00",
+              "doi_original": "10.5555/ui-manual",
+              "fingerprint": "d544cdfd26d1480c6b88d7f42f6b11cc91fd63e830cc4665809884606dec1eb2",
+              "metadata": {
+                "authors": [
+                  "另一作者"
+                ],
+                "doi": "10.5555/ui-manual",
+                "doi_original": "10.5555/ui-manual",
+                "edition": "",
+                "title": "同 DOI 外来改名",
+                "urls": [],
+                "year": ""
+              },
+              "source": "manual",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "独立手工题录",
+          "updated_at": "2026-11-20T06:00:15.451875+00:00",
+          "urls": [],
+          "version": 2,
+          "year": "2024"
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [
+            "王小明",
+            "李华"
+          ],
+          "created_at": "2026-11-20T06:00:16.418678+00:00",
+          "doi": "10.5555/ris-batch",
+          "doi_original": "10.5555/ris-batch",
+          "edition": "",
+          "files": [],
+          "history": [
+            {
+              "actor": "统一题录合成验收",
+              "authors": [
+                "王小明",
+                "李华"
+              ],
+              "created_at": "2026-11-20T06:00:16.418678+00:00",
+              "doi": "10.5555/ris-batch",
+              "doi_original": "10.5555/ris-batch",
+              "edition": "",
+              "files": [],
+              "id": "40ed1d7d2f29448ca8e71584668bd402",
+              "import_keys": [
+                "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44"
+              ],
+              "manual_fields": [],
+              "provenance": [
+                {
+                  "adopted_fields": [
+                    "title",
+                    "authors",
+                    "year",
+                    "doi",
+                    "doi_original",
+                    "edition",
+                    "urls"
+                  ],
+                  "at": "2026-11-20T06:00:16.418646+00:00",
+                  "doi_original": "10.5555/ris-batch",
+                  "encoding": "utf-8",
+                  "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+                  "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+                  "metadata": {
+                    "authors": [
+                      "王小明",
+                      "李华"
+                    ],
+                    "doi": "10.5555/ris-batch",
+                    "doi_original": "10.5555/ris-batch",
+                    "edition": "",
+                    "title": "中文甲记录",
+                    "urls": [],
+                    "year": ""
+                  },
+                  "source": "ris",
+                  "source_id": "",
+                  "source_name": ""
+                }
+              ],
+              "title": "中文甲记录",
+              "updated_at": "2026-11-20T06:00:16.418680+00:00",
+              "urls": [],
+              "version": 1,
+              "year": ""
+            }
+          ],
+          "id": "40ed1d7d2f29448ca8e71584668bd402",
+          "import_keys": [
+            "ris:643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+            "ris:a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:16.418646+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "643c876a1208567c6162bffcc96bc6a356c8e238bc2134740250324521a4af44",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "王小明",
+                  "李华"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "中文甲记录",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            },
+            {
+              "adopted_fields": [],
+              "at": "2026-11-20T06:00:16.419228+00:00",
+              "doi_original": "10.5555/ris-batch",
+              "encoding": "utf-8",
+              "fingerprint": "a5f44e543810771c2277fdce01dc32a595e77c790be2fc444cdd5cc40d843c5f",
+              "input_sha256": "d3b6abecd3ec48eb8801d66210452e8e5c4582e4c0ddb1eaa5571575587c1f48",
+              "metadata": {
+                "authors": [
+                  "张三"
+                ],
+                "doi": "10.5555/ris-batch",
+                "doi_original": "10.5555/ris-batch",
+                "edition": "",
+                "title": "同批冲突标题",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "中文甲记录",
+          "updated_at": "2026-11-20T06:00:16.419254+00:00",
+          "urls": [],
+          "version": 2,
+          "year": ""
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [],
+          "created_at": "2026-11-20T06:00:18.469043+00:00",
+          "doi": "10.5555/page-1",
+          "doi_original": "10.5555/page-1",
+          "edition": "",
+          "files": [],
+          "history": [],
+          "id": "77f39decab3c4faf81c2e812e8fa5a12",
+          "import_keys": [
+            "ris:d7e482d53f5414e24656bcfe7c1d01e0862500646d0fcdcefe9b4651eae85534"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:18.469022+00:00",
+              "doi_original": "10.5555/page-1",
+              "encoding": "utf-8",
+              "fingerprint": "d7e482d53f5414e24656bcfe7c1d01e0862500646d0fcdcefe9b4651eae85534",
+              "input_sha256": "19083f8ada64856868d2d7313fff9bc967c0b9f0ebf3e8a69cf1754c3cf31591",
+              "metadata": {
+                "authors": [],
+                "doi": "10.5555/page-1",
+                "doi_original": "10.5555/page-1",
+                "edition": "",
+                "title": "Pagination synthetic unique 1",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "Pagination synthetic unique 1",
+          "updated_at": "2026-11-20T06:00:18.469045+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        },
+        {
+          "actor": "统一题录合成验收",
+          "authors": [],
+          "created_at": "2026-11-20T06:00:18.469504+00:00",
+          "doi": "10.5555/page-11",
+          "doi_original": "10.5555/page-11",
+          "edition": "",
+          "files": [],
+          "history": [],
+          "id": "3dd180f3a4a64462a044c850e019f612",
+          "import_keys": [
+            "ris:65dd2dae75a496509c374b9f207be17003cceea28a8de935903ed8c7fee9ac72"
+          ],
+          "manual_fields": [],
+          "provenance": [
+            {
+              "adopted_fields": [
+                "title",
+                "authors",
+                "year",
+                "doi",
+                "doi_original",
+                "edition",
+                "urls"
+              ],
+              "at": "2026-11-20T06:00:18.469483+00:00",
+              "doi_original": "10.5555/page-11",
+              "encoding": "utf-8",
+              "fingerprint": "65dd2dae75a496509c374b9f207be17003cceea28a8de935903ed8c7fee9ac72",
+              "input_sha256": "19083f8ada64856868d2d7313fff9bc967c0b9f0ebf3e8a69cf1754c3cf31591",
+              "metadata": {
+                "authors": [],
+                "doi": "10.5555/page-11",
+                "doi_original": "10.5555/page-11",
+                "edition": "",
+                "title": "Pagination synthetic unique 11",
+                "urls": [],
+                "year": ""
+              },
+              "source": "ris",
+              "source_id": "",
+              "source_name": ""
+            }
+          ],
+          "title": "Pagination synthetic unique 11",
+          "updated_at": "2026-11-20T06:00:18.469505+00:00",
+          "urls": [],
+          "version": 1,
+          "year": ""
+        }
+      ],
+      "evidence": [],
+      "claims": [],
+      "relations": []
+    }
+  },
+  {
+    "phase": "independent-form-drafts",
+    "event": "request",
+    "requestId": "34292.206",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "method": "GET"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "event": "response",
+    "requestId": "34292.206",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/works/1ccd778ca4934c51aeb5333bd7c1f7ee/updates",
+    "status": 200,
+    "body": {
+      "work_id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+      "doi": "10.5555/ui-manual",
+      "query": {
+        "status": "not_queried",
+        "last_success_at": null,
+        "last_attempt_at": null,
+        "error": null,
+        "retry_at": null,
+        "cache_stale": false,
+        "cached": false
+      },
+      "updates": [],
+      "actions": [],
+      "uses": [],
+      "candidate_count": 0,
+      "unlinked_count": 0,
+      "outline_only_count": 0
+    }
+  },
+  {
+    "phase": "independent-form-drafts",
+    "event": "request",
+    "requestId": "34292.207",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "method": "POST",
+    "body": "{\"items\":[{\"title\":\"独立手工草稿\",\"authors\":[],\"year\":\"\",\"doi\":\"\",\"doi_original\":\"\",\"edition\":\"\",\"urls\":[]}]}"
+  },
+  {
+    "phase": "independent-form-drafts",
+    "event": "response",
+    "requestId": "34292.207",
+    "url": "http://127.0.0.1:50428/api/jobs/32dbd8f4d6434cb9/research/imports/manual/preview",
+    "status": 200,
+    "body": {
+      "preview_id": "nzG9RhC-HnA0dHijFPq4Amq-FxFZO96Alf2WoFIYXZo",
+      "expires_at": "2026-11-20T06:30:20.785758+00:00",
+      "source": "manual",
+      "context": {},
+      "rows": [
+        {
+          "index": 1,
+          "errors": [],
+          "warnings": [],
+          "candidate_id": "1",
+          "metadata": {
+            "title": "独立手工草稿",
+            "doi": "",
+            "doi_original": "",
+            "authors": [],
+            "year": "",
+            "edition": "",
+            "urls": []
+          },
+          "duplicate": null,
+          "conflicts": [],
+          "similar": [
+            {
+              "id": "1ccd778ca4934c51aeb5333bd7c1f7ee",
+              "title": "独立手工题录",
+              "score": 67,
+              "version": 2
+            }
+          ],
+          "import_key": "manual:0a3511befb60cac28792b66b73061c8b08224cf1f1d34f21488234487fd02c62",
+          "identity_keys": [
+            "manual:0a3511befb60cac28792b66b73061c8b08224cf1f1d34f21488234487fd02c62"
+          ],
+          "provenance": {
+            "source": "manual",
+            "source_id": "",
+            "source_name": "",
+            "fingerprint": "0a3511befb60cac28792b66b73061c8b08224cf1f1d34f21488234487fd02c62",
+            "doi_original": "",
+            "metadata": {
+              "title": "独立手工草稿",
+              "doi": "",
+              "doi_original": "",
+              "authors": [],
+              "year": "",
+              "edition": "",
+              "urls": []
+            }
+          }
+        }
+      ]
+    }
+  }
+]

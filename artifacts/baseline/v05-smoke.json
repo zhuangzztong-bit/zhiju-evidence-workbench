@@ -1,0 +1,95 @@
+{
+  "source": "D:\\CodexWork\\Zhiju-Qoder-v05",
+  "step_count": 16,
+  "status_sequence": [
+    201,
+    201,
+    200,
+    200,
+    200,
+    200,
+    202,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "citations": [
+    {
+      "id": "n1",
+      "kind": "footnote",
+      "excerpt": "A subscription of 500 pounds was recorded.",
+      "cited_page": "12",
+      "sentence": "档案记载显示，“A subscription of 500 pounds was recorded.”",
+      "status": "pending"
+    },
+    {
+      "id": "n2",
+      "kind": "footnote",
+      "excerpt": "The ledger was audited annually.",
+      "cited_page": "12-13",
+      "sentence": "审计记录表明，“The ledger was audited annually.”",
+      "status": "pending"
+    },
+    {
+      "id": "n3",
+      "kind": "footnote",
+      "excerpt": "The society resolved to publish its transactions for the benefit of members.",
+      "cited_page": "13-14",
+      "sentence": "学会决议写道，“The society resolved to publish its transactions for the benefit of members.”",
+      "status": "pending"
+    },
+    {
+      "id": "n4",
+      "kind": "footnote",
+      "excerpt": "This passage does not exist in the source.",
+      "cited_page": "15",
+      "sentence": "有研究指出，“This passage does not exist in the source.”",
+      "status": "pending"
+    },
+    {
+      "id": "n5",
+      "kind": "footnote",
+      "excerpt": "Membership rose sharply after the reform.",
+      "cited_page": "20",
+      "sentence": "改革之后，“Membership rose sharply after the reform.”",
+      "status": "pending"
+    },
+    {
+      "id": "e1",
+      "kind": "endnote",
+      "excerpt": "订阅制度的核心在于定期缴付。",
+      "cited_page": "22",
+      "sentence": "中文研究认为，“订阅制度的核心在于定期缴付。”",
+      "status": "pending"
+    }
+  ],
+  "sources": [
+    {
+      "filename": "source-a.pdf",
+      "file_sha256": "a530cf91bdfd365ac805920351a6bf77c196c6467a33fbe5ef0bc371599c9b44",
+      "page_count": 5
+    },
+    {
+      "filename": "source-b.pdf",
+      "file_sha256": "dc477bddcf2dafaaa7c345046ba42ad77307b93618410d0a935fe7760d8dc68c",
+      "page_count": 3
+    },
+    {
+      "filename": "scan.pdf",
+      "file_sha256": "d08e7fd6f18e930a2c64be85ab9f9a0aa3e331047b83c8d721c2e28eea84da5a",
+      "page_count": 2
+    }
+  ],
+  "note_status": [
+    "needs_ocr",
+    "ready",
+    "ready"
+  ],
+  "research_db_created": false
+}
